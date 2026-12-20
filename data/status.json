@@ -1,0 +1,783 @@
+{
+  "work": "A Complete Catechism of the Catholic Religion",
+  "sections_total": 86,
+  "questions_total": 1100,
+  "words_total": 109499,
+  "collation_status": "Digitized & collated into structured Markdown + sharded <400 KB JSON chunks",
+  "sections": [
+    {
+      "id": "FM-01",
+      "group": "Front Matter",
+      "title": "Preface to the Sixth American Edition",
+      "pages": "iii–iv",
+      "questions": 0,
+      "words": 485,
+      "status": "Collated"
+    },
+    {
+      "id": "FM-02",
+      "group": "Front Matter",
+      "title": "The Teaching of the Catechism",
+      "pages": "iv–viii",
+      "questions": 0,
+      "words": 1185,
+      "status": "Collated"
+    },
+    {
+      "id": "FM-03",
+      "group": "Front Matter",
+      "title": "Explanation of Abbreviations and Marks",
+      "pages": "1–2",
+      "questions": 0,
+      "words": 31,
+      "status": "Collated"
+    },
+    {
+      "id": "H-00",
+      "group": "History of Revealed Religion",
+      "title": "Introduction: Religion & Divine Revelation",
+      "pages": "3–6",
+      "questions": 0,
+      "words": 876,
+      "status": "Collated"
+    },
+    {
+      "id": "H-01",
+      "group": "History of Revealed Religion",
+      "title": "I.1 Before Christ: From Adam to Moses",
+      "pages": "7–11",
+      "questions": 5,
+      "words": 1620,
+      "status": "Collated"
+    },
+    {
+      "id": "H-02",
+      "group": "History of Revealed Religion",
+      "title": "I.2 Before Christ: From Moses to Christ",
+      "pages": "11–18",
+      "questions": 8,
+      "words": 2412,
+      "status": "Collated"
+    },
+    {
+      "id": "H-03",
+      "group": "History of Revealed Religion",
+      "title": "II. History of Christ",
+      "pages": "18–25",
+      "questions": 3,
+      "words": 2343,
+      "status": "Collated"
+    },
+    {
+      "id": "H-04",
+      "group": "History of Revealed Religion",
+      "title": "III.1 The Church: Ascension to Constantine",
+      "pages": "25–30",
+      "questions": 7,
+      "words": 2059,
+      "status": "Collated"
+    },
+    {
+      "id": "H-05",
+      "group": "History of Revealed Religion",
+      "title": "III.2 The Church: Constantine to Protestantism",
+      "pages": "30–42",
+      "questions": 6,
+      "words": 4096,
+      "status": "Collated"
+    },
+    {
+      "id": "H-06",
+      "group": "History of Revealed Religion",
+      "title": "III.3 The Church: Protestantism to the Present",
+      "pages": "42–57",
+      "questions": 4,
+      "words": 5158,
+      "status": "Collated"
+    },
+    {
+      "id": "H-07",
+      "group": "History of Revealed Religion",
+      "title": "Concluding Remarks on Revealed Religion",
+      "pages": "57–62",
+      "questions": 7,
+      "words": 1829,
+      "status": "Collated"
+    },
+    {
+      "id": "H-08",
+      "group": "History of Revealed Religion",
+      "title": "Chronological Succession of the Popes",
+      "pages": "63–69",
+      "questions": 0,
+      "words": 2103,
+      "status": "Collated"
+    },
+    {
+      "id": "P1-00",
+      "group": "Part I — On Faith",
+      "title": "Introduction to Christian Doctrine",
+      "pages": "70–72",
+      "questions": 13,
+      "words": 830,
+      "status": "Collated"
+    },
+    {
+      "id": "P1-C1-S1",
+      "group": "Part I — On Faith",
+      "title": "Ch. I §1: Nature and Necessity of Faith",
+      "pages": "73–75",
+      "questions": 8,
+      "words": 646,
+      "status": "Collated"
+    },
+    {
+      "id": "P1-C1-S2",
+      "group": "Part I — On Faith",
+      "title": "Ch. I §2: Object and Rule of Faith",
+      "pages": "75–77",
+      "questions": 9,
+      "words": 638,
+      "status": "Collated"
+    },
+    {
+      "id": "P1-C1-S3",
+      "group": "Part I — On Faith",
+      "title": "Ch. I §3: Mysteries",
+      "pages": "77",
+      "questions": 3,
+      "words": 190,
+      "status": "Collated"
+    },
+    {
+      "id": "P1-C1-S4",
+      "group": "Part I — On Faith",
+      "title": "Ch. I §4: Holy Scripture",
+      "pages": "77–80",
+      "questions": 10,
+      "words": 1061,
+      "status": "Collated"
+    },
+    {
+      "id": "P1-C1-S5",
+      "group": "Part I — On Faith",
+      "title": "Ch. I §5: Tradition",
+      "pages": "80–82",
+      "questions": 7,
+      "words": 539,
+      "status": "Collated"
+    },
+    {
+      "id": "P1-C1-S6",
+      "group": "Part I — On Faith",
+      "title": "Ch. I §6: Qualities of Faith",
+      "pages": "82–84",
+      "questions": 15,
+      "words": 996,
+      "status": "Collated"
+    },
+    {
+      "id": "P1-C2-A1-S1",
+      "group": "Part I — On Faith",
+      "title": "Creed Art. I §1: God and His Attributes",
+      "pages": "85–91",
+      "questions": 32,
+      "words": 2292,
+      "status": "Collated"
+    },
+    {
+      "id": "P1-C2-A1-S2",
+      "group": "Part I — On Faith",
+      "title": "Creed Art. I §2: The Three Divine Persons",
+      "pages": "92–94",
+      "questions": 12,
+      "words": 785,
+      "status": "Collated"
+    },
+    {
+      "id": "P1-C2-A1-S3",
+      "group": "Part I — On Faith",
+      "title": "Creed Art. I §3: Creation and Government of the World",
+      "pages": "94–97",
+      "questions": 13,
+      "words": 1189,
+      "status": "Collated"
+    },
+    {
+      "id": "P1-C2-A1-S4",
+      "group": "Part I — On Faith",
+      "title": "Creed Art. I §4: The Angels",
+      "pages": "98–100",
+      "questions": 10,
+      "words": 740,
+      "status": "Collated"
+    },
+    {
+      "id": "P1-C2-A1-S5",
+      "group": "Part I — On Faith",
+      "title": "Creed Art. I §5: Man and His Fall",
+      "pages": "100–105",
+      "questions": 22,
+      "words": 1645,
+      "status": "Collated"
+    },
+    {
+      "id": "P1-C2-A2-S0",
+      "group": "Part I — On Faith",
+      "title": "Creed Art. II: Jesus Christ, His Only Son",
+      "pages": "105–107",
+      "questions": 8,
+      "words": 803,
+      "status": "Collated"
+    },
+    {
+      "id": "P1-C2-A2-S1",
+      "group": "Part I — On Faith",
+      "title": "Creed Art. II §1: Jesus Christ the Promised Messias",
+      "pages": "107–111",
+      "questions": 11,
+      "words": 1281,
+      "status": "Collated"
+    },
+    {
+      "id": "P1-C2-A2-S2",
+      "group": "Part I — On Faith",
+      "title": "Creed Art. II §2: Jesus Christ, True God",
+      "pages": "111–115",
+      "questions": 11,
+      "words": 1595,
+      "status": "Collated"
+    },
+    {
+      "id": "P1-C2-A3",
+      "group": "Part I — On Faith",
+      "title": "Creed Art. III: Conceived by the Holy Ghost, Born of the Virgin Mary",
+      "pages": "115–118",
+      "questions": 15,
+      "words": 1052,
+      "status": "Collated"
+    },
+    {
+      "id": "P1-C2-A4",
+      "group": "Part I — On Faith",
+      "title": "Creed Art. IV: Suffered under Pontius Pilate",
+      "pages": "118–121",
+      "questions": 15,
+      "words": 1067,
+      "status": "Collated"
+    },
+    {
+      "id": "P1-C2-A5",
+      "group": "Part I — On Faith",
+      "title": "Creed Art. V: Descended into Hell; Rose Again",
+      "pages": "121–124",
+      "questions": 7,
+      "words": 875,
+      "status": "Collated"
+    },
+    {
+      "id": "P1-C2-A6",
+      "group": "Part I — On Faith",
+      "title": "Creed Art. VI: Ascended into Heaven",
+      "pages": "124–125",
+      "questions": 5,
+      "words": 372,
+      "status": "Collated"
+    },
+    {
+      "id": "P1-C2-A7",
+      "group": "Part I — On Faith",
+      "title": "Creed Art. VII: From Thence He Shall Come to Judge",
+      "pages": "125–128",
+      "questions": 11,
+      "words": 1079,
+      "status": "Collated"
+    },
+    {
+      "id": "P1-C2-A8",
+      "group": "Part I — On Faith",
+      "title": "Creed Art. VIII: I Believe in the Holy Ghost",
+      "pages": "128–131",
+      "questions": 13,
+      "words": 1076,
+      "status": "Collated"
+    },
+    {
+      "id": "P1-C2-A9-S1",
+      "group": "Part I — On Faith",
+      "title": "Creed Art. IX §1: The Church & Her Government",
+      "pages": "131–138",
+      "questions": 24,
+      "words": 2618,
+      "status": "Collated"
+    },
+    {
+      "id": "P1-C2-A9-S2",
+      "group": "Part I — On Faith",
+      "title": "Creed Art. IX §2: The Marks of the Church",
+      "pages": "138–142",
+      "questions": 12,
+      "words": 1335,
+      "status": "Collated"
+    },
+    {
+      "id": "P1-C2-A9-S3",
+      "group": "Part I — On Faith",
+      "title": "Creed Art. IX §3: End and Qualities of the Church",
+      "pages": "142–148",
+      "questions": 20,
+      "words": 1888,
+      "status": "Collated"
+    },
+    {
+      "id": "P1-C2-A9-S4",
+      "group": "Part I — On Faith",
+      "title": "Creed Art. IX §4: Salvation in the True Church Alone",
+      "pages": "148–150",
+      "questions": 10,
+      "words": 948,
+      "status": "Collated"
+    },
+    {
+      "id": "P1-C2-A9-S5",
+      "group": "Part I — On Faith",
+      "title": "Creed Art. IX §5: The Communion of Saints",
+      "pages": "150–152",
+      "questions": 10,
+      "words": 617,
+      "status": "Collated"
+    },
+    {
+      "id": "P1-C2-A10",
+      "group": "Part I — On Faith",
+      "title": "Creed Art. X: The Forgiveness of Sins",
+      "pages": "152–153",
+      "questions": 4,
+      "words": 261,
+      "status": "Collated"
+    },
+    {
+      "id": "P1-C2-A11",
+      "group": "Part I — On Faith",
+      "title": "Creed Art. XI: The Resurrection of the Body",
+      "pages": "153–156",
+      "questions": 11,
+      "words": 907,
+      "status": "Collated"
+    },
+    {
+      "id": "P1-C2-A12",
+      "group": "Part I — On Faith",
+      "title": "Creed Art. XII: Life Everlasting",
+      "pages": "156–160",
+      "questions": 14,
+      "words": 1352,
+      "status": "Collated"
+    },
+    {
+      "id": "P2-C1-S0",
+      "group": "Part II — The Commandments",
+      "title": "Ch. I: The Commandments in General & Charity",
+      "pages": "161–162",
+      "questions": 4,
+      "words": 350,
+      "status": "Collated"
+    },
+    {
+      "id": "P2-C1-S1",
+      "group": "Part II — The Commandments",
+      "title": "Ch. I §1: The Love of God",
+      "pages": "162–164",
+      "questions": 10,
+      "words": 837,
+      "status": "Collated"
+    },
+    {
+      "id": "P2-C1-S2",
+      "group": "Part II — The Commandments",
+      "title": "Ch. I §2: The Love of Our Neighbor",
+      "pages": "164–169",
+      "questions": 22,
+      "words": 1555,
+      "status": "Collated"
+    },
+    {
+      "id": "P2-C1-S3",
+      "group": "Part II — The Commandments",
+      "title": "Ch. I §3: Christian Self-Love",
+      "pages": "169–171",
+      "questions": 10,
+      "words": 708,
+      "status": "Collated"
+    },
+    {
+      "id": "P2-C2-00",
+      "group": "Part II — The Commandments",
+      "title": "Ch. II: The Ten Commandments in General",
+      "pages": "171–172",
+      "questions": 5,
+      "words": 365,
+      "status": "Collated"
+    },
+    {
+      "id": "P2-C2-01A",
+      "group": "Part II — The Commandments",
+      "title": "1st Commandment §1: Honor and Worship of God",
+      "pages": "172–177",
+      "questions": 26,
+      "words": 1639,
+      "status": "Collated"
+    },
+    {
+      "id": "P2-C2-01B",
+      "group": "Part II — The Commandments",
+      "title": "1st Commandment §2: Veneration & Invocation of Saints",
+      "pages": "177–182",
+      "questions": 19,
+      "words": 1693,
+      "status": "Collated"
+    },
+    {
+      "id": "P2-C2-02",
+      "group": "Part II — The Commandments",
+      "title": "2nd Commandment: Holy Name of God",
+      "pages": "182–186",
+      "questions": 16,
+      "words": 1388,
+      "status": "Collated"
+    },
+    {
+      "id": "P2-C2-03",
+      "group": "Part II — The Commandments",
+      "title": "3rd Commandment: Keep Holy the Sabbath Day",
+      "pages": "186–189",
+      "questions": 8,
+      "words": 774,
+      "status": "Collated"
+    },
+    {
+      "id": "P2-C2-04",
+      "group": "Part II — The Commandments",
+      "title": "4th Commandment: Honor Father and Mother",
+      "pages": "189–197",
+      "questions": 23,
+      "words": 2637,
+      "status": "Collated"
+    },
+    {
+      "id": "P2-C2-05",
+      "group": "Part II — The Commandments",
+      "title": "5th Commandment: Thou Shalt Not Kill",
+      "pages": "197–200",
+      "questions": 16,
+      "words": 1157,
+      "status": "Collated"
+    },
+    {
+      "id": "P2-C2-06",
+      "group": "Part II — The Commandments",
+      "title": "6th & 9th Commandments: Chastity and Purity",
+      "pages": "200–204",
+      "questions": 13,
+      "words": 1100,
+      "status": "Collated"
+    },
+    {
+      "id": "P2-C2-07",
+      "group": "Part II — The Commandments",
+      "title": "7th Commandment: Justice & Property",
+      "pages": "204–207",
+      "questions": 14,
+      "words": 1007,
+      "status": "Collated"
+    },
+    {
+      "id": "P2-C2-08",
+      "group": "Part II — The Commandments",
+      "title": "8th Commandment: Truthfulness & Reputation",
+      "pages": "207–211",
+      "questions": 16,
+      "words": 1358,
+      "status": "Collated"
+    },
+    {
+      "id": "P2-C2-10",
+      "group": "Part II — The Commandments",
+      "title": "10th Commandment: Coveting Neighbor's Goods",
+      "pages": "211–212",
+      "questions": 4,
+      "words": 290,
+      "status": "Collated"
+    },
+    {
+      "id": "P2-C3-00",
+      "group": "Part II — The Commandments",
+      "title": "Ch. III: The Six Commandments of the Church",
+      "pages": "212–213",
+      "questions": 6,
+      "words": 450,
+      "status": "Collated"
+    },
+    {
+      "id": "P2-C3-01",
+      "group": "Part II — The Commandments",
+      "title": "Church 1st Commandment: Sundays & Holydays",
+      "pages": "213–217",
+      "questions": 10,
+      "words": 1220,
+      "status": "Collated"
+    },
+    {
+      "id": "P2-C3-02",
+      "group": "Part II — The Commandments",
+      "title": "Church 2nd Commandment: Fasting & Abstinence",
+      "pages": "217–221",
+      "questions": 14,
+      "words": 1241,
+      "status": "Collated"
+    },
+    {
+      "id": "P2-C3-03",
+      "group": "Part II — The Commandments",
+      "title": "Church 3rd–6th Commandments: Confession, Easter Duty, Support & Marriage",
+      "pages": "221–223",
+      "questions": 9,
+      "words": 752,
+      "status": "Collated"
+    },
+    {
+      "id": "P2-C4-S1",
+      "group": "Part II — The Commandments",
+      "title": "Ch. IV §1: Sin in General",
+      "pages": "223–226",
+      "questions": 12,
+      "words": 894,
+      "status": "Collated"
+    },
+    {
+      "id": "P2-C4-S2",
+      "group": "Part II — The Commandments",
+      "title": "Ch. IV §2: Different Kinds of Sin (Mortal & Venial)",
+      "pages": "226–229",
+      "questions": 13,
+      "words": 1036,
+      "status": "Collated"
+    },
+    {
+      "id": "P2-C4-S3",
+      "group": "Part II — The Commandments",
+      "title": "Ch. IV §3: Capital Sins & Sins Against the Holy Ghost",
+      "pages": "229–231",
+      "questions": 7,
+      "words": 698,
+      "status": "Collated"
+    },
+    {
+      "id": "P2-C5-S1",
+      "group": "Part II — The Commandments",
+      "title": "Ch. V §1: Virtue (Theological & Cardinal)",
+      "pages": "231–236",
+      "questions": 20,
+      "words": 1387,
+      "status": "Collated"
+    },
+    {
+      "id": "P2-C5-S2",
+      "group": "Part II — The Commandments",
+      "title": "Ch. V §2: Christian Perfection",
+      "pages": "236–241",
+      "questions": 21,
+      "words": 1596,
+      "status": "Collated"
+    },
+    {
+      "id": "P3-C1-S1",
+      "group": "Part III — The Means of Grace",
+      "title": "Ch. I §1: Grace in General & Actual Grace",
+      "pages": "242–244",
+      "questions": 9,
+      "words": 1034,
+      "status": "Collated"
+    },
+    {
+      "id": "P3-C1-S2",
+      "group": "Part III — The Means of Grace",
+      "title": "Ch. I §2: Sanctifying Grace & Justification",
+      "pages": "244–249",
+      "questions": 22,
+      "words": 1292,
+      "status": "Collated"
+    },
+    {
+      "id": "P3-C2-00",
+      "group": "Part III — The Means of Grace",
+      "title": "Ch. II: The Sacraments in General",
+      "pages": "249–252",
+      "questions": 14,
+      "words": 910,
+      "status": "Collated"
+    },
+    {
+      "id": "P3-C2-01",
+      "group": "Part III — The Means of Grace",
+      "title": "Sacrament I: Baptism",
+      "pages": "252–257",
+      "questions": 24,
+      "words": 1774,
+      "status": "Collated"
+    },
+    {
+      "id": "P3-C2-02",
+      "group": "Part III — The Means of Grace",
+      "title": "Sacrament II: Confirmation",
+      "pages": "257–261",
+      "questions": 20,
+      "words": 1368,
+      "status": "Collated"
+    },
+    {
+      "id": "P3-C2-03A",
+      "group": "Part III — The Means of Grace",
+      "title": "Sacrament III §1: Real Presence in the Eucharist",
+      "pages": "261–265",
+      "questions": 17,
+      "words": 1499,
+      "status": "Collated"
+    },
+    {
+      "id": "P3-C2-03B",
+      "group": "Part III — The Means of Grace",
+      "title": "Sacrament III §2: The Holy Sacrifice of the Mass",
+      "pages": "265–272",
+      "questions": 21,
+      "words": 2271,
+      "status": "Collated"
+    },
+    {
+      "id": "P3-C2-03C",
+      "group": "Part III — The Means of Grace",
+      "title": "Sacrament III §3: Holy Communion",
+      "pages": "272–279",
+      "questions": 29,
+      "words": 2343,
+      "status": "Collated"
+    },
+    {
+      "id": "P3-C2-04A",
+      "group": "Part III — The Means of Grace",
+      "title": "Sacrament IV §1: Penance & Examination of Conscience",
+      "pages": "279–283",
+      "questions": 22,
+      "words": 1399,
+      "status": "Collated"
+    },
+    {
+      "id": "P3-C2-04B",
+      "group": "Part III — The Means of Grace",
+      "title": "Sacrament IV §2–3: Contrition & Resolution of Amendment",
+      "pages": "283–288",
+      "questions": 25,
+      "words": 1432,
+      "status": "Collated"
+    },
+    {
+      "id": "P3-C2-04C",
+      "group": "Part III — The Means of Grace",
+      "title": "Sacrament IV §4–5: Confession & Satisfaction",
+      "pages": "288–295",
+      "questions": 33,
+      "words": 2091,
+      "status": "Collated"
+    },
+    {
+      "id": "P3-C2-04D",
+      "group": "Part III — The Means of Grace",
+      "title": "Sacrament IV §6: Indulgences",
+      "pages": "295–298",
+      "questions": 16,
+      "words": 1108,
+      "status": "Collated"
+    },
+    {
+      "id": "P3-C2-05",
+      "group": "Part III — The Means of Grace",
+      "title": "Sacrament V: Extreme Unction",
+      "pages": "298–301",
+      "questions": 15,
+      "words": 1025,
+      "status": "Collated"
+    },
+    {
+      "id": "P3-C2-06",
+      "group": "Part III — The Means of Grace",
+      "title": "Sacrament VI: Holy Orders",
+      "pages": "301–304",
+      "questions": 12,
+      "words": 1244,
+      "status": "Collated"
+    },
+    {
+      "id": "P3-C2-07",
+      "group": "Part III — The Means of Grace",
+      "title": "Sacrament VII: Matrimony",
+      "pages": "304–311",
+      "questions": 18,
+      "words": 1718,
+      "status": "Collated"
+    },
+    {
+      "id": "P3-C3-S1",
+      "group": "Part III — The Means of Grace",
+      "title": "Ch. III §1–2: Prayer in General & Meditation",
+      "pages": "311–315",
+      "questions": 25,
+      "words": 1384,
+      "status": "Collated"
+    },
+    {
+      "id": "P3-C3-S3",
+      "group": "Part III — The Means of Grace",
+      "title": "Ch. III §3: The Lord's Prayer",
+      "pages": "315–319",
+      "questions": 22,
+      "words": 1053,
+      "status": "Collated"
+    },
+    {
+      "id": "P3-C3-S4",
+      "group": "Part III — The Means of Grace",
+      "title": "Ch. III §4: The Angelical Salutation (Hail Mary)",
+      "pages": "319–323",
+      "questions": 16,
+      "words": 1193,
+      "status": "Collated"
+    },
+    {
+      "id": "P3-C4",
+      "group": "Part III — The Means of Grace",
+      "title": "Ch. IV: Sacramentals",
+      "pages": "323–326",
+      "questions": 12,
+      "words": 1027,
+      "status": "Collated"
+    },
+    {
+      "id": "P3-C5",
+      "group": "Part III — The Means of Grace",
+      "title": "Ch. V: Religious Practices and Ceremonies",
+      "pages": "326–329",
+      "questions": 15,
+      "words": 1161,
+      "status": "Collated"
+    },
+    {
+      "id": "REC-01",
+      "group": "Recapitulation",
+      "title": "Recapitulation of Christian Doctrine",
+      "pages": "330",
+      "questions": 0,
+      "words": 167,
+      "status": "Collated"
+    }
+  ]
+}

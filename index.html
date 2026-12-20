@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Deharbe’s Complete Catechism — Lesson-Plan &amp; Study Toolkit</title>
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("cursus-theme");
+        document.documentElement.setAttribute("data-theme", t === "dark" ? "dark" : "light");
+      } catch (e) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Sans:wght@400;500;600&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <main id="desk">
+    <div class="folio-frame">
+      <span class="folio-corner-tr" aria-hidden="true"></span>
+      <span class="folio-corner-bl" aria-hidden="true"></span>
+      <div class="inner">
+        <header class="desk-head">
+          <div class="desk-head-top">
+            <div>
+              <h1><span class="rubric-init">C</span>omplete <span class="rubric-init">C</span>atechism</h1>
+              <p class="lede">
+                Fr. Joseph Deharbe, S.J. (Sixth American Edition, 1924) — Digitized Corpus, Lesson-Plan Toolkit &amp; Examination Reader.
+              </p>
+            </div>
+            <div class="head-actions">
+              <button type="button" class="action-btn" id="btn-export">Export Progress</button>
+              <label class="action-btn" for="input-import" style="cursor:pointer;">
+                Import Progress
+                <input type="file" id="input-import" accept="application/json" hidden>
+              </label>
+              <button type="button" class="theme-btn" id="btn-theme" aria-label="Toggle Light or Dark Theme">Theme: Parchment</button>
+            </div>
+          </div>
+          <div class="ornament-rule" aria-hidden="true">✠</div>
+        </header>
+
+        <nav class="nav-tabs" role="tablist" aria-label="Catechism Workspace">
+          <button type="button" class="nav-tab" role="tab" data-view="planner" aria-selected="true">Lesson-Plan Toolkit</button>
+          <button type="button" class="nav-tab" role="tab" data-view="reader" aria-selected="false">Catechism Reader</button>
+          <button type="button" class="nav-tab" role="tab" data-view="apparatus" aria-selected="false">Catechetical Method Apparatus</button>
+        </nav>
+
+        <!-- VIEW 1: OPERATE (Lesson-Plan Project Management Toolkit) -->
+        <section id="view-planner" aria-label="Lesson-Plan Toolkit">
+          <div class="overall-bar" aria-live="polite">
+            <div class="overall-head">
+              <strong id="overall-label">Curriculum Progress</strong>
+              <span id="overall-stats">Loading sections…</span>
+            </div>
+            <div class="meter" role="progressbar" id="overall-meter" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+              <span class="m-done" id="m-done" style="width:0%"></span>
+              <span class="m-studied" id="m-studied" style="width:0%"></span>
+              <span class="m-prog" id="m-prog" style="width:0%"></span>
+            </div>
+          </div>
+
+          <ul class="vols" id="unit-cards" style="margin-top:16px;"></ul>
+
+          <div class="toolbar" style="margin-top:18px;">
+            <input type="search" id="search-lessons" placeholder="Filter lessons by title, page, or ID…" aria-label="Filter lessons">
+            <select id="filter-group" aria-label="Filter by part">
+              <option value="all">All Parts &amp; Units</option>
+            </select>
+            <select id="filter-status" aria-label="Filter by status">
+              <option value="all">All Statuses</option>
+              <option value="">Not Started</option>
+              <option value="prog">In Progress</option>
+              <option value="studied">Studied / Taught</option>
+              <option value="done">Mastered</option>
+            </select>
+          </div>
+
+          <div id="units-accordion" style="display:grid;gap:14px;margin-top:14px;"></div>
+        </section>
+
+        <!-- VIEW 2: READ (Catechism Reader & Examination) -->
+        <section id="view-reader" aria-label="Catechism Reader" hidden>
+          <div class="reader-layout">
+            <aside class="reader-sidebar" aria-label="Table of Contents">
+              <div style="font:600 0.8rem var(--sans);text-transform:uppercase;letter-spacing:0.05em;color:var(--rubric);margin-bottom:8px;">
+                Contents (86 Lessons)
+              </div>
+              <div id="reader-toc"></div>
+            </aside>
+            <article class="reader-article">
+              <div class="reader-prose" id="reader-content">
+                <p>Select a lesson from the sidebar or the Lesson-Plan Toolkit to begin reading.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- VIEW 3: EXPERIENCE (Anatomy Isometric Instrument Plate) -->
+        <section id="view-apparatus" aria-label="Catechetical Method Apparatus" hidden>
+          <div style="display:grid;gap:14px;">
+            <p class="lede" style="max-width:70ch;">
+              Deharbe’s <em>Complete Catechism</em> unites the <strong>Historical</strong>, <strong>Logical</strong>, and <strong>Liturgical</strong> catechetical methods. Interact with the isometric bench instrument below to inspect each pillar of the syllabus.
+            </p>
+            <iframe
+              id="anatomy-frame"
+              class="plate-iframe"
+              src="assets/anatomy/catechetical-triplex-plate.html"
+              title="Catechetical Triplex Indexer Isometric Instrument"
+              loading="lazy">
+            </iframe>
+          </div>
+        </section>
+
+        <footer class="foot">
+          <span>Deharbe’s Complete Catechism · Sixth American Edition (1924) · Imprimatur: Card. Farley, 1908</span>
+          <span><a href="https://github.com/dmic7995/Deharbe-Catechism" style="color:var(--rubric);">GitHub Repository</a> · <a href="corpus/" style="color:var(--rubric);">Markdown Corpus</a></span>
+        </footer>
+      </div>
+    </div>
+  </main>
+
+  <div class="undo-toast" id="undo-toast" role="status" aria-live="polite" hidden>
+    <span id="undo-msg">Unit updated.</span>
+    <button type="button" id="btn-undo">Undo</button>
+  </div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
