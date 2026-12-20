@@ -252,6 +252,8 @@
     });
   }
 
+  var openStageByGroup = {};
+
   function renderAccordion() {
     var container = document.getElementById("units-accordion");
     var q = (document.getElementById("search-lessons").value || "").toLowerCase().trim();
@@ -276,29 +278,28 @@
       anyRendered = true;
 
       var c = computeCounts(unitSections);
+      var pDone = (c.done / c.total) * 100;
+      var pStudied = (c.studied / c.total) * 100;
+      var pProg = (c.prog / c.total) * 100;
+
       var card = document.createElement("section");
-      card.className = "unit-card";
+      card.className = "cx-nat-sec";
 
-      var head = document.createElement("button");
-      head.type = "button";
-      head.className = "unit-head";
-      head.setAttribute("aria-expanded", "true");
+      var head = document.createElement("div");
+      head.className = "cx-sec-head";
       head.innerHTML =
-        '<span class="unit-title">' + escapeHtml(um.ord + ". " + um.group) + '</span>' +
-        '<span class="unit-stats">' + (c.done + c.studied) + '/' + c.total + ' done · ' + c.qs + ' Q&amp;As · ' + c.words.toLocaleString() + ' words · ~' + c.mins + ' min</span>';
+        '<div>' +
+          '<div class="unit-title">' + escapeHtml(um.ord + ". " + um.group) + '</div>' +
+          '<div class="unit-stats">' + (c.done + c.studied) + '/' + c.total + ' completed · ' + c.qs + ' Q&amp;As · ' + c.words.toLocaleString() + ' words · ~' + c.mins + ' min</div>' +
+        '</div>' +
+        '<div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">' +
+          '<button type="button" class="btn-secondary js-bulk" data-val="prog">Unit In Progress</button>' +
+          '<button type="button" class="btn-secondary js-bulk" data-val="studied">Unit Studied</button>' +
+          '<button type="button" class="btn-secondary js-bulk" data-val="done">Unit Mastered</button>' +
+          '<button type="button" class="btn-secondary js-bulk" data-val="">Reset</button>' +
+        '</div>';
 
-      var bodyWrap = document.createElement("div");
-
-      var bulk = document.createElement("div");
-      bulk.className = "unit-bulk";
-      bulk.innerHTML =
-        '<span style="font:500 0.76rem var(--sans);color:var(--mute);margin-right:4px;">Bulk Unit:</span>' +
-        '<button type="button" class="btn-secondary js-bulk" data-val="prog">Mark In Progress</button>' +
-        '<button type="button" class="btn-secondary js-bulk" data-val="studied">Mark Studied</button>' +
-        '<button type="button" class="btn-secondary js-bulk" data-val="done">Mark Mastered</button>' +
-        '<button type="button" class="btn-secondary js-bulk" data-val="">Reset</button>';
-
-      bulk.querySelectorAll(".js-bulk").forEach(function (b) {
+      head.querySelectorAll(".js-bulk").forEach(function (b) {
         b.addEventListener("click", function () {
           var snap = JSON.stringify(state);
           var val = b.getAttribute("data-val");
@@ -308,65 +309,119 @@
         });
       });
 
-      var ul = document.createElement("ul");
-      ul.className = "lesson-list";
+      var meter = document.createElement("div");
+      meter.className = "meter";
+      meter.style.height = "4px";
+      meter.innerHTML =
+        '<span class="m-done" style="width:' + pDone.toFixed(1) + '%"></span>' +
+        '<span class="m-studied" style="width:' + pStudied.toFixed(1) + '%"></span>' +
+        '<span class="m-prog" style="width:' + pProg.toFixed(1) + '%"></span>';
+
+      var rail = document.createElement("div");
+      rail.className = "cx-rail";
+      rail.setAttribute("role", "listbox");
+      rail.setAttribute("aria-label", um.group + " lessons");
+
+      var stage = document.createElement("div");
+      stage.className = "cx-stage";
+      var activeId = openStageByGroup[um.group] || null;
+      if (activeId && !unitSections.some(function (s) { return s.id === activeId; })) {
+        activeId = null;
+      }
+      stage.hidden = !activeId;
+
+      function renderStage(sec) {
+        if (!sec) {
+          stage.hidden = true;
+          stage.innerHTML = "";
+          return;
+        }
+        stage.hidden = false;
+        var st = getStatus(sec.id);
+        var note = getNote(sec.id);
+        stage.innerHTML =
+          '<div class="cx-stage-head">' +
+            '<div>' +
+              '<div style="font:600 0.76rem var(--sans);color:var(--rubric);text-transform:uppercase;letter-spacing:0.05em;">' + escapeHtml(sec.id) + ' · pp. ' + escapeHtml(sec.pages) + '</div>' +
+              '<h3 style="margin:2px 0 0;font-size:1.25rem;">' + escapeHtml(sec.title) + '</h3>' +
+              (note ? '<div style="font:400 0.82rem var(--sans);color:var(--mute);margin-top:3px;">Note: ' + escapeHtml(note) + '</div>' : '') +
+            '</div>' +
+            '<div class="lesson-controls">' +
+              '<select class="status-select" aria-label="Status for ' + escapeAttr(sec.title) + '">' +
+                '<option value=""' + (st === "" ? " selected" : "") + '>Not Started</option>' +
+                '<option value="prog"' + (st === "prog" ? " selected" : "") + '>In Progress</option>' +
+                '<option value="studied"' + (st === "studied" ? " selected" : "") + '>Studied / Taught</option>' +
+                '<option value="done"' + (st === "done" ? " selected" : "") + '>Mastered</option>' +
+              '</select>' +
+              '<button type="button" class="btn-secondary js-note">Note</button>' +
+              '<button type="button" class="btn-primary js-read">Open in Reader</button>' +
+              '<button type="button" class="btn-secondary js-close-stage" aria-label="Close stage">Close</button>' +
+            '</div>' +
+          '</div>' +
+          '<div class="cx-stage-preview">Loading lesson preview…</div>';
+
+        stage.querySelector(".status-select").addEventListener("change", function (ev) {
+          setStatus(sec.id, ev.target.value);
+          renderAll();
+        });
+        stage.querySelector(".js-note").addEventListener("click", function () {
+          var next = window.prompt("Lesson plan note / target date for " + sec.title + ":", getNote(sec.id));
+          if (next !== null) {
+            setNote(sec.id, next);
+            renderStage(sec);
+          }
+        });
+        stage.querySelector(".js-read").addEventListener("click", function () {
+          openLessonInReader(sec.id);
+          switchView("reader");
+        });
+        stage.querySelector(".js-close-stage").addEventListener("click", function () {
+          openStageByGroup[um.group] = null;
+          renderAccordion();
+        });
+
+        loadChunk(sec.chunk).then(function (chunkData) {
+          var full = chunkData.find(function (item) { return item.id === sec.id; });
+          var prevEl = stage.querySelector(".cx-stage-preview");
+          if (!prevEl || !full) return;
+          var snippet = full.items.slice(0, 6).map(function (it) {
+            if (it.k === "q") return '<p style="margin:0.4rem 0;color:var(--rubric);font-weight:600;">' + escapeHtml(it.text) + '</p>';
+            if (it.k === "a") return '<p style="margin:0.2rem 0 0.6rem;">' + escapeHtml(it.text) + '</p>';
+            return '<p style="margin:0.3rem 0;">' + escapeHtml(it.text) + '</p>';
+          }).join("");
+          prevEl.innerHTML = snippet || '<p style="margin:0;color:var(--mute);">Open in Reader to view full text.</p>';
+        });
+      }
 
       unitSections.forEach(function (s) {
         var st = getStatus(s.id);
-        var li = document.createElement("li");
-        li.className = "lesson-row";
-        li.setAttribute("data-status", st);
-        var note = getNote(s.id);
+        var tile = document.createElement("button");
+        tile.type = "button";
+        tile.className = "cx-subtile";
+        tile.setAttribute("data-status", st);
+        tile.setAttribute("aria-selected", activeId === s.id ? "true" : "false");
+        tile.innerHTML =
+          '<span class="lesson-badge" style="align-self:flex-start;">' + escapeHtml(s.id) + '</span>' +
+          '<span class="cx-subtile-title">' + escapeHtml(s.title) + '</span>' +
+          '<span class="cx-subtile-meta">pp. ' + escapeHtml(s.pages) + ' · ' + s.questions_count + ' Qs · ' + escapeHtml(STATUS_LABELS[st]) + '</span>';
 
-        li.innerHTML =
-          '<span class="lesson-badge">' + escapeHtml(s.id) + '</span>' +
-          '<div class="lesson-info">' +
-            '<p class="lesson-name">' + escapeHtml(s.title) + '</p>' +
-            '<div class="lesson-sub">pp. ' + escapeHtml(s.pages) + ' · ' + s.questions_count + ' Q&amp;As · ~' + s.est_minutes + ' min' +
-            (note ? ' · <em>Note: ' + escapeHtml(note) + '</em>' : '') + '</div>' +
-          '</div>' +
-          '<div class="lesson-controls">' +
-            '<select class="status-select" aria-label="Status for ' + escapeAttr(s.title) + '">' +
-              '<option value=""' + (st === "" ? " selected" : "") + '>Not Started</option>' +
-              '<option value="prog"' + (st === "prog" ? " selected" : "") + '>In Progress</option>' +
-              '<option value="studied"' + (st === "studied" ? " selected" : "") + '>Studied / Taught</option>' +
-              '<option value="done"' + (st === "done" ? " selected" : "") + '>Mastered</option>' +
-            '</select>' +
-            '<button type="button" class="btn-secondary js-note">Note</button>' +
-            '<button type="button" class="btn-primary js-read">Read</button>' +
-          '</div>';
-
-        li.querySelector(".status-select").addEventListener("change", function (ev) {
-          setStatus(s.id, ev.target.value);
-          renderAll();
+        tile.addEventListener("click", function () {
+          openStageByGroup[um.group] = (openStageByGroup[um.group] === s.id) ? null : s.id;
+          renderAccordion();
         });
 
-        li.querySelector(".js-note").addEventListener("click", function () {
-          var next = window.prompt("Lesson plan note / target date for " + s.title + ":", getNote(s.id));
-          if (next !== null) {
-            setNote(s.id, next);
-            renderAccordion();
-          }
-        });
-
-        li.querySelector(".js-read").addEventListener("click", function () {
-          openLessonInReader(s.id);
-          switchView("reader");
-        });
-
-        ul.appendChild(li);
+        rail.appendChild(tile);
       });
 
-      head.addEventListener("click", function () {
-        var exp = head.getAttribute("aria-expanded") === "true";
-        head.setAttribute("aria-expanded", exp ? "false" : "true");
-        bodyWrap.hidden = exp;
-      });
+      if (activeId) {
+        var activeSec = unitSections.find(function (s) { return s.id === activeId; });
+        if (activeSec) renderStage(activeSec);
+      }
 
-      bodyWrap.appendChild(bulk);
-      bodyWrap.appendChild(ul);
       card.appendChild(head);
-      card.appendChild(bodyWrap);
+      card.appendChild(meter);
+      card.appendChild(rail);
+      card.appendChild(stage);
       container.appendChild(card);
     });
 
