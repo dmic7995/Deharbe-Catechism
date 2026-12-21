@@ -3,7 +3,7 @@
 - **Section ID:** `P1-C2-A12`
 - **Group:** Part I — On Faith
 - **Pages (6th American Ed., 1924):** 156–160
-- **Questions:** 14 | **Words:** 1352
+- **Questions:** 14 | **Words:** 1346
 
 ---
 
@@ -45,17 +45,13 @@ Such a life is called in the Holy Scripture the second (eternal) death. 'The fea
 
 **Answer:** * A place of torments^ (Luke xvi. 28) ; 'an everlasting punishment^ (Matt. xxv. 46); an 'unquenchable £re' (Mark ix. 44) ; 'the exterior darkness, where there shall be weeping and gnashing of teeth ' (Matt. viii. 12).
 
-7. Who shall be condemned to the torments of hell? Every one who dies an enemy of God — that is, who
-
-dies in mortal sin.
+7. Who shall be condemned to the torments of hell? Every one who dies an enemy of God — that is, who dies in mortal sin.
 
 *He that committeth sin is of the devil' (1 John iii. 8) ; therefore, he also deserves to be punished like the devil. (Comp. Matt. xxix. 41.)
 
 ### 8. What sort of pains shall the souls of the damned suffer?
 
-**Answer:** 1. Internal torture and despair at the thought of all the evil they have done, and of the many graces they have abused (Wisd. v. 1-15; Matt. viii. ^12); 2. Unspeakable sadness and misery, because they have, by their own fault, forfeited eternal happiness in Heaven (Luke xiii. 25-28) ; 3. Perpetual horror 01 the dismal
-
-company of the devils and of all the damned (Matt. XXV. 41) ; and 4. The most intolerable torments and pangs, without any hope of relief or end; for their fire shall not be extinguished, and their worm shall not die (Mark ix. 45; Apoc. xx. 9, 10).
+**Answer:** 1. Internal torture and despair at the thought of all the evil they have done, and of the many graces they have abused (Wisd. v. 1-15; Matt. viii. ^12); 2. Unspeakable sadness and misery, because they have, by their own fault, forfeited eternal happiness in Heaven (Luke xiii. 25-28) ; 3. Perpetual horror 01 the dismal company of the devils and of all the damned (Matt. XXV. 41) ; and 4. The most intolerable torments and pangs, without any hope of relief or end; for their fire shall not be extinguished, and their worm shall not die (Mark ix. 45; Apoc. xx. 9, 10).
 
 'And the rich man also died, and he was buried in hell. And lifting up his eyes when he was in torments, he saw Abraham afar off, and Lazarus in his bosom; and he cried, and said: Father Abraham, have mercy on me, and send Lazarus, that he may dip the tip of his finger in water, to cool my tongue; tor I am tormented in this flame/ etc. (Luke xvi. 22-24).
 
@@ -69,9 +65,7 @@ company of the devils and of all the damned (Matt. XXV. 41) ; and 4. The most in
 
 **Answer:** 1. Because the offence against the infinite Majesty of God demands of His justice a punishment without end ; 2. Because all who die in sin remain eternally obdurate in sin;^ 3. Because God, in virtue of His holiness, hates evil no less than He loves what is good, and therefore punishes vice eternally, as He eternally rewards virtue; and 4. Because only the everlasting pains of hell are a sufficient means to deter man, even in secret, from evil.-
 
-^ Sin remains as a propensity to sin, though it can no more be committed in deed (Innocent III.). ^ God showed also mercy
-
-to us when He created hell, whereby He will prevent us from being wicked (St. John Chrysost.).
+^ Sin remains as a propensity to sin, though it can no more be committed in deed (Innocent III.). ^ God showed also mercy to us when He created hell, whereby He will prevent us from being wicked (St. John Chrysost.).
 
 ### 11. Will the pains of all the damned be equal?
 
@@ -101,10 +95,6 @@ to us when He created hell, whereby He will prevent us from being wicked (St. Jo
 
 ### 16. Why do we conclude the Apostles' Creed with this word?
 
-**Answer:** In order to declare that we firmly believe all that is
-
-160 CATECHISM OF THE CATHOLIC EELIGION
-
-contained in the twelve Articles of the Creed, and that we are determined to live according 'to this belief, and to die in it.
+**Answer:** In order to declare that we firmly believe all that is contained in the twelve Articles of the Creed, and that we are determined to live according 'to this belief, and to die in it.
 
 > *Application. Often consider, especially at the hour of temptation, this serious truth : ^ Once lost, lost for ever^; or this one: ^Momentary joy brings on eternal pain, but short pain eternal joy'; and these words of Jesus Christ : ' The kingdom of Heaven suffereth violence^, and the violent bear it away^ (Matt. xi. 12).*

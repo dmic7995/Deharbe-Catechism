@@ -3,7 +3,7 @@
 - **Section ID:** `P3-C2-02`
 - **Group:** Part III — The Means of Grace
 - **Pages (6th American Ed., 1924):** 257–261
-- **Questions:** 20 | **Words:** 1368
+- **Questions:** 20 | **Words:** 1362
 
 ---
 
@@ -55,9 +55,7 @@ The Holy Scripture reckons the doctrine of Confirmation, as well as that of Bapt
 
 ### 6. How does the Bishop anoint those to be confirmed?
 
-**Answer:** He makes the sign of the Cross with holy chrism upon
-
-the forehead of each one, saying at the same time : ^ X., I sign thee with the sign of the Cross, and I confirm thee with the chrism of salvation, in the name of the Father, and of the Son, and of tlie Holy Ghost/
+**Answer:** He makes the sign of the Cross with holy chrism upon the forehead of each one, saying at the same time : ^ X., I sign thee with the sign of the Cross, and I confirm thee with the chrism of salvation, in the name of the Father, and of the Son, and of tlie Holy Ghost/
 
 ### 7. Of what does the chrism, blessed by the Bishop, consist?
 
@@ -89,8 +87,6 @@ Whatever has been instituted by God for the sanctification of all must also arde
 
 13. Who is capable of receiving Confirmation? Every one who is baptized.
 
-260 CATECHISM OF THE CATHOLIC EELIGION
-
 ### 14. How is a person to prepare himself for receiving the Sacrament of Confirmation?
 
 **Answer:** 1. He must cleanse his conscience at least from all grievous sins ; 2. He must get himself well instructed in the fundamental truths of our faith, particularly in those which regard this Sacrament; and 3. He must heartily desire the grace of the Holy Ghost, and, for that purpose, he must fervently pray, and perform good works.
@@ -111,8 +107,6 @@ The Sponsor enters into this engagement by laying his hand on the right shoulder
 
 ### 18. What qualities does the Church require in the Godfathers and Godmothers of those who are confirmed?
 
-**Answer:** They must be Catholics, must have been confirmed, be blameless in their conduct, and of such age that they are able to fulfil their duties as Sponsors. Parents cannot
-
-he the Sponsors of their children; and the Sponsor in Confirmation is to be different from the Sponsor in Baptism.
+**Answer:** They must be Catholics, must have been confirmed, be blameless in their conduct, and of such age that they are able to fulfil their duties as Sponsors. Parents cannot he the Sponsors of their children; and the Sponsor in Confirmation is to be different from the Sponsor in Baptism.
 
 > *Application. Pray frequently and earnestly that the Gifts of the Holy Ghost may be strengthened in you. Perform without fear all the duties of a Catholic Christian. Should you have to suifer ignominy and persecution on account of your faith, consider it an honor, and rejoice in it after the example of the Apostles (Acts v. 41).*

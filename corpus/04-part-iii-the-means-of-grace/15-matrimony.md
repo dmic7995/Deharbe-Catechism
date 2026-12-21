@@ -3,7 +3,7 @@
 - **Section ID:** `P3-C2-07`
 - **Group:** Part III — The Means of Grace
 - **Pages (6th American Ed., 1924):** 304–311
-- **Questions:** 18 | **Words:** 1718
+- **Questions:** 18 | **Words:** 1717
 
 ---
 
@@ -13,9 +13,7 @@
 
 **Answer:** jMatrimony is a Sacrament by which two single persons, man and woman, are married to each other, and
 
-306 CATECHISM OF THE CATHOLIC KELIGION
-
-receive grace from God to discharge the duties of their state faithfully until death.
+306 CATECHISM OF THE CATHOLIC KELIGION receive grace from God to discharge the duties of their state faithfully until death.
 
 ### 7. How is this Sacrament received?
 
@@ -39,9 +37,7 @@ receive grace from God to discharge the duties of their state faithfully until d
 
 2. That they break the most sacred bond by which, according to God's disposal, human society is united and kept together;
 
-3. That they disturb domestic peace, hinder the good
-
-education of their children, and destroy the happiness of the whole family; and
+3. That they disturb domestic peace, hinder the good education of their children, and destroy the happiness of the whole family; and
 
 4. That they expose themselves to the danger of falling into disgrace and misery, and all sorts of sins and vices, and even of being severely chastised, and ultimately entirely rejected by God Himself.
 
@@ -85,9 +81,7 @@ The engagement must be in writing and signed by th two parties^ in presence of t
 
 **Answer:** It is one that is entirely destitute of effect in the eye of Crod and of the Church.
 
-15. What should they do who are married invalidly? They should go at once to the priest and be properl
-
-married, or else separate.
+15. What should they do who are married invalidly? They should go at once to the priest and be properl married, or else separate.
 
 ### 16. What things make a marriage invalid?
 
@@ -107,9 +101,7 @@ married, or else separate.
 
 20. How many kinds of impediments are there? There are two kiiids :
 
-1. Such as render the marriage illegal, as for instanc
-
-irtain vows, and difference of religion between the arties where both are baptized.
+1. Such as render the marriage illegal, as for instanc irtain vows, and difference of religion between the arties where both are baptized.
 
 2. Such as render it not only illegal, but null if atmipted. These are : lack of proper age, physical inipacity, bond of previous marriage still existing, dif^rence of religion between a Catholic and an unbaptized erson, sacred orders, solemn religious profession, relaonship by blood or marriage, spiritual relationship, ublic propriety, abduction and crime.
 
@@ -129,9 +121,7 @@ That the reasons must be weighty, is evident from the ecree of the Council of Tr
 
 ### 24. Why does the Church disapprove of such marages?
 
-**Answer:** 1. Because the Catholic party is exposed to great dan-
-
-ger of either losing the faith or of becoming indifferent ;
+**Answer:** 1. Because the Catholic party is exposed to great danger of either losing the faith or of becoming indifferent ;
 
 2. Because the Catholic education of the children is generally deficient, and not seldom impossible;
 
@@ -145,9 +135,7 @@ ger of either losing the faith or of becoming indifferent ;
 
 **Answer:** On these: 1. That the Catholic party be allowed the free exercise of religion; 2. That all the children be brought up in the Catholic religion (Briefs of Pius YIII. and Gregory XVI.) ; and 3. That the Catholic party earnestly endeavor to gain by persuasion the nonCatholic consort to the true Church.
 
-20. Is the Church obliged to require such conditions ? Yes ; otherwise she would either be indifferent to the
-
-eternal welfare of her children, or deny that she alone is the true saving Church.
+20. Is the Church obliged to require such conditions ? Yes ; otherwise she would either be indifferent to the eternal welfare of her children, or deny that she alone is the true saving Church.
 
 ### 21. Can, then, a person never be permitted to contract a mixed marriage, unless the Catholic education of the children be previously secured ?
 

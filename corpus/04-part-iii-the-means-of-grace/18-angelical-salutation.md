@@ -3,7 +3,7 @@
 - **Section ID:** `P3-C3-S4`
 - **Group:** Part III — The Means of Grace
 - **Pages (6th American Ed., 1924):** 319–323
-- **Questions:** 16 | **Words:** 1193
+- **Questions:** 17 | **Words:** 1186
 
 ---
 
@@ -39,9 +39,7 @@
 
 ### 55. Why do we address Mary by these words: "Full ^i grace"?
 
-**Answer:** 1. Because Mary received great grace, even before h^''*
-
-birth; 2. Because she always increased in grace; and 3. Because she brought forth the Author of all grace ?
+### 1. Because Mary received great grace, even before h^''* birth; 2. Because she always increased in grace; and 3. Because she brought forth the Author of all grace ?
 
 ### 56. Why do we say: *The Lord is With thee'?
 
@@ -71,9 +69,7 @@ birth; 2. Because she always increased in grace; and 3. Because she brought fort
 
 ### 61. Why should, we often pray for a happy death?
 
-**Answer:** 1. Because our eternal salvation depends on the last moments of our life; 2. Because, at that critical time, the temptations are commonly more violent and more dan-
-
-gerous; and 3. Because perseverance to the end of life is a special grace, for which we ought continually to pray (Counc. of Trent, Sess. 6, Can. vi. 22).
+**Answer:** 1. Because our eternal salvation depends on the last moments of our life; 2. Because, at that critical time, the temptations are commonly more violent and more dangerous; and 3. Because perseverance to the end of life is a special grace, for which we ought continually to pray (Counc. of Trent, Sess. 6, Can. vi. 22).
 
 ### 62. Is the Blessed Virgin powerful with God?
 
@@ -102,8 +98,6 @@ Even if we live in countries or in places where such public signal is not given,
 ### 64. Why do we say this prayer?
 
 **Answer:** 1. To give thanks to God for the Incarnation of
-
-322 CATECHISM OF THE CATHOLIC EELIGION
 
 Christ; and 2. To honor the Blessed Virgin, and to recommend ourselves to her protection. 65. What is the * Rosary'?
 

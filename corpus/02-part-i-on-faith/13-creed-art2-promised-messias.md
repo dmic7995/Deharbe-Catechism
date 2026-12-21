@@ -3,7 +3,7 @@
 - **Section ID:** `P1-C2-A2-S1`
 - **Group:** Part I — On Faith
 - **Pages (6th American Ed., 1924):** 107–111
-- **Questions:** 11 | **Words:** 1281
+- **Questions:** 11 | **Words:** 1274
 
 ---
 
@@ -19,9 +19,7 @@ We know it because in Him has been fulfilled all that the prophets have foretold
 
 ### 11. How did they indicate the time of His coming?
 
-**Answer:** The Prophet Daniel (ix. 24, etc.) foretold that not ^uite seventy weeks of years — i.e., 490 years — should elapse from the time when it was commanded that Jerusalem should be rebuilt, until the death of Christ; 2. Jacob prophesied that at the time of the coming of the Messias the sceptre should have been taken away from Juda. Others again foretold that then tlie Temple of Jerusalem should still exist, and the world be in great
-
-expectation. And all this was exactly fulfilled in Jesus {Short Hist, of Revealed Rel., 8 and 18).
+**Answer:** The Prophet Daniel (ix. 24, etc.) foretold that not ^uite seventy weeks of years — i.e., 490 years — should elapse from the time when it was commanded that Jerusalem should be rebuilt, until the death of Christ; 2. Jacob prophesied that at the time of the coming of the Messias the sceptre should have been taken away from Juda. Others again foretold that then tlie Temple of Jerusalem should still exist, and the world be in great expectation. And all this was exactly fulfilled in Jesus {Short Hist, of Revealed Rel., 8 and 18).
 
 ### 12. What did they prophesy of His birth?
 
@@ -73,8 +71,4 @@ The prophets did indeed promise a great King, but not a king of this world, as t
 
 **Answer:** 1. His Passion and Death were prefigured by Abel, Isaac, Joseph, David, the Paschal Lamb, the Propitiatory Sacrifice, and the Brazen Serpent; 2. His Priesthood chiefly by Melchisedech ; 3. His office of Prophet and Mediator by Moses; 4. His Resurrection by Jonas in the whale's belly; and 5. His Church and the Holy Sacra» ments by the Ark, the Red Sea, the Manna, and the Temple with its various appurtenances and sacrificea (Hebr. ix.).
 
-> *Application. How happy you are to know and possess the promised Saviour of the world, for whom the holy Patriarchs sighed so long and so ardently ! May He al-*
-
-CATECHISM OF THE CATHOLIC EELIGION 111
-
-ways find in your heart a dwelling agreeable to Him! Endeavor, therefore, at all times, and especially during the holy season of Advent, to prepare it well for Him.
+> *Application. How happy you are to know and possess the promised Saviour of the world, for whom the holy Patriarchs sighed so long and so ardently ! May He always find in your heart a dwelling agreeable to Him! Endeavor, therefore, at all times, and especially during the holy season of Advent, to prepare it well for Him.*

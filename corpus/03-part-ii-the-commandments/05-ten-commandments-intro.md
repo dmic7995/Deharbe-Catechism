@@ -3,7 +3,7 @@
 - **Section ID:** `P2-C2-00`
 - **Group:** Part II — The Commandments
 - **Pages (6th American Ed., 1924):** 171–172
-- **Questions:** 5 | **Words:** 365
+- **Questions:** 5 | **Words:** 359
 
 ---
 
@@ -40,8 +40,6 @@ CHAPTER 11. On the Ten Commandments of God.
 ### 3. Why are we Christians also bound to keep these Commandments of the Old Law?
 
 **Answer:** 1. Because Christ is not come * to destroy the law.
-
-172 CATECHISM OF THE CATHOLIC EELIGION
 
 but to fulfil it' (Matt. v. 17) — i.e., to confirm it, and to teach us how to observe it perfectly; and 2. Because the Ten Commandments contain that law which already binds all men, since it is grounded in human nature, and has been written by God in all human hearts (Eom. ii. 15).
 

@@ -3,7 +3,7 @@
 - **Section ID:** `H-00`
 - **Group:** History of Revealed Religion
 - **Pages (6th American Ed., 1924):** 3–6
-- **Questions:** 0 | **Words:** 876
+- **Questions:** 0 | **Words:** 870
 
 ---
 
@@ -39,8 +39,6 @@ This divine revelation is " contained in the written books and unwritten traditi
 
 The books containing this revelation are called the .Bible. The Bible consists of two parts, the Old and the
 
-4 CATECHISM OF THE CATHOLIC EELIGION
-
 Kew Testament. The Old Testament contains the revelations made in the beginning to man^ and those which Ood made subsequently through the Patriarchs and the prophets of Israel before the coming of Christ. The jCSTew Testament, written by the Apostles and Evangelists, records the life of our Lord Jesus Christ, the foundation of His Church and the early events of her history.
 
 Frequently the true sense of the Scriptures is obscure. Sometimes the words are to be taken in their exact litr eral meaning; at other times they are figurative. The sacred writers, as Pope Leo XIII. has said,^ put down what God, speaking to men, signified in the way that men could understand and were accustomed to.
@@ -49,9 +47,7 @@ The Church alone, guided by the Holy Ghost, can infallibly declare what is the t
 
 * The Study of Holy Scripture. Encyclical ' ' Providentissi* mus Deus. "
 
-CATECHISM OF THE CATHOLIC RELIGION" 5
-
-right to pronounce with authority upon what is the meaning of God's words in that particular case.
+CATECHISM OF THE CATHOLIC RELIGION" 5 right to pronounce with authority upon what is the meaning of God's words in that particular case.
 
 The Council of the Vatican declares " that in matters of faith and morals, appertaining to the building up of Christian doctrine, that is to be held as the true sense of Holy Scripture which our holy Mother Church hath held and holds, to whom it belongs to judge of the true sense and interpretation of the Holy Scripture: and, therefore, that it is permitted to no one to interpret the Sacred Scripture contrary to this sense or likewise contrary to the unanimous consent of the Fathers." (Dogmatic Constitution on the Catholic Faith, 11.)
 

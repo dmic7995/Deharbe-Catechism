@@ -3,7 +3,7 @@
 - **Section ID:** `P2-C4-S1`
 - **Group:** Part II — The Commandments
 - **Pages (6th American Ed., 1924):** 223–226
-- **Questions:** 12 | **Words:** 894
+- **Questions:** 12 | **Words:** 888
 
 ---
 
@@ -37,13 +37,9 @@ Some sins in the Holy Scripture are compared to motes, and others to beams (Matt
 
 **Answer:** We commit venial sin when we transgress the Law of God in a matter not of grave importance, or when our transgression is not quite voluntary.
 
-7. When is the transgression not quite voluntary? When with our understanding we do not sufficiently
+7. When is the transgression not quite voluntary? When with our understanding we do not sufficiently perceive the evil, or, with our will, we do not fully consent to it.
 
-perceive the evil, or, with our will, we do not fully consent to it.
-
-8. Why are lesser sins called * venial ' sins? Because they can be forgiven more easily, and even
-
-without confession.
+8. Why are lesser sins called * venial ' sins? Because they can be forgiven more easily, and even without confession.
 
 ### 9. Should we dread only mortal sins?
 
@@ -77,11 +73,7 @@ without confession.
 
 ### 14. What are the consequences of mortal sin?
 
-**Answer:** Mortal sin, 1. Separates us from God, and deprives us of His love and friendship; 2. It disfigures in us the
-
-226 CATECHISM OF THE CATHOLIC EELIGION
-
-image of God, and disturbs the peace of our conscience ; 3. It robs us of all merits, and of our heirship to Heaven; and 4. It draws upon us the judgments of God, and, lastly, eternal damnation.
+**Answer:** Mortal sin, 1. Separates us from God, and deprives us of His love and friendship; 2. It disfigures in us the image of God, and disturbs the peace of our conscience ; 3. It robs us of all merits, and of our heirship to Heaven; and 4. It draws upon us the judgments of God, and, lastly, eternal damnation.
 
 'They that commit sin and iniquity are enemies of their own soul' (Tob. xii. 10). — Examples: Cain, Antiochus, Judas. Parable of the rich man.
 

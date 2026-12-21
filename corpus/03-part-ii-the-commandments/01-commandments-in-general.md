@@ -3,7 +3,7 @@
 - **Section ID:** `P2-C1-S0`
 - **Group:** Part II — The Commandments
 - **Pages (6th American Ed., 1924):** 161–162
-- **Questions:** 4 | **Words:** 350
+- **Questions:** 4 | **Words:** 344
 
 ---
 
@@ -30,8 +30,6 @@ The Commandments in General and the Chief Commandment of Charity.
 We know it, 1. Because God inflicts eternal punishment upon those who break them ; and 2. Because there have been at all times Saints who faithfully observed them.
 
 1. 'And that servant who knew the will of his lord, and did not according to his will, shall be beaten with many stripes' (Luke xii. 47). 2. It is written of Zachary and Elizabeth: 'And they were both just before God, walking in all the commandments and justifications of the Lord without blame' (Luke 1.6).
-
-162 CATECHISM OF THE CATHOLIC EELIGION
 
 ### 4. Is there one chief Commandment that includes all the others?
 

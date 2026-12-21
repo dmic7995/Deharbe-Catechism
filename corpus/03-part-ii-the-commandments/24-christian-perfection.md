@@ -3,7 +3,7 @@
 - **Section ID:** `P2-C5-S2`
 - **Group:** Part II — The Commandments
 - **Pages (6th American Ed., 1924):** 236–241
-- **Questions:** 21 | **Words:** 1596
+- **Questions:** 21 | **Words:** 1584
 
 ---
 
@@ -24,8 +24,6 @@
 **Answer:** Christian Perfection consists in this: that, free from all inordinate love of the world and of ourselves, we love God above all, and all in God.
 
 ' What have I in Heaven? and besides Thee what do I desire upon earth? Thou art the God of my heart, and the God that is my portion for ever' (Psalm Ixxii, 25, 26).
-
-CATECHISM OF THE CATHOLIC EELIGION 237
 
 ### 27. Which is in general the way to Perfection?
 
@@ -59,9 +57,7 @@ See Matt. xix. 10-12. 'Now concerning virgins, I have no commandment of the Lord
 
 ### 33. Why are the Evangelical Counsels special means of Perfection?
 
-**Answer:** 1. Because by them the chief obstacles to Christian Perfection are removed — namelv, the inordinate love
-
-and desire of earthly goods, sensual pleasures, and the pride of independence; and 2. Because by them man sacrifices to the Lord his God all that he has and is : his exterior goods, by the vow of poverty; his body, by the vow of chastity; and his mind or will, by the vow of obedience.
+**Answer:** 1. Because by them the chief obstacles to Christian Perfection are removed — namelv, the inordinate love and desire of earthly goods, sensual pleasures, and the pride of independence; and 2. Because by them man sacrifices to the Lord his God all that he has and is : his exterior goods, by the vow of poverty; his body, by the vow of chastity; and his mind or will, by the vow of obedience.
 
 Of these Evangelical Counsels our Divine Redeemer meant to speak when He said: 'All men take not this word, but they to whom it is given' (Matt, xix, 11).
 
@@ -84,8 +80,6 @@ The Secular Clergy also, when they receive the Greater Orders, bind themselves t
 ### 37. Which are the Eight Beatitudes?
 
 **Answer:** 1. 'Blessed are the poor in spirit; for theirs is the kingdom of Heaven.
-
-CATECHISM OF THE CATHOLIC EELIGION 239
 
 2. Blessed are the meek; for they shall possess the land.
 

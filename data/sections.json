@@ -6,10 +6,10 @@
     "pages": "iii–iv",
     "corpus_path": "corpus/00-front-matter/01-preface.md",
     "chunk": "part-00-history",
-    "items_count": 6,
+    "items_count": 13,
     "questions_count": 0,
     "exam_count": 0,
-    "words": 485,
+    "words": 560,
     "est_minutes": 10
   },
   {
@@ -19,10 +19,10 @@
     "pages": "iv–viii",
     "corpus_path": "corpus/00-front-matter/02-teaching-of-the-catechism.md",
     "chunk": "part-00-history",
-    "items_count": 13,
+    "items_count": 9,
     "questions_count": 0,
     "exam_count": 0,
-    "words": 1185,
+    "words": 1174,
     "est_minutes": 10
   },
   {
@@ -45,10 +45,10 @@
     "pages": "3–6",
     "corpus_path": "corpus/01-history-of-revealed-religion/00-introduction.md",
     "chunk": "part-00-history",
-    "items_count": 25,
+    "items_count": 23,
     "questions_count": 0,
     "exam_count": 0,
-    "words": 876,
+    "words": 870,
     "est_minutes": 10
   },
   {
@@ -58,10 +58,10 @@
     "pages": "7–11",
     "corpus_path": "corpus/01-history-of-revealed-religion/01-before-christ-adam-to-moses.md",
     "chunk": "part-00-history",
-    "items_count": 29,
-    "questions_count": 5,
-    "exam_count": 3,
-    "words": 1620,
+    "items_count": 25,
+    "questions_count": 1,
+    "exam_count": 8,
+    "words": 1613,
     "est_minutes": 10
   },
   {
@@ -71,10 +71,10 @@
     "pages": "11–18",
     "corpus_path": "corpus/01-history-of-revealed-religion/02-before-christ-moses-to-christ.md",
     "chunk": "part-00-history",
-    "items_count": 34,
-    "questions_count": 8,
-    "exam_count": 3,
-    "words": 2412,
+    "items_count": 27,
+    "questions_count": 1,
+    "exam_count": 11,
+    "words": 2388,
     "est_minutes": 15
   },
   {
@@ -84,10 +84,10 @@
     "pages": "18–25",
     "corpus_path": "corpus/01-history-of-revealed-religion/03-history-of-christ.md",
     "chunk": "part-00-history",
-    "items_count": 25,
-    "questions_count": 3,
-    "exam_count": 2,
-    "words": 2343,
+    "items_count": 19,
+    "questions_count": 0,
+    "exam_count": 5,
+    "words": 2324,
     "est_minutes": 15
   },
   {
@@ -97,10 +97,10 @@
     "pages": "25–30",
     "corpus_path": "corpus/01-history-of-revealed-religion/04-church-ascension-to-constantine.md",
     "chunk": "part-00-history",
-    "items_count": 28,
-    "questions_count": 7,
-    "exam_count": 1,
-    "words": 2059,
+    "items_count": 22,
+    "questions_count": 0,
+    "exam_count": 8,
+    "words": 2047,
     "est_minutes": 13
   },
   {
@@ -110,11 +110,11 @@
     "pages": "30–42",
     "corpus_path": "corpus/01-history-of-revealed-religion/05-church-constantine-to-protestantism.md",
     "chunk": "part-00-history",
-    "items_count": 34,
-    "questions_count": 6,
-    "exam_count": 1,
-    "words": 4096,
-    "est_minutes": 26
+    "items_count": 22,
+    "questions_count": 0,
+    "exam_count": 7,
+    "words": 4064,
+    "est_minutes": 25
   },
   {
     "id": "H-06",
@@ -123,10 +123,10 @@
     "pages": "42–57",
     "corpus_path": "corpus/01-history-of-revealed-religion/06-church-protestantism-to-present.md",
     "chunk": "part-00-history",
-    "items_count": 49,
-    "questions_count": 4,
-    "exam_count": 2,
-    "words": 5158,
+    "items_count": 35,
+    "questions_count": 1,
+    "exam_count": 6,
+    "words": 5126,
     "est_minutes": 32
   },
   {
@@ -136,10 +136,10 @@
     "pages": "57–62",
     "corpus_path": "corpus/01-history-of-revealed-religion/07-concluding-remarks.md",
     "chunk": "part-00-history",
-    "items_count": 44,
-    "questions_count": 7,
-    "exam_count": 1,
-    "words": 1829,
+    "items_count": 37,
+    "questions_count": 1,
+    "exam_count": 7,
+    "words": 1810,
     "est_minutes": 11
   },
   {
@@ -149,10 +149,10 @@
     "pages": "63–69",
     "corpus_path": "corpus/01-history-of-revealed-religion/08-chronological-succession-of-popes.md",
     "chunk": "part-00-history",
-    "items_count": 410,
+    "items_count": 394,
     "questions_count": 0,
     "exam_count": 0,
-    "words": 2103,
+    "words": 2084,
     "est_minutes": 13
   },
   {
@@ -162,7 +162,7 @@
     "pages": "70–72",
     "corpus_path": "corpus/02-part-i-on-faith/00-introduction-christian-doctrine.md",
     "chunk": "part-01-faith",
-    "items_count": 39,
+    "items_count": 38,
     "questions_count": 13,
     "exam_count": 0,
     "words": 830,
@@ -175,10 +175,10 @@
     "pages": "73–75",
     "corpus_path": "corpus/02-part-i-on-faith/01-faith-nature-and-necessity.md",
     "chunk": "part-01-faith",
-    "items_count": 30,
+    "items_count": 29,
     "questions_count": 8,
     "exam_count": 0,
-    "words": 646,
+    "words": 644,
     "est_minutes": 10
   },
   {
@@ -214,10 +214,10 @@
     "pages": "77–80",
     "corpus_path": "corpus/02-part-i-on-faith/04-faith-holy-scripture.md",
     "chunk": "part-01-faith",
-    "items_count": 38,
-    "questions_count": 10,
+    "items_count": 35,
+    "questions_count": 11,
     "exam_count": 0,
-    "words": 1061,
+    "words": 1049,
     "est_minutes": 10
   },
   {
@@ -227,10 +227,10 @@
     "pages": "80–82",
     "corpus_path": "corpus/02-part-i-on-faith/05-faith-tradition.md",
     "chunk": "part-01-faith",
-    "items_count": 22,
+    "items_count": 19,
     "questions_count": 7,
     "exam_count": 0,
-    "words": 539,
+    "words": 532,
     "est_minutes": 10
   },
   {
@@ -240,7 +240,7 @@
     "pages": "82–84",
     "corpus_path": "corpus/02-part-i-on-faith/06-faith-qualities.md",
     "chunk": "part-01-faith",
-    "items_count": 40,
+    "items_count": 39,
     "questions_count": 15,
     "exam_count": 0,
     "words": 996,
@@ -253,10 +253,10 @@
     "pages": "85–91",
     "corpus_path": "corpus/02-part-i-on-faith/07-creed-art1-god-attributes.md",
     "chunk": "part-01-faith",
-    "items_count": 98,
+    "items_count": 96,
     "questions_count": 32,
     "exam_count": 0,
-    "words": 2292,
+    "words": 2286,
     "est_minutes": 14
   },
   {
@@ -279,10 +279,10 @@
     "pages": "94–97",
     "corpus_path": "corpus/02-part-i-on-faith/09-creed-art1-creation-government.md",
     "chunk": "part-01-faith",
-    "items_count": 44,
+    "items_count": 40,
     "questions_count": 13,
     "exam_count": 0,
-    "words": 1189,
+    "words": 1176,
     "est_minutes": 10
   },
   {
@@ -292,7 +292,7 @@
     "pages": "98–100",
     "corpus_path": "corpus/02-part-i-on-faith/10-creed-art1-angels.md",
     "chunk": "part-01-faith",
-    "items_count": 32,
+    "items_count": 31,
     "questions_count": 10,
     "exam_count": 0,
     "words": 740,
@@ -305,10 +305,10 @@
     "pages": "100–105",
     "corpus_path": "corpus/02-part-i-on-faith/11-creed-art1-man-and-fall.md",
     "chunk": "part-01-faith",
-    "items_count": 62,
+    "items_count": 58,
     "questions_count": 22,
     "exam_count": 0,
-    "words": 1645,
+    "words": 1633,
     "est_minutes": 10
   },
   {
@@ -318,10 +318,10 @@
     "pages": "105–107",
     "corpus_path": "corpus/02-part-i-on-faith/12-creed-art2-jesus-christ-intro.md",
     "chunk": "part-01-faith",
-    "items_count": 27,
+    "items_count": 26,
     "questions_count": 8,
     "exam_count": 0,
-    "words": 803,
+    "words": 797,
     "est_minutes": 10
   },
   {
@@ -331,10 +331,10 @@
     "pages": "107–111",
     "corpus_path": "corpus/02-part-i-on-faith/13-creed-art2-promised-messias.md",
     "chunk": "part-01-faith",
-    "items_count": 36,
+    "items_count": 33,
     "questions_count": 11,
     "exam_count": 0,
-    "words": 1281,
+    "words": 1274,
     "est_minutes": 10
   },
   {
@@ -344,10 +344,10 @@
     "pages": "111–115",
     "corpus_path": "corpus/02-part-i-on-faith/14-creed-art2-true-god.md",
     "chunk": "part-01-faith",
-    "items_count": 42,
+    "items_count": 39,
     "questions_count": 11,
     "exam_count": 0,
-    "words": 1595,
+    "words": 1583,
     "est_minutes": 10
   },
   {
@@ -357,7 +357,7 @@
     "pages": "115–118",
     "corpus_path": "corpus/02-part-i-on-faith/15-creed-art3-incarnation.md",
     "chunk": "part-01-faith",
-    "items_count": 52,
+    "items_count": 50,
     "questions_count": 15,
     "exam_count": 0,
     "words": 1052,
@@ -370,10 +370,10 @@
     "pages": "118–121",
     "corpus_path": "corpus/02-part-i-on-faith/16-creed-art4-passion-death.md",
     "chunk": "part-01-faith",
-    "items_count": 42,
+    "items_count": 41,
     "questions_count": 15,
     "exam_count": 0,
-    "words": 1067,
+    "words": 1061,
     "est_minutes": 10
   },
   {
@@ -383,10 +383,10 @@
     "pages": "121–124",
     "corpus_path": "corpus/02-part-i-on-faith/17-creed-art5-descent-resurrection.md",
     "chunk": "part-01-faith",
-    "items_count": 32,
+    "items_count": 28,
     "questions_count": 7,
     "exam_count": 0,
-    "words": 875,
+    "words": 863,
     "est_minutes": 10
   },
   {
@@ -409,7 +409,7 @@
     "pages": "125–128",
     "corpus_path": "corpus/02-part-i-on-faith/19-creed-art7-judgment.md",
     "chunk": "part-01-faith",
-    "items_count": 38,
+    "items_count": 37,
     "questions_count": 11,
     "exam_count": 0,
     "words": 1079,
@@ -422,10 +422,10 @@
     "pages": "128–131",
     "corpus_path": "corpus/02-part-i-on-faith/20-creed-art8-holy-ghost.md",
     "chunk": "part-01-faith",
-    "items_count": 48,
+    "items_count": 46,
     "questions_count": 13,
     "exam_count": 0,
-    "words": 1076,
+    "words": 1070,
     "est_minutes": 10
   },
   {
@@ -435,10 +435,10 @@
     "pages": "131–138",
     "corpus_path": "corpus/02-part-i-on-faith/21-creed-art9-church-government.md",
     "chunk": "part-01-faith",
-    "items_count": 80,
+    "items_count": 70,
     "questions_count": 24,
     "exam_count": 0,
-    "words": 2618,
+    "words": 2586,
     "est_minutes": 16
   },
   {
@@ -448,10 +448,10 @@
     "pages": "138–142",
     "corpus_path": "corpus/02-part-i-on-faith/22-creed-art9-marks-of-church.md",
     "chunk": "part-01-faith",
-    "items_count": 48,
+    "items_count": 44,
     "questions_count": 12,
     "exam_count": 0,
-    "words": 1335,
+    "words": 1329,
     "est_minutes": 10
   },
   {
@@ -461,10 +461,10 @@
     "pages": "142–148",
     "corpus_path": "corpus/02-part-i-on-faith/23-creed-art9-end-and-qualities.md",
     "chunk": "part-01-faith",
-    "items_count": 60,
+    "items_count": 54,
     "questions_count": 20,
     "exam_count": 0,
-    "words": 1888,
+    "words": 1876,
     "est_minutes": 12
   },
   {
@@ -474,10 +474,10 @@
     "pages": "148–150",
     "corpus_path": "corpus/02-part-i-on-faith/24-creed-art9-salvation-in-church.md",
     "chunk": "part-01-faith",
-    "items_count": 29,
+    "items_count": 28,
     "questions_count": 10,
     "exam_count": 0,
-    "words": 948,
+    "words": 942,
     "est_minutes": 10
   },
   {
@@ -487,10 +487,10 @@
     "pages": "150–152",
     "corpus_path": "corpus/02-part-i-on-faith/25-creed-art9-communion-of-saints.md",
     "chunk": "part-01-faith",
-    "items_count": 29,
+    "items_count": 27,
     "questions_count": 10,
     "exam_count": 0,
-    "words": 617,
+    "words": 605,
     "est_minutes": 10
   },
   {
@@ -513,7 +513,7 @@
     "pages": "153–156",
     "corpus_path": "corpus/02-part-i-on-faith/27-creed-art11-resurrection-of-body.md",
     "chunk": "part-01-faith",
-    "items_count": 37,
+    "items_count": 35,
     "questions_count": 11,
     "exam_count": 0,
     "words": 907,
@@ -526,10 +526,10 @@
     "pages": "156–160",
     "corpus_path": "corpus/02-part-i-on-faith/28-creed-art12-life-everlasting.md",
     "chunk": "part-01-faith",
-    "items_count": 51,
+    "items_count": 46,
     "questions_count": 14,
     "exam_count": 0,
-    "words": 1352,
+    "words": 1346,
     "est_minutes": 10
   },
   {
@@ -539,10 +539,10 @@
     "pages": "161–162",
     "corpus_path": "corpus/03-part-ii-the-commandments/01-commandments-in-general.md",
     "chunk": "part-02-commandments",
-    "items_count": 17,
+    "items_count": 16,
     "questions_count": 4,
     "exam_count": 0,
-    "words": 350,
+    "words": 344,
     "est_minutes": 10
   },
   {
@@ -552,10 +552,10 @@
     "pages": "162–164",
     "corpus_path": "corpus/03-part-ii-the-commandments/02-love-of-god.md",
     "chunk": "part-02-commandments",
-    "items_count": 29,
+    "items_count": 27,
     "questions_count": 10,
     "exam_count": 0,
-    "words": 837,
+    "words": 825,
     "est_minutes": 10
   },
   {
@@ -565,10 +565,10 @@
     "pages": "164–169",
     "corpus_path": "corpus/03-part-ii-the-commandments/03-love-of-neighbor.md",
     "chunk": "part-02-commandments",
-    "items_count": 69,
+    "items_count": 62,
     "questions_count": 22,
     "exam_count": 0,
-    "words": 1555,
+    "words": 1531,
     "est_minutes": 10
   },
   {
@@ -578,10 +578,10 @@
     "pages": "169–171",
     "corpus_path": "corpus/03-part-ii-the-commandments/04-christian-self-love.md",
     "chunk": "part-02-commandments",
-    "items_count": 29,
+    "items_count": 28,
     "questions_count": 10,
     "exam_count": 0,
-    "words": 708,
+    "words": 702,
     "est_minutes": 10
   },
   {
@@ -591,10 +591,10 @@
     "pages": "171–172",
     "corpus_path": "corpus/03-part-ii-the-commandments/05-ten-commandments-intro.md",
     "chunk": "part-02-commandments",
-    "items_count": 23,
+    "items_count": 22,
     "questions_count": 5,
     "exam_count": 0,
-    "words": 365,
+    "words": 359,
     "est_minutes": 10
   },
   {
@@ -604,10 +604,10 @@
     "pages": "172–177",
     "corpus_path": "corpus/03-part-ii-the-commandments/06-cmd-01-worship-of-god.md",
     "chunk": "part-02-commandments",
-    "items_count": 69,
+    "items_count": 66,
     "questions_count": 26,
     "exam_count": 0,
-    "words": 1639,
+    "words": 1633,
     "est_minutes": 10
   },
   {
@@ -617,10 +617,10 @@
     "pages": "177–182",
     "corpus_path": "corpus/03-part-ii-the-commandments/07-cmd-01-veneration-of-saints.md",
     "chunk": "part-02-commandments",
-    "items_count": 55,
+    "items_count": 52,
     "questions_count": 19,
     "exam_count": 0,
-    "words": 1693,
+    "words": 1687,
     "est_minutes": 11
   },
   {
@@ -630,10 +630,10 @@
     "pages": "182–186",
     "corpus_path": "corpus/03-part-ii-the-commandments/08-cmd-02-name-of-god.md",
     "chunk": "part-02-commandments",
-    "items_count": 56,
+    "items_count": 53,
     "questions_count": 16,
     "exam_count": 0,
-    "words": 1388,
+    "words": 1375,
     "est_minutes": 10
   },
   {
@@ -643,7 +643,7 @@
     "pages": "186–189",
     "corpus_path": "corpus/03-part-ii-the-commandments/09-cmd-03-lords-day.md",
     "chunk": "part-02-commandments",
-    "items_count": 33,
+    "items_count": 31,
     "questions_count": 8,
     "exam_count": 0,
     "words": 774,
@@ -656,10 +656,10 @@
     "pages": "189–197",
     "corpus_path": "corpus/03-part-ii-the-commandments/10-cmd-04-parents-superiors.md",
     "chunk": "part-02-commandments",
-    "items_count": 83,
+    "items_count": 75,
     "questions_count": 23,
     "exam_count": 0,
-    "words": 2637,
+    "words": 2607,
     "est_minutes": 16
   },
   {
@@ -669,10 +669,10 @@
     "pages": "197–200",
     "corpus_path": "corpus/03-part-ii-the-commandments/11-cmd-05-thou-shalt-not-kill.md",
     "chunk": "part-02-commandments",
-    "items_count": 46,
+    "items_count": 43,
     "questions_count": 16,
     "exam_count": 0,
-    "words": 1157,
+    "words": 1145,
     "est_minutes": 10
   },
   {
@@ -682,10 +682,10 @@
     "pages": "200–204",
     "corpus_path": "corpus/03-part-ii-the-commandments/12-cmd-06-09-purity.md",
     "chunk": "part-02-commandments",
-    "items_count": 43,
+    "items_count": 40,
     "questions_count": 13,
     "exam_count": 0,
-    "words": 1100,
+    "words": 1094,
     "est_minutes": 10
   },
   {
@@ -695,10 +695,10 @@
     "pages": "204–207",
     "corpus_path": "corpus/03-part-ii-the-commandments/13-cmd-07-justice-property.md",
     "chunk": "part-02-commandments",
-    "items_count": 38,
+    "items_count": 36,
     "questions_count": 14,
     "exam_count": 0,
-    "words": 1007,
+    "words": 1006,
     "est_minutes": 10
   },
   {
@@ -708,10 +708,10 @@
     "pages": "207–211",
     "corpus_path": "corpus/03-part-ii-the-commandments/14-cmd-08-truthfulness.md",
     "chunk": "part-02-commandments",
-    "items_count": 54,
+    "items_count": 50,
     "questions_count": 16,
     "exam_count": 0,
-    "words": 1358,
+    "words": 1346,
     "est_minutes": 10
   },
   {
@@ -747,10 +747,10 @@
     "pages": "213–217",
     "corpus_path": "corpus/03-part-ii-the-commandments/17-church-cmd-01-mass-holydays.md",
     "chunk": "part-02-commandments",
-    "items_count": 43,
+    "items_count": 40,
     "questions_count": 10,
     "exam_count": 0,
-    "words": 1220,
+    "words": 1214,
     "est_minutes": 10
   },
   {
@@ -760,10 +760,10 @@
     "pages": "217–221",
     "corpus_path": "corpus/03-part-ii-the-commandments/18-church-cmd-02-fast-abstinence.md",
     "chunk": "part-02-commandments",
-    "items_count": 39,
+    "items_count": 35,
     "questions_count": 14,
     "exam_count": 0,
-    "words": 1241,
+    "words": 1223,
     "est_minutes": 10
   },
   {
@@ -773,10 +773,10 @@
     "pages": "221–223",
     "corpus_path": "corpus/03-part-ii-the-commandments/19-church-cmd-03-to-06.md",
     "chunk": "part-02-commandments",
-    "items_count": 30,
+    "items_count": 28,
     "questions_count": 9,
     "exam_count": 0,
-    "words": 752,
+    "words": 746,
     "est_minutes": 10
   },
   {
@@ -786,10 +786,10 @@
     "pages": "223–226",
     "corpus_path": "corpus/03-part-ii-the-commandments/20-sin-in-general.md",
     "chunk": "part-02-commandments",
-    "items_count": 45,
+    "items_count": 41,
     "questions_count": 12,
     "exam_count": 0,
-    "words": 894,
+    "words": 888,
     "est_minutes": 10
   },
   {
@@ -812,10 +812,10 @@
     "pages": "229–231",
     "corpus_path": "corpus/03-part-ii-the-commandments/22-sin-capital-and-crying.md",
     "chunk": "part-02-commandments",
-    "items_count": 25,
+    "items_count": 22,
     "questions_count": 7,
     "exam_count": 0,
-    "words": 698,
+    "words": 692,
     "est_minutes": 10
   },
   {
@@ -825,10 +825,10 @@
     "pages": "231–236",
     "corpus_path": "corpus/03-part-ii-the-commandments/23-virtue.md",
     "chunk": "part-02-commandments",
-    "items_count": 80,
+    "items_count": 73,
     "questions_count": 20,
     "exam_count": 0,
-    "words": 1387,
+    "words": 1368,
     "est_minutes": 10
   },
   {
@@ -838,10 +838,10 @@
     "pages": "236–241",
     "corpus_path": "corpus/03-part-ii-the-commandments/24-christian-perfection.md",
     "chunk": "part-02-commandments",
-    "items_count": 73,
+    "items_count": 70,
     "questions_count": 21,
     "exam_count": 0,
-    "words": 1596,
+    "words": 1584,
     "est_minutes": 10
   },
   {
@@ -851,10 +851,10 @@
     "pages": "242–244",
     "corpus_path": "corpus/04-part-iii-the-means-of-grace/01-grace-of-assistance.md",
     "chunk": "part-03-grace",
-    "items_count": 35,
+    "items_count": 32,
     "questions_count": 9,
     "exam_count": 0,
-    "words": 1034,
+    "words": 1028,
     "est_minutes": 10
   },
   {
@@ -864,10 +864,10 @@
     "pages": "244–249",
     "corpus_path": "corpus/04-part-iii-the-means-of-grace/02-grace-of-sanctification.md",
     "chunk": "part-03-grace",
-    "items_count": 63,
+    "items_count": 60,
     "questions_count": 22,
     "exam_count": 0,
-    "words": 1292,
+    "words": 1286,
     "est_minutes": 10
   },
   {
@@ -877,10 +877,10 @@
     "pages": "249–252",
     "corpus_path": "corpus/04-part-iii-the-means-of-grace/03-sacraments-in-general.md",
     "chunk": "part-03-grace",
-    "items_count": 42,
+    "items_count": 41,
     "questions_count": 14,
     "exam_count": 0,
-    "words": 910,
+    "words": 904,
     "est_minutes": 10
   },
   {
@@ -890,10 +890,10 @@
     "pages": "252–257",
     "corpus_path": "corpus/04-part-iii-the-means-of-grace/04-baptism.md",
     "chunk": "part-03-grace",
-    "items_count": 73,
+    "items_count": 66,
     "questions_count": 24,
     "exam_count": 0,
-    "words": 1774,
+    "words": 1760,
     "est_minutes": 11
   },
   {
@@ -903,10 +903,10 @@
     "pages": "257–261",
     "corpus_path": "corpus/04-part-iii-the-means-of-grace/05-confirmation.md",
     "chunk": "part-03-grace",
-    "items_count": 55,
+    "items_count": 52,
     "questions_count": 20,
     "exam_count": 0,
-    "words": 1368,
+    "words": 1362,
     "est_minutes": 10
   },
   {
@@ -916,10 +916,10 @@
     "pages": "261–265",
     "corpus_path": "corpus/04-part-iii-the-means-of-grace/06-eucharist-real-presence.md",
     "chunk": "part-03-grace",
-    "items_count": 50,
+    "items_count": 48,
     "questions_count": 17,
     "exam_count": 0,
-    "words": 1499,
+    "words": 1493,
     "est_minutes": 10
   },
   {
@@ -929,10 +929,10 @@
     "pages": "265–272",
     "corpus_path": "corpus/04-part-iii-the-means-of-grace/07-eucharist-holy-mass.md",
     "chunk": "part-03-grace",
-    "items_count": 72,
+    "items_count": 65,
     "questions_count": 21,
     "exam_count": 0,
-    "words": 2271,
+    "words": 2247,
     "est_minutes": 14
   },
   {
@@ -942,10 +942,10 @@
     "pages": "272–279",
     "corpus_path": "corpus/04-part-iii-the-means-of-grace/08-eucharist-holy-communion.md",
     "chunk": "part-03-grace",
-    "items_count": 100,
+    "items_count": 96,
     "questions_count": 29,
     "exam_count": 0,
-    "words": 2343,
+    "words": 2325,
     "est_minutes": 15
   },
   {
@@ -955,10 +955,10 @@
     "pages": "279–283",
     "corpus_path": "corpus/04-part-iii-the-means-of-grace/09-penance-intro-examination.md",
     "chunk": "part-03-grace",
-    "items_count": 61,
+    "items_count": 57,
     "questions_count": 22,
     "exam_count": 0,
-    "words": 1399,
+    "words": 1386,
     "est_minutes": 10
   },
   {
@@ -968,10 +968,10 @@
     "pages": "283–288",
     "corpus_path": "corpus/04-part-iii-the-means-of-grace/10-penance-contrition-resolution.md",
     "chunk": "part-03-grace",
-    "items_count": 69,
+    "items_count": 64,
     "questions_count": 25,
     "exam_count": 0,
-    "words": 1432,
+    "words": 1413,
     "est_minutes": 10
   },
   {
@@ -981,10 +981,10 @@
     "pages": "288–295",
     "corpus_path": "corpus/04-part-iii-the-means-of-grace/11-penance-confession-satisfaction.md",
     "chunk": "part-03-grace",
-    "items_count": 95,
+    "items_count": 87,
     "questions_count": 33,
     "exam_count": 0,
-    "words": 2091,
+    "words": 2078,
     "est_minutes": 13
   },
   {
@@ -994,10 +994,10 @@
     "pages": "295–298",
     "corpus_path": "corpus/04-part-iii-the-means-of-grace/12-penance-indulgences.md",
     "chunk": "part-03-grace",
-    "items_count": 50,
+    "items_count": 48,
     "questions_count": 16,
     "exam_count": 0,
-    "words": 1108,
+    "words": 1102,
     "est_minutes": 10
   },
   {
@@ -1007,7 +1007,7 @@
     "pages": "298–301",
     "corpus_path": "corpus/04-part-iii-the-means-of-grace/13-extreme-unction.md",
     "chunk": "part-03-grace",
-    "items_count": 56,
+    "items_count": 54,
     "questions_count": 15,
     "exam_count": 0,
     "words": 1025,
@@ -1020,10 +1020,10 @@
     "pages": "301–304",
     "corpus_path": "corpus/04-part-iii-the-means-of-grace/14-holy-orders.md",
     "chunk": "part-03-grace",
-    "items_count": 42,
+    "items_count": 39,
     "questions_count": 12,
     "exam_count": 0,
-    "words": 1244,
+    "words": 1238,
     "est_minutes": 10
   },
   {
@@ -1033,10 +1033,10 @@
     "pages": "304–311",
     "corpus_path": "corpus/04-part-iii-the-means-of-grace/15-matrimony.md",
     "chunk": "part-03-grace",
-    "items_count": 76,
+    "items_count": 70,
     "questions_count": 18,
     "exam_count": 0,
-    "words": 1718,
+    "words": 1717,
     "est_minutes": 11
   },
   {
@@ -1046,7 +1046,7 @@
     "pages": "311–315",
     "corpus_path": "corpus/04-part-iii-the-means-of-grace/16-prayer-in-general.md",
     "chunk": "part-03-grace",
-    "items_count": 74,
+    "items_count": 73,
     "questions_count": 25,
     "exam_count": 0,
     "words": 1384,
@@ -1059,7 +1059,7 @@
     "pages": "315–319",
     "corpus_path": "corpus/04-part-iii-the-means-of-grace/17-lords-prayer.md",
     "chunk": "part-03-grace",
-    "items_count": 64,
+    "items_count": 63,
     "questions_count": 22,
     "exam_count": 0,
     "words": 1053,
@@ -1072,10 +1072,10 @@
     "pages": "319–323",
     "corpus_path": "corpus/04-part-iii-the-means-of-grace/18-angelical-salutation.md",
     "chunk": "part-03-grace",
-    "items_count": 53,
-    "questions_count": 16,
+    "items_count": 50,
+    "questions_count": 17,
     "exam_count": 0,
-    "words": 1193,
+    "words": 1186,
     "est_minutes": 10
   },
   {
@@ -1085,10 +1085,10 @@
     "pages": "323–326",
     "corpus_path": "corpus/04-part-iii-the-means-of-grace/19-sacramentals.md",
     "chunk": "part-03-grace",
-    "items_count": 47,
+    "items_count": 45,
     "questions_count": 12,
     "exam_count": 0,
-    "words": 1027,
+    "words": 1021,
     "est_minutes": 10
   },
   {
@@ -1098,7 +1098,7 @@
     "pages": "326–329",
     "corpus_path": "corpus/04-part-iii-the-means-of-grace/20-religious-practices-ceremonies.md",
     "chunk": "part-03-grace",
-    "items_count": 49,
+    "items_count": 47,
     "questions_count": 15,
     "exam_count": 0,
     "words": 1161,

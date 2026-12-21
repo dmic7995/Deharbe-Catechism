@@ -3,7 +3,7 @@
 - **Section ID:** `P3-C4`
 - **Group:** Part III — The Means of Grace
 - **Pages (6th American Ed., 1924):** 323–326
-- **Questions:** 12 | **Words:** 1027
+- **Questions:** 12 | **Words:** 1021
 
 ---
 
@@ -41,9 +41,7 @@ Sacramextals.
 
 **Answer:** The Church consecrates or blesses all those thinsrs that
 
-324 CiVTECHISM OF THE CATHOLIC EELIGION
-
-belong to the Divine Service, as Churches, Altars, Bells, Vestments, etc., 1. In order to sanctify them, and dedicate them peculiarly to the Divine Service; and 2. To render them more venerable and salutary to us. (Anniversary of the Dedication of a Church.)
+324 CiVTECHISM OF THE CATHOLIC EELIGION belong to the Divine Service, as Churches, Altars, Bells, Vestments, etc., 1. In order to sanctify them, and dedicate them peculiarly to the Divine Service; and 2. To render them more venerable and salutary to us. (Anniversary of the Dedication of a Church.)
 
 * Every creature is sanctified by the word of God and prayer ' (1 Tim. iv. 5). Thus, even in the Old Law, the altar and all the vessels thereof were sprinkled and anointed, as the Lord had commanded (Levit. viii. 11).
 
@@ -68,8 +66,6 @@ If in the Old Law the blessing of the patriarchs was so highly esteemed, how muc
 ### 7. Has, then, the prayer of the Church a particular efficacy?
 
 **Answer:** Yes, the prayer of the Church has a particular efficacy, 1. Because she is the Body of Christ, animated and guided by His Spirit; and
-
-CATECHISM OF THE CATHOLIC EELIGION 325
 
 2. Because her prayer is always united with the pr'^yer of Jesus and His Saints.
 

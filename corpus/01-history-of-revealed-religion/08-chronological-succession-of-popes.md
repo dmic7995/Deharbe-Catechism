@@ -3,7 +3,7 @@
 - **Section ID:** `H-08`
 - **Group:** History of Revealed Religion
 - **Pages (6th American Ed., 1924):** 63–69
-- **Questions:** 0 | **Words:** 2103
+- **Questions:** 0 | **Words:** 2084
 
 ---
 
@@ -103,19 +103,13 @@ St. Fe'lix II., Rome
 
 1 3
 
-64 CATECHISM OF THE CATHOLIC EELIGION
-
 NAME.
 
 Date of
 
 Date
 
-Apces-
-
-of
-
-sion.
+Apcesof sion.
 
 Death.
 
@@ -255,13 +249,7 @@ Date
 
 Duration
 
-Acces-
-
-of
-
-of Pon-
-
-sion.
+Accesof of Ponsion.
 
 Death.
 
@@ -273,11 +261,7 @@ A.D.
 
 Y.
 
-M.
-
-a
-
-e
+a e
 
 Ibl
 
@@ -399,13 +383,7 @@ Dura
 
 ■on
 
-Acces-
-
-of
-
-of Pon-
-
-sion.
+Accesof of Ponsion.
 
 Death.
 
@@ -417,11 +395,7 @@ A.D.
 
 T.
 
-M.
-
-n
-
-a
+n a
 
 A
 
@@ -535,9 +509,7 @@ NAME.
 
 Date of Accession.
 
-Date
-
-of Death.
+Date of Death.
 
 Duration of Pontificate.
 
@@ -547,9 +519,7 @@ A.D.
 
 A.D.
 
-1.362
-
-iiib iisi
+1.362 iiib iisi
 
 T. M.
 
@@ -750,8 +720,6 @@ T. M.
 250. Clement XL, Urbino
 
 20 3
-
-68 CATECHISM OF THE CATHOLIC EELIGION
 
 NAME
 

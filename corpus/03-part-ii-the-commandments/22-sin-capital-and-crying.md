@@ -3,7 +3,7 @@
 - **Section ID:** `P2-C4-S3`
 - **Group:** Part II — The Commandments
 - **Pages (6th American Ed., 1924):** 229–231
-- **Questions:** 7 | **Words:** 698
+- **Questions:** 7 | **Words:** 692
 
 ---
 
@@ -19,11 +19,7 @@ Examples: Cain, Pharao, the Pharisees, Elymas the magician (Acts xiii.).
 
 **Answer:** Because by them we resist, in an especial manner, the Holy Ghost, since we knowingly and willingly despise, reject, or abuse His grace.
 
-'You stiffnecked and uncircumcised in heart and ears, you
-
-230 CATECHISM OF THE CATHOLIC EELIGION
-
-always resist the Holy Ghost: as your fathers did, so do you also' (Acts vii. 51).
+'You stiffnecked and uncircumcised in heart and ears, you always resist the Holy Ghost: as your fathers did, so do you also' (Acts vii. 51).
 
 ### 31. Why should we particularly avoid these sins?
 
@@ -45,9 +41,7 @@ Speaking of these sins, Jesus Christ says 'that they shall not be forgiven, neit
 
 **Answer:** In these nine ways: 1. By counsel; 2. By command; 3. By consent; 4. By provocation; 5. By praise or flattery; 6. By silence;^ 7. By connivance ;2 8. By partaking; 9. By defence of the ill done.
 
-^ When we could and should prevent another 's sin either by kindly admonishing him or by giving information to his parents,
-
-his pastor, etc. *If thou declare it not to the wicked, that he may be converted from his wicked way, and live, the same wicked man shall die in his iniquity, but I will require his blood at thy hand' (Ezec. iii. 18). -When we could and should punish the sinner. Thus Heli sinned, ' because he knew that hia sons did wickedly, and did not chastise them' (1 Kings iii. 13).
+^ When we could and should prevent another 's sin either by kindly admonishing him or by giving information to his parents, his pastor, etc. *If thou declare it not to the wicked, that he may be converted from his wicked way, and live, the same wicked man shall die in his iniquity, but I will require his blood at thy hand' (Ezec. iii. 18). -When we could and should punish the sinner. Thus Heli sinned, ' because he knew that hia sons did wickedly, and did not chastise them' (1 Kings iii. 13).
 
 ### 35. Why are we answerable for the sin which another commits ?
 

@@ -3,7 +3,7 @@
 - **Section ID:** `P1-C1-S5`
 - **Group:** Part I — On Faith
 - **Pages (6th American Ed., 1924):** 80–82
-- **Questions:** 7 | **Words:** 539
+- **Questions:** 7 | **Words:** 532
 
 ---
 
@@ -11,9 +11,7 @@
 
 ### 34. Is it enough to believe only those doctrines which are contained in the Holy Scripture?
 
-**Answer:** No; we must also believe Tradition — i.e.^ those re-
-
-vealed truths which the Apostles preached, but did not commit to writing.
+**Answer:** No; we must also believe Tradition — i.e.^ those revealed truths which the Apostles preached, but did not commit to writing.
 
 St. Paul, therefore, exhorts the first Christians by saying: 'Therefore, brethren, stand fast: and hold the traditions which you have learned, whether by word or by our Epistle' (2 Thess. ii. 14).
 
@@ -33,11 +31,7 @@ The Bible, therefore, does not contain the entire Revelation of God, The Bible n
 
 ### 37. Where are the teachings of Tradition contained?
 
-**Answer:** The teachings of Tradition are contained chiefly in
-
-82 CATECHISM OF THE CATHOLIC EELIGION
-
-the Decrees of the Councils, in the writings of the Holy Fathers, in the Acts of the Holy See, and in the words and usages of the Sacred Liturgy.
+**Answer:** The teachings of Tradition are contained chiefly in the Decrees of the Councils, in the writings of the Holy Fathers, in the Acts of the Holy See, and in the words and usages of the Sacred Liturgy.
 
 ### 38. What value must be placed on Tradition?
 

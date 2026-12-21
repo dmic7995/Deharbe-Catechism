@@ -139,9 +139,7 @@ Example of the woman of Chanaan (Matt, xv.) ; parable of the friend who asks for
 
 **Answer:** 1. In ti]ue of temptation and other pressing need, and
 
-CATECHISM OF THE CATHOLIC KELIGION 315
-
-during private and public calamities; 2. In the morning and at night ; before and after meals ; when the Angelus bell rings ; and when we are in the Church.
+CATECHISM OF THE CATHOLIC KELIGION 315 during private and public calamities; 2. In the morning and at night ; before and after meals ; when the Angelus bell rings ; and when we are in the Church.
 
 ### 25. Why should we pray in the Church especially?
 

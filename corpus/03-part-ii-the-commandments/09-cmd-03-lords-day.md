@@ -15,9 +15,7 @@
 
 ### 2. Which is the Lord's day?
 
-**Answer:** In the Old Law it was the seventh day of the week,
-
-or the Sabbath-day (day of rest), in memory of God's resting on that day, after He had finished the work of Creation in six days. In the New Law it is the first day of the week, or the Sunday, in memory of the accomplishment of our Redemption, which is a new spirits ual Creation (Gal. vi. 15).
+**Answer:** In the Old Law it was the seventh day of the week, or the Sabbath-day (day of rest), in memory of God's resting on that day, after He had finished the work of Creation in six days. In the New Law it is the first day of the week, or the Sunday, in memory of the accomplishment of our Redemption, which is a new spirits ual Creation (Gal. vi. 15).
 
 'In six days the Lord made heaven and earth, and the sea, and all things that are in them, and rested on the seventh day; therefore the Lord blessed the seventh day, and sanctified it' (Exod. XX. 11; comp. Gen. ii. 2, 3).
 
@@ -65,9 +63,7 @@ No; it is likewise profaned by debauchery, intemperance, and extravagant games, 
 
 3. That the observance of the Sunday is a public pro-
 
-CATECHISM OF THE CATHOLIC RELIGION 1^9
-
-fession of our Christian Faith, and, consequently, that by its profanation we bring disgrace on our Religion, and give great scandal to our fellow-Christians.
+CATECHISM OF THE CATHOLIC RELIGION 1^9 fession of our Christian Faith, and, consequently, that by its profanation we bring disgrace on our Religion, and give great scandal to our fellow-Christians.
 
 Zeal of the Jews in keeping holy the Sabbath day (2 Mae. vi. 11).
 

@@ -3,7 +3,7 @@
 - **Section ID:** `P1-C2-A9-S4`
 - **Group:** Part I — On Faith
 - **Pages (6th American Ed., 1924):** 148–150
-- **Questions:** 10 | **Words:** 948
+- **Questions:** 10 | **Words:** 942
 
 ---
 
@@ -50,8 +50,6 @@ Even those who are heretics without their own fault are deprived, though not of 
 **Answer:** No; for such judgment belongs to God, who alone is *the searcher of hearts and reins' (Ps. vii. 10), and 'judges the secrets of men' (Rom. ii. 16).
 
 On this subject consult 'The Sincere Christian Instructed^ (Appendix). By the Right Rev. George Hav.
-
-150 CATECHISM OF THE CATHOLIC EELIGION
 
 'Judge not before the time, until the Lord come, who both will bring to light the hidden things o'f darkness, and will make manifest the counsels of the hearts' (1 Cor. iv. 5).
 

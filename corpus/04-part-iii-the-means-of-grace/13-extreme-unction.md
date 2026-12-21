@@ -29,9 +29,7 @@ CATECHISM or THE CATHOLIC EELIGION 299
 
 **Answer:** It often relieves the pains of the sick person, and sometimes restores him even to health, if it be expedient for the salvation of his soul.
 
-8. Who can and ought to receive Extreme Unction? Every Catholic who has come to the use of reason, and
-
-is so ill as to be in danger of death ; but not persons in health, even though they are in danger of death.
+8. Who can and ought to receive Extreme Unction? Every Catholic who has come to the use of reason, and is so ill as to be in danger of death ; but not persons in health, even though they are in danger of death.
 
 9. How are we to receive Extreme Unction? We are to receive it,
 
@@ -113,8 +111,6 @@ The power of consecrating bread and wine Christ gave to His Church at the Last C
 
 **Answer:** Yes, there are several: the imposition of hands and the prayer of the Bishop, and the delivery of the chalice with wine, and of the paten with bread.
 
-The imposition of hands and prayer are also mentioned in Holy Scripture: *I admonish thee, that thou stir up the grace of God which is in thee by the imposition of mv hands.' Thus wrote St. Paul to Bishop Timothy, 2 Tim. i. 6; and in a similar manner, 1 Tim. iv. 14. By prayer and imposition of hands Paul
-
-and Barnabas were also ordained: 'Then they,, fasting and praying, and imposing their hands upon them, sent them away' (Acts xiii. 3).
+The imposition of hands and prayer are also mentioned in Holy Scripture: *I admonish thee, that thou stir up the grace of God which is in thee by the imposition of mv hands.' Thus wrote St. Paul to Bishop Timothy, 2 Tim. i. 6; and in a similar manner, 1 Tim. iv. 14. By prayer and imposition of hands Paul and Barnabas were also ordained: 'Then they,, fasting and praying, and imposing their hands upon them, sent them away' (Acts xiii. 3).
 
 ### 7. But are not *all* Christians true Priests by their Baptism?

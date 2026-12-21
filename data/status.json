@@ -1,8 +1,8 @@
 {
   "work": "A Complete Catechism of the Catholic Religion",
   "sections_total": 86,
-  "questions_total": 1100,
-  "words_total": 109499,
+  "questions_total": 1066,
+  "words_total": 108848,
   "collation_status": "Digitized & collated into structured Markdown + sharded <400 KB JSON chunks",
   "sections": [
     {
@@ -11,7 +11,7 @@
       "title": "Preface to the Sixth American Edition",
       "pages": "iii–iv",
       "questions": 0,
-      "words": 485,
+      "words": 560,
       "status": "Collated"
     },
     {
@@ -20,7 +20,7 @@
       "title": "The Teaching of the Catechism",
       "pages": "iv–viii",
       "questions": 0,
-      "words": 1185,
+      "words": 1174,
       "status": "Collated"
     },
     {
@@ -38,7 +38,7 @@
       "title": "Introduction: Religion & Divine Revelation",
       "pages": "3–6",
       "questions": 0,
-      "words": 876,
+      "words": 870,
       "status": "Collated"
     },
     {
@@ -46,8 +46,8 @@
       "group": "History of Revealed Religion",
       "title": "I.1 Before Christ: From Adam to Moses",
       "pages": "7–11",
-      "questions": 5,
-      "words": 1620,
+      "questions": 1,
+      "words": 1613,
       "status": "Collated"
     },
     {
@@ -55,8 +55,8 @@
       "group": "History of Revealed Religion",
       "title": "I.2 Before Christ: From Moses to Christ",
       "pages": "11–18",
-      "questions": 8,
-      "words": 2412,
+      "questions": 1,
+      "words": 2388,
       "status": "Collated"
     },
     {
@@ -64,8 +64,8 @@
       "group": "History of Revealed Religion",
       "title": "II. History of Christ",
       "pages": "18–25",
-      "questions": 3,
-      "words": 2343,
+      "questions": 0,
+      "words": 2324,
       "status": "Collated"
     },
     {
@@ -73,8 +73,8 @@
       "group": "History of Revealed Religion",
       "title": "III.1 The Church: Ascension to Constantine",
       "pages": "25–30",
-      "questions": 7,
-      "words": 2059,
+      "questions": 0,
+      "words": 2047,
       "status": "Collated"
     },
     {
@@ -82,8 +82,8 @@
       "group": "History of Revealed Religion",
       "title": "III.2 The Church: Constantine to Protestantism",
       "pages": "30–42",
-      "questions": 6,
-      "words": 4096,
+      "questions": 0,
+      "words": 4064,
       "status": "Collated"
     },
     {
@@ -91,8 +91,8 @@
       "group": "History of Revealed Religion",
       "title": "III.3 The Church: Protestantism to the Present",
       "pages": "42–57",
-      "questions": 4,
-      "words": 5158,
+      "questions": 1,
+      "words": 5126,
       "status": "Collated"
     },
     {
@@ -100,8 +100,8 @@
       "group": "History of Revealed Religion",
       "title": "Concluding Remarks on Revealed Religion",
       "pages": "57–62",
-      "questions": 7,
-      "words": 1829,
+      "questions": 1,
+      "words": 1810,
       "status": "Collated"
     },
     {
@@ -110,7 +110,7 @@
       "title": "Chronological Succession of the Popes",
       "pages": "63–69",
       "questions": 0,
-      "words": 2103,
+      "words": 2084,
       "status": "Collated"
     },
     {
@@ -128,7 +128,7 @@
       "title": "Ch. I §1: Nature and Necessity of Faith",
       "pages": "73–75",
       "questions": 8,
-      "words": 646,
+      "words": 644,
       "status": "Collated"
     },
     {
@@ -154,8 +154,8 @@
       "group": "Part I — On Faith",
       "title": "Ch. I §4: Holy Scripture",
       "pages": "77–80",
-      "questions": 10,
-      "words": 1061,
+      "questions": 11,
+      "words": 1049,
       "status": "Collated"
     },
     {
@@ -164,7 +164,7 @@
       "title": "Ch. I §5: Tradition",
       "pages": "80–82",
       "questions": 7,
-      "words": 539,
+      "words": 532,
       "status": "Collated"
     },
     {
@@ -182,7 +182,7 @@
       "title": "Creed Art. I §1: God and His Attributes",
       "pages": "85–91",
       "questions": 32,
-      "words": 2292,
+      "words": 2286,
       "status": "Collated"
     },
     {
@@ -200,7 +200,7 @@
       "title": "Creed Art. I §3: Creation and Government of the World",
       "pages": "94–97",
       "questions": 13,
-      "words": 1189,
+      "words": 1176,
       "status": "Collated"
     },
     {
@@ -218,7 +218,7 @@
       "title": "Creed Art. I §5: Man and His Fall",
       "pages": "100–105",
       "questions": 22,
-      "words": 1645,
+      "words": 1633,
       "status": "Collated"
     },
     {
@@ -227,7 +227,7 @@
       "title": "Creed Art. II: Jesus Christ, His Only Son",
       "pages": "105–107",
       "questions": 8,
-      "words": 803,
+      "words": 797,
       "status": "Collated"
     },
     {
@@ -236,7 +236,7 @@
       "title": "Creed Art. II §1: Jesus Christ the Promised Messias",
       "pages": "107–111",
       "questions": 11,
-      "words": 1281,
+      "words": 1274,
       "status": "Collated"
     },
     {
@@ -245,7 +245,7 @@
       "title": "Creed Art. II §2: Jesus Christ, True God",
       "pages": "111–115",
       "questions": 11,
-      "words": 1595,
+      "words": 1583,
       "status": "Collated"
     },
     {
@@ -263,7 +263,7 @@
       "title": "Creed Art. IV: Suffered under Pontius Pilate",
       "pages": "118–121",
       "questions": 15,
-      "words": 1067,
+      "words": 1061,
       "status": "Collated"
     },
     {
@@ -272,7 +272,7 @@
       "title": "Creed Art. V: Descended into Hell; Rose Again",
       "pages": "121–124",
       "questions": 7,
-      "words": 875,
+      "words": 863,
       "status": "Collated"
     },
     {
@@ -299,7 +299,7 @@
       "title": "Creed Art. VIII: I Believe in the Holy Ghost",
       "pages": "128–131",
       "questions": 13,
-      "words": 1076,
+      "words": 1070,
       "status": "Collated"
     },
     {
@@ -308,7 +308,7 @@
       "title": "Creed Art. IX §1: The Church & Her Government",
       "pages": "131–138",
       "questions": 24,
-      "words": 2618,
+      "words": 2586,
       "status": "Collated"
     },
     {
@@ -317,7 +317,7 @@
       "title": "Creed Art. IX §2: The Marks of the Church",
       "pages": "138–142",
       "questions": 12,
-      "words": 1335,
+      "words": 1329,
       "status": "Collated"
     },
     {
@@ -326,7 +326,7 @@
       "title": "Creed Art. IX §3: End and Qualities of the Church",
       "pages": "142–148",
       "questions": 20,
-      "words": 1888,
+      "words": 1876,
       "status": "Collated"
     },
     {
@@ -335,7 +335,7 @@
       "title": "Creed Art. IX §4: Salvation in the True Church Alone",
       "pages": "148–150",
       "questions": 10,
-      "words": 948,
+      "words": 942,
       "status": "Collated"
     },
     {
@@ -344,7 +344,7 @@
       "title": "Creed Art. IX §5: The Communion of Saints",
       "pages": "150–152",
       "questions": 10,
-      "words": 617,
+      "words": 605,
       "status": "Collated"
     },
     {
@@ -371,7 +371,7 @@
       "title": "Creed Art. XII: Life Everlasting",
       "pages": "156–160",
       "questions": 14,
-      "words": 1352,
+      "words": 1346,
       "status": "Collated"
     },
     {
@@ -380,7 +380,7 @@
       "title": "Ch. I: The Commandments in General & Charity",
       "pages": "161–162",
       "questions": 4,
-      "words": 350,
+      "words": 344,
       "status": "Collated"
     },
     {
@@ -389,7 +389,7 @@
       "title": "Ch. I §1: The Love of God",
       "pages": "162–164",
       "questions": 10,
-      "words": 837,
+      "words": 825,
       "status": "Collated"
     },
     {
@@ -398,7 +398,7 @@
       "title": "Ch. I §2: The Love of Our Neighbor",
       "pages": "164–169",
       "questions": 22,
-      "words": 1555,
+      "words": 1531,
       "status": "Collated"
     },
     {
@@ -407,7 +407,7 @@
       "title": "Ch. I §3: Christian Self-Love",
       "pages": "169–171",
       "questions": 10,
-      "words": 708,
+      "words": 702,
       "status": "Collated"
     },
     {
@@ -416,7 +416,7 @@
       "title": "Ch. II: The Ten Commandments in General",
       "pages": "171–172",
       "questions": 5,
-      "words": 365,
+      "words": 359,
       "status": "Collated"
     },
     {
@@ -425,7 +425,7 @@
       "title": "1st Commandment §1: Honor and Worship of God",
       "pages": "172–177",
       "questions": 26,
-      "words": 1639,
+      "words": 1633,
       "status": "Collated"
     },
     {
@@ -434,7 +434,7 @@
       "title": "1st Commandment §2: Veneration & Invocation of Saints",
       "pages": "177–182",
       "questions": 19,
-      "words": 1693,
+      "words": 1687,
       "status": "Collated"
     },
     {
@@ -443,7 +443,7 @@
       "title": "2nd Commandment: Holy Name of God",
       "pages": "182–186",
       "questions": 16,
-      "words": 1388,
+      "words": 1375,
       "status": "Collated"
     },
     {
@@ -461,7 +461,7 @@
       "title": "4th Commandment: Honor Father and Mother",
       "pages": "189–197",
       "questions": 23,
-      "words": 2637,
+      "words": 2607,
       "status": "Collated"
     },
     {
@@ -470,7 +470,7 @@
       "title": "5th Commandment: Thou Shalt Not Kill",
       "pages": "197–200",
       "questions": 16,
-      "words": 1157,
+      "words": 1145,
       "status": "Collated"
     },
     {
@@ -479,7 +479,7 @@
       "title": "6th & 9th Commandments: Chastity and Purity",
       "pages": "200–204",
       "questions": 13,
-      "words": 1100,
+      "words": 1094,
       "status": "Collated"
     },
     {
@@ -488,7 +488,7 @@
       "title": "7th Commandment: Justice & Property",
       "pages": "204–207",
       "questions": 14,
-      "words": 1007,
+      "words": 1006,
       "status": "Collated"
     },
     {
@@ -497,7 +497,7 @@
       "title": "8th Commandment: Truthfulness & Reputation",
       "pages": "207–211",
       "questions": 16,
-      "words": 1358,
+      "words": 1346,
       "status": "Collated"
     },
     {
@@ -524,7 +524,7 @@
       "title": "Church 1st Commandment: Sundays & Holydays",
       "pages": "213–217",
       "questions": 10,
-      "words": 1220,
+      "words": 1214,
       "status": "Collated"
     },
     {
@@ -533,7 +533,7 @@
       "title": "Church 2nd Commandment: Fasting & Abstinence",
       "pages": "217–221",
       "questions": 14,
-      "words": 1241,
+      "words": 1223,
       "status": "Collated"
     },
     {
@@ -542,7 +542,7 @@
       "title": "Church 3rd–6th Commandments: Confession, Easter Duty, Support & Marriage",
       "pages": "221–223",
       "questions": 9,
-      "words": 752,
+      "words": 746,
       "status": "Collated"
     },
     {
@@ -551,7 +551,7 @@
       "title": "Ch. IV §1: Sin in General",
       "pages": "223–226",
       "questions": 12,
-      "words": 894,
+      "words": 888,
       "status": "Collated"
     },
     {
@@ -569,7 +569,7 @@
       "title": "Ch. IV §3: Capital Sins & Sins Against the Holy Ghost",
       "pages": "229–231",
       "questions": 7,
-      "words": 698,
+      "words": 692,
       "status": "Collated"
     },
     {
@@ -578,7 +578,7 @@
       "title": "Ch. V §1: Virtue (Theological & Cardinal)",
       "pages": "231–236",
       "questions": 20,
-      "words": 1387,
+      "words": 1368,
       "status": "Collated"
     },
     {
@@ -587,7 +587,7 @@
       "title": "Ch. V §2: Christian Perfection",
       "pages": "236–241",
       "questions": 21,
-      "words": 1596,
+      "words": 1584,
       "status": "Collated"
     },
     {
@@ -596,7 +596,7 @@
       "title": "Ch. I §1: Grace in General & Actual Grace",
       "pages": "242–244",
       "questions": 9,
-      "words": 1034,
+      "words": 1028,
       "status": "Collated"
     },
     {
@@ -605,7 +605,7 @@
       "title": "Ch. I §2: Sanctifying Grace & Justification",
       "pages": "244–249",
       "questions": 22,
-      "words": 1292,
+      "words": 1286,
       "status": "Collated"
     },
     {
@@ -614,7 +614,7 @@
       "title": "Ch. II: The Sacraments in General",
       "pages": "249–252",
       "questions": 14,
-      "words": 910,
+      "words": 904,
       "status": "Collated"
     },
     {
@@ -623,7 +623,7 @@
       "title": "Sacrament I: Baptism",
       "pages": "252–257",
       "questions": 24,
-      "words": 1774,
+      "words": 1760,
       "status": "Collated"
     },
     {
@@ -632,7 +632,7 @@
       "title": "Sacrament II: Confirmation",
       "pages": "257–261",
       "questions": 20,
-      "words": 1368,
+      "words": 1362,
       "status": "Collated"
     },
     {
@@ -641,7 +641,7 @@
       "title": "Sacrament III §1: Real Presence in the Eucharist",
       "pages": "261–265",
       "questions": 17,
-      "words": 1499,
+      "words": 1493,
       "status": "Collated"
     },
     {
@@ -650,7 +650,7 @@
       "title": "Sacrament III §2: The Holy Sacrifice of the Mass",
       "pages": "265–272",
       "questions": 21,
-      "words": 2271,
+      "words": 2247,
       "status": "Collated"
     },
     {
@@ -659,7 +659,7 @@
       "title": "Sacrament III §3: Holy Communion",
       "pages": "272–279",
       "questions": 29,
-      "words": 2343,
+      "words": 2325,
       "status": "Collated"
     },
     {
@@ -668,7 +668,7 @@
       "title": "Sacrament IV §1: Penance & Examination of Conscience",
       "pages": "279–283",
       "questions": 22,
-      "words": 1399,
+      "words": 1386,
       "status": "Collated"
     },
     {
@@ -677,7 +677,7 @@
       "title": "Sacrament IV §2–3: Contrition & Resolution of Amendment",
       "pages": "283–288",
       "questions": 25,
-      "words": 1432,
+      "words": 1413,
       "status": "Collated"
     },
     {
@@ -686,7 +686,7 @@
       "title": "Sacrament IV §4–5: Confession & Satisfaction",
       "pages": "288–295",
       "questions": 33,
-      "words": 2091,
+      "words": 2078,
       "status": "Collated"
     },
     {
@@ -695,7 +695,7 @@
       "title": "Sacrament IV §6: Indulgences",
       "pages": "295–298",
       "questions": 16,
-      "words": 1108,
+      "words": 1102,
       "status": "Collated"
     },
     {
@@ -713,7 +713,7 @@
       "title": "Sacrament VI: Holy Orders",
       "pages": "301–304",
       "questions": 12,
-      "words": 1244,
+      "words": 1238,
       "status": "Collated"
     },
     {
@@ -722,7 +722,7 @@
       "title": "Sacrament VII: Matrimony",
       "pages": "304–311",
       "questions": 18,
-      "words": 1718,
+      "words": 1717,
       "status": "Collated"
     },
     {
@@ -748,8 +748,8 @@
       "group": "Part III — The Means of Grace",
       "title": "Ch. III §4: The Angelical Salutation (Hail Mary)",
       "pages": "319–323",
-      "questions": 16,
-      "words": 1193,
+      "questions": 17,
+      "words": 1186,
       "status": "Collated"
     },
     {
@@ -758,7 +758,7 @@
       "title": "Ch. IV: Sacramentals",
       "pages": "323–326",
       "questions": 12,
-      "words": 1027,
+      "words": 1021,
       "status": "Collated"
     },
     {

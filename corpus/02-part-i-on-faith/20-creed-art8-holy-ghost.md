@@ -3,7 +3,7 @@
 - **Section ID:** `P1-C2-A8`
 - **Group:** Part I — On Faith
 - **Pages (6th American Ed., 1924):** 128–131
-- **Questions:** 13 | **Words:** 1076
+- **Questions:** 13 | **Words:** 1070
 
 ---
 
@@ -24,8 +24,6 @@
 **Answer:** The Holy Ghost is the Third Person of the Blessed Trinity, true God with the Father and the Son.
 
 Thus the Holy Scripture teaches. 1. It calls the Holy Ghost God, one with the Father and the Son: 'Why hath Satan tempted thy heart, that thou shouklst lie to the Holy Ghost? Thou hast not lied to men, but to God' (Acts v. 3, 4). 'The Father, the Word, and the Holy Ghost, and these three are one' (1 John v. 7). It attributes Divine Perfections to Him — Omnipotence, Omnipresence, Omniscience, Eternity, etc. (1 Cor. xii. 8-11; Ps. cxxxviii. 7-10; and 1 Cor. ii. 10, 11, etc.). It attributes Divine Works to Him — the Creation, Eegeneration, Sanctification, the Communication of all spiritual gifts, etc. (Ps. ciii. 30; John iii. 5; 1 Cor. vi. 11; Eom. v. 5; Acts ii. 4. 17, etc.).
-
-CATECHISM OF THE CATHOLIC EELIGION 129
 
 2. It represeiLts the Holy Ghost as a Person distinct from the Father and from the Son: 'I will ask the Father, and He shall give you another Paraclete, that He may abide with you for ever, the Spirit of Truth' (John xiv. 16, 17). 'The Holy Ghost descended in a bodily shape, as a dove, upon Him; and a voice came from Heaven: Thou art my beloved Son' (Luke iii. 22, and elsewhere).
 
@@ -55,9 +53,7 @@ It is true, the Avork of our sanctification is common to all the three Divine Pe
 
 ### 7. But is it not Jesus Christ, our Redeemer, who sanctifies us?
 
-**Answer:** Jesus Christ sanctifies us, inasmuch as He has merited and prepared for us the grace which makes us pleasing
-
-to God ; but the Holy Ghost is said especially to sanctify us, inasmuch as He, through the merits of Christ, actually cleanses us from sin, and makes us just and pleasing to God.
+**Answer:** Jesus Christ sanctifies us, inasmuch as He has merited and prepared for us the grace which makes us pleasing to God ; but the Holy Ghost is said especially to sanctify us, inasmuch as He, through the merits of Christ, actually cleanses us from sin, and makes us just and pleasing to God.
 
 'You are washed, you are sanctified, you are justified in the name of our Lord Jesus Christ, and by the Spirit of our God^ (1 Cor. vi. 11).
 

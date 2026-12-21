@@ -3,7 +3,7 @@
 - **Section ID:** `P2-C3-03`
 - **Group:** Part II — The Commandments
 - **Pages (6th American Ed., 1924):** 221–223
-- **Questions:** 9 | **Words:** 752
+- **Questions:** 9 | **Words:** 746
 
 ---
 
@@ -18,8 +18,6 @@ THE THIRD^ FOURTH^ AND FIFTH COMMANDMENTS OF THE CHURCH.
 **Answer:** To any Priest authorized by the Bishop to hear confessions.
 
 In former times the faithful were commanded by the Church to confess their sins once a year to their own Parish Priest, or to ask leave of him if they wished to confess to another Priest. Hence comes this form of the Commandment, which is still in use in some dioceses: 'Thou shalt confess thy sins once a year to thy Parish Priest, or, with his permission, to another. '
-
-323 CATECHISM OF THE CATHOLIC EELIGION
 
 ### 3. Where are we to receive Easter Communion?
 
@@ -43,9 +41,7 @@ The Church does not bind us under pain of sin to go oftener than once a year at 
 
 ### 7. Why, then, does the Church not command us to communicate oftener?
 
-**Answer:** 1. Because the love of God and the care for our souls should alone be sufficient motives to induce us to do so ; and 2. Because the Church wishes to prescribe, under
-
-pain of mortal sin, only what she deems absolutely necessary.
+**Answer:** 1. Because the love of God and the care for our souls should alone be sufficient motives to induce us to do so ; and 2. Because the Church wishes to prescribe, under pain of mortal sin, only what she deems absolutely necessary.
 
 > *Application. Make it a rule to go to Confession and Communion at least once a month,*
 

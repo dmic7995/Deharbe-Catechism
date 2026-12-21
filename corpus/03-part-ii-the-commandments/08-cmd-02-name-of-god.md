@@ -3,7 +3,7 @@
 - **Section ID:** `P2-C2-02`
 - **Group:** Part II — The Commandments
 - **Pages (6th American Ed., 1924):** 182–186
-- **Questions:** 16 | **Words:** 1388
+- **Questions:** 16 | **Words:** 1375
 
 ---
 
@@ -12,8 +12,6 @@
 I. What does the Second Commandment forbid?
 
 The Second Commandment forbids all profanation of the holy name of God.
-
-CATECHISM OF THE CATHOLIC EELIGION 183
 
 ### 2. How do we profane the name of God?
 
@@ -37,7 +35,7 @@ This applies also to other names and words worthy of reverence, as the name of t
 
 **Answer:** By blasphemy is meant contemptuous and abusive language uttered against God, the Saints, or holy things.
 
-This sin is so great that, in the Old Law, those who were found guilty of it were put to death. ^He that blasphemeth the name of the Lord, dying let him die ; all the multitude shall stone him' (Levit. xxiv. 16). How Sennacherib, King of the Assyrians, was punished for blaspheming the Lord, see 4 King? xix.
+This sin is so great that, in the Old Law, those who were found guilty of it were put to death. ^He that blasphemeth the name of the Lord, dying let him die ; all the multitude shall stone him' (Levit. xxiv. 16). How Sennacherib, King of the Assyrians, was punished for blaspheming the Lord, see 4 King?
 
 ### 6. May we also become guilty of blasphemy by thoughts?
 
@@ -46,8 +44,6 @@ This sin is so great that, in the Old Law, those who were found guilty of it wer
 ### 7. What is swearing or taking an oath?
 
 **Answer:** Swearing or taking an oath is to call the All-knowing
-
-184 CATECHISM OF THE CATHOLIC EELIGION
 
 God to witness that we speak the truth, or that we will keep our promise.
 
@@ -75,9 +71,7 @@ Yes ; it is a grievous sin not to fulfil a lawful oath, if we are able to do so.
 
 **Answer:** Perjury, especially in a court of justice, is one of the greatest crimes; because he who commits it, 1. Mocks God's Omniscience, Sanctity, and Justice; 2. Destroys the last means of preserving truth and faith among men; and 3. Almost solemnly renounces God, and calls down His vengeance upon himself.
 
-'And the Lord said to me: This flying volume which thou seest is the curse that goeth forth over the face of the earth; for every one that sweareth shall be judged by it. I will bring it forth, saith the Lord of Hosts, and it shall come to the house
-
-of him that sweareth falsely by my name, and it shall remain in the midst of his house, and shall consume it, with the timber thereof, and the stones thereof (Zach, v. 3, 4; comp. Ezech. xvii.).
+'And the Lord said to me: This flying volume which thou seest is the curse that goeth forth over the face of the earth; for every one that sweareth shall be judged by it. I will bring it forth, saith the Lord of Hosts, and it shall come to the house of him that sweareth falsely by my name, and it shall remain in the midst of his house, and shall consume it, with the timber thereof, and the stones thereof (Zach, v. 3, 4; comp. Ezech. xvii.).
 
 ### 13. When a person has sworn to do something evil, or to omit something that is good, is he bound to keep such an oath?
 

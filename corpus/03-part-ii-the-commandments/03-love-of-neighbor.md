@@ -3,7 +3,7 @@
 - **Section ID:** `P2-C1-S2`
 - **Group:** Part II — The Commandments
 - **Pages (6th American Ed., 1924):** 164–169
-- **Questions:** 22 | **Words:** 1555
+- **Questions:** 22 | **Words:** 1531
 
 ---
 
@@ -19,11 +19,7 @@
 
 ### 18. Why must we love our neighbor?
 
-**Answer:** 1. Because Christ our Lord commands us to love him, and by the fulfilment of this Commandment, He will know His true disciples; 2. Because He Himself in His life and death taught us so by His example ; and 3. Because every one is a child and an image of God, waa
-
-CATECHISM OF THE CATHOLIC EELIGION 165
-
-redeemed with the blood of Christ, and is called to eternal salvation.
+**Answer:** 1. Because Christ our Lord commands us to love him, and by the fulfilment of this Commandment, He will know His true disciples; 2. Because He Himself in His life and death taught us so by His example ; and 3. Because every one is a child and an image of God, waa redeemed with the blood of Christ, and is called to eternal salvation.
 
 .1. *By this shall all men know that you are my disciples, if yon have love one for another' (John xiii. 35). 2. 'Be ye, therefore, followers of God, as most dear children; and walk in love, as Christ also hath loved us, and hath delivered Himself for us' (Eph. V. 1, 2). 3. 'Have we not all one Father? Hath not one God created usf Why then doth every one of us despise his brother?' (Mai. ii. 10.)
 
@@ -81,11 +77,7 @@ redeemed with the blood of Christ, and is called to eternal salvation.
 
 **Answer:** We must willingly offer to make peace with him, forgive him from our heart, and suffer injustice rather thar return evil for evil.
 
-'To no man render evil for evil. If it be possible, as much as is in you, have peace with all men. Eevenge not yourselves,
-
-CATECHISM OF THE CATHOLIC EELIGION 167
-
-my dearly beloved, for it is written: Revenge is mine; I will repay, saith the Lord' (Rom. xii. 17-19; comp. Matt. v. 39-41). ■ — Examples: Jacob and Esau; David and Saul.
+'To no man render evil for evil. If it be possible, as much as is in you, have peace with all men. Eevenge not yourselves, my dearly beloved, for it is written: Revenge is mine; I will repay, saith the Lord' (Rom. xii. 17-19; comp. Matt. v. 39-41). ■ — Examples: Jacob and Esau; David and Saul.
 
 ### 29. What sort of people does Holy Scripture particuiarly recommend to our love?
 
@@ -111,11 +103,7 @@ my dearly beloved, for it is written: Revenge is mine; I will repay, saith the L
 
 **Answer:** Temporal blessings/ and especially spiritual graces, in order to obtain forgiveness of their sins and life everiascing.-
 
-* ' He that giveth to the poor shall not want ; lie that despiseth his entreaty shall suffer indigence' (Prov. xxviii. 27). — Mxample : Tobias. ^ ' Alms delivereth from, deatlu and the same
-
-168 CATECHISM OF THE CATHOLIC EELIGION
-
-is that which purgeth away sins, and maketh to find mercy and life everlasting' (Tob. xii. 9), — Examples: Zacheus the Publican; Cornelius the Centurion.
+* ' He that giveth to the poor shall not want ; lie that despiseth his entreaty shall suffer indigence' (Prov. xxviii. 27). — Mxample : Tobias. ^ ' Alms delivereth from, deatlu and the same is that which purgeth away sins, and maketh to find mercy and life everlasting' (Tob. xii. 9), — Examples: Zacheus the Publican; Cornelius the Centurion.
 
 ### 34. Which are the * Spiritual Works of Mercy *?
 
@@ -142,5 +130,3 @@ is that which purgeth away sins, and maketh to find mercy and life everlasting' 
 > *Application. Be peaceable and kind to every one, especially to your brothers and sisters, and to your relations. Bear with the faults and frailties of your neighbor; never render evil for evil; but pray for him who may have offended you.*
 
 Membership in approved Catholic charitable and other fraternal associations is an excellent means to promote and practise brotherly love.
-
-CATECHISM OF THE CATHOLIC EELIGION 169

@@ -3,7 +3,7 @@
 - **Section ID:** `P2-C1-S3`
 - **Group:** Part II — The Commandments
 - **Pages (6th American Ed., 1924):** 169–171
-- **Questions:** 10 | **Words:** 708
+- **Questions:** 10 | **Words:** 702
 
 ---
 
@@ -34,8 +34,6 @@
 ### 43. When do we love our body in a Christian manner?
 
 **Answer:** When we love it, 1. Because it is the dwelling-place of our soul, and her instrument for the service of God;
-
-170 CATECHISM OF THE CATHOLIC EELIGION
 
 and 2. Because it also was sanctified in Baptism^ and is destined for eternal glory.
 

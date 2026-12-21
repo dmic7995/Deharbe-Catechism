@@ -51,9 +51,7 @@ Parable of the grain of wheat (1 Cor. xv. 35, etc.).
 
 **Answer:** 1. That, as the body was a partner with the soul in the performance, of good or evil works, so it may also be a partaker of the reward or punishment (2 Cor. v. 10) ; and 2. That the victory of Christ over death may be perfect.
 
-'When this mortal hath put on immortality, then shall come
-
-to pass the saying that is written, ''Death is swallowed up in victory; O death, where is thy victory?" ' (1 Cor. xv. 54, 55).
+'When this mortal hath put on immortality, then shall come to pass the saying that is written, ''Death is swallowed up in victory; O death, where is thy victory?" ' (1 Cor. xv. 54, 55).
 
 ### 9. Shall all men rise from the dead?
 
@@ -75,8 +73,6 @@ According to 1 Cor. xv. 42-44, we distinguish four qualities of the glorified bo
 
 **Answer:** It should incite us, 1. To honor our body, and never to abuse it by sinning; 2. Patiently to suffer all bodily pains, and even death; and 3. To console ourselves at the death of our friends.
 
-1. 'Glorify and bear God in your body' (1 Cor. vi. 20). 2. Examples: Job xix. 25-27. 'In the last day I shall rise out of the earth, and I shall be clothed again with my skin, and in
-
-my flesh I shall see mj God. This my hope is laid up in my bosom.' The Machabean Brothers, 2 Mach. vii. 9-14. 3. *We will not have you ignorant, brethren, ©oncerning them that are -asleep, that you may not be sorrowful, even as others ^ho have no hope,' etc. ^(1 Thess. iv. 12-17).
+1. 'Glorify and bear God in your body' (1 Cor. vi. 20). 2. Examples: Job xix. 25-27. 'In the last day I shall rise out of the earth, and I shall be clothed again with my skin, and in my flesh I shall see mj God. This my hope is laid up in my bosom.' The Machabean Brothers, 2 Mach. vii. 9-14. 3. *We will not have you ignorant, brethren, ©oncerning them that are -asleep, that you may not be sorrowful, even as others ^ho have no hope,' etc. ^(1 Thess. iv. 12-17).
 
 > *Application. Never abuse your eyes, tongue, ears, hands, nor your other senses or members by doing evil, but 'yield them to serve justice, unto sanctification ' (Eom. vi. 19) ; that you may one day rise to everlasting glory, and not to everlasting damnation.*

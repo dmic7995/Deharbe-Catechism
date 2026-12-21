@@ -3,7 +3,7 @@
 - **Section ID:** `P2-C2-01B`
 - **Group:** Part II — The Commandments
 - **Pages (6th American Ed., 1924):** 177–182
-- **Questions:** 19 | **Words:** 1693
+- **Questions:** 19 | **Words:** 1687
 
 ---
 
@@ -31,9 +31,7 @@ From the most ancient times the Church has approved and cherished such veneratio
 
 ### 37. What should we have principally in view when we venerate the Saints?
 
-**Answer:** We should imitate their virtues, and strive to become
-
-like them, that we may also one day share in their eternal happiness.
+**Answer:** We should imitate their virtues, and strive to become like them, that we may also one day share in their eternal happiness.
 
 ### 38. In what does our praying to God differ from otir praying to the Saints?
 
@@ -53,9 +51,7 @@ like them, that we may also one day share in their eternal happiness.
 
 ### 41. Do, then, the Saints in Heaven know anything of us?
 
-**Answer:** If they did not know anything of us, the Archangel Raphael could not have offered the prayer of Tobias to God, nor could there be joy before the Angels of God
-
-upon one sinner doing penance, as. the Gospel testifies (Luke XV. 10).
+**Answer:** If they did not know anything of us, the Archangel Raphael could not have offered the prayer of Tobias to God, nor could there be joy before the Angels of God upon one sinner doing penance, as. the Gospel testifies (Luke XV. 10).
 
 ### 42. But is it not a mark of distrust in Jesus Christ when we address ourselves to the Saints?
 
@@ -102,8 +98,6 @@ God Himself commanded Moses to 'make two cherubim of beaten gold on the two side
 ### 51. Why do we honor the relics of the Saints?
 
 **Answer:** Because their bodies were living members of Jesu8 Christ, and temples of the Holy Ghost, and will one day rise again from the dead to eternal glory.
-
-183 CATECHISM OF THE CATHOLIC EELIGION
 
 At all times relics have been kept in honor in the Church. A"§ early as in the second century, the Christians in Antioch and Smyrna, as they testified themselves, honored the relics of their holy bishops, Ignatius and Polycarp, who had suffered death for Jesus Christ.
 

@@ -3,7 +3,7 @@
 - **Section ID:** `P2-C1-S1`
 - **Group:** Part II — The Commandments
 - **Pages (6th American Ed., 1924):** 162–164
-- **Questions:** 10 | **Words:** 837
+- **Questions:** 10 | **Words:** 825
 
 ---
 
@@ -22,8 +22,6 @@
 **Answer:** Our love is supernatural when, with the help of God's grace, we love Him as we know Him, not only by our reason, but by our faith.
 
 'Now the end of the commandment is charity, from a pure heart, and a good conscience, and an unfeigned faith. From which things some going astray, are turned aside unto vain babbling' (1 Tim. i. 5, 6). 'My just man liveth by faith; but if he withdraw himself, he shall not please my soul' (Heb. x. 38). By faith we know God, not only as the Creator of the world, and the Giver of all natural goods, which we can likewise perceive by our reason; but also as the Author and Giver of the supernatural graces and benefits ; as the most merciful Father, who has most graciously adopted us, and has given His own Son, in order to save us, to sanctify us, and make us on© day eternally happy in the kingdom of His glory.
-
-CATECHISM OF THE CATHOLIC EELIGION 163
 
 ### 9. When is our love of God * sovereign ' ?
 
@@ -46,8 +44,6 @@ CATECHISM OF THE CATHOLIC EELIGION 163
 **Answer:** Our love is perfect when we love God on account of His Infinite goodness ; that is, when we love Him above all things, because He is both infinitely good in Himself, and infinitely good to us.
 
 'Let us therefore love God, because God first hath loved us' (1 John iv. 19). Of this perfect love it is said: *He that abideth in charity, abideth in God, and God in him ' ; and, ' Every one that loveth is born of God' (1 John iv. 16, 7). — Example: Mary Magdalen : ' Many sins are forgiven her, because she hath loved much' (Luke vii. 47).
-
-164 CATECHISM OF THE CATHOLIC EELIGION
 
 ### 13. When is our love * imperfect * ?
 

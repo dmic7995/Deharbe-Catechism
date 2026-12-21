@@ -3,7 +3,7 @@
 - **Section ID:** `P1-C2-A1-S5`
 - **Group:** Part I — On Faith
 - **Pages (6th American Ed., 1924):** 100–105
-- **Questions:** 22 | **Words:** 1645
+- **Questions:** 22 | **Words:** 1633
 
 ---
 
@@ -21,17 +21,13 @@
 
 **Answer:** By this : that he was endowed with natural and supernatural gifts, which made him resemble God.
 
-72. In what do the * natural* gifts consist? Especially in this : that the human soul is an immortal
-
-spirit, endowed with understanding and free will.
+72. In what do the * natural* gifts consist? Especially in this : that the human soul is an immortal spirit, endowed with understanding and free will.
 
 ### 73. In what do the * supernatural ' gifts consist?
 
 **Answer:** Especially in this: 1. That the first man possessed sanctifying grace, and together with it the sonship of God, and the right of inheriting the kingdom of Heaven ; 2. That in him the senses never rebelled against reason; and 3. That he was never to be subjected to hardships and sufferings, nor to death.
 
-74. Why are the latter called supernatural gifts? They are called supernatural gifts because they do not
-
-belong to our nature, but are extraordinary and free gifts of God.
+74. Why are the latter called supernatural gifts? They are called supernatural gifts because they do not belong to our nature, but are extraordinary and free gifts of God.
 
 ### 75. Did our first parents receive this Divine free gift for themselves alone?
 
@@ -60,8 +56,6 @@ belong to our nature, but are extraordinary and free gifts of God.
 ### 81. Did our first parents lose these supernatural gifts for themselves only?
 
 **Answer:** No; as by their obedience they would have preserved them not only for themselves, but for all their descendants, so by their disobedience they lost them not only for themselves, but also for us all, and have thereby plunged the whole human race into the greatest misery.
-
-102 CATECHISM OF THE CATHOLIC EELIGION
 
 ### 82. In what does the misery consist into which out first parents have plunged the whole human race?
 
@@ -109,9 +103,7 @@ Owing to the sin of Adam, the entire human race lost its original sanctity and r
 
 ### 90. If without the grace of the Redeemer no one can be saved, how then could those who Uved before the coming of Christ go to Heaven?
 
-**Answer:** 104 CATECHISM OF THE CATHOLIC EELIGION
-
-Those who lived before the coming of the Redeemer of the world could not indeed enter Heaven before Him; but with the grace which God gave them on account of the Redeemer to come, they could merit the kingdom of Heaven, and then enter into it with Him.
+**Answer:** Those who lived before the coming of the Redeemer of the world could not indeed enter Heaven before Him; but with the grace which God gave them on account of the Redeemer to come, they could merit the kingdom of Heaven, and then enter into it with Him.
 
 The whole of the Old Testament bears witness of the many eminent graces which God gave to the Israelites, and to the just who lived under the Patriarchal law. {Short Hist, of Revealed Bel, 6-19).
 

@@ -3,7 +3,7 @@
 - **Section ID:** `P3-C2-01`
 - **Group:** Part III — The Means of Grace
 - **Pages (6th American Ed., 1924):** 252–257
-- **Questions:** 24 | **Words:** 1774
+- **Questions:** 24 | **Words:** 1760
 
 ---
 
@@ -12,8 +12,6 @@ Baptism, Confirmation, and Holy Orders.
 ### 18. Why can they be received but * once ' ?
 
 **Answer:** Because they imprint upon the soul an indelible character, or spiritual mark, which consecrates and dedicates him who receives it in a special manner to the service of God, remains for ever, and will add either to his glory in Heaven or to his misery in Hell.
-
-253 CATECHISM OF THE CATHOLIC EELIGION
 
 ### 19. Whence have we received those ceremonies which, in the administration of the Sacraments, are used together with the signs instituted by Christ?
 
@@ -45,9 +43,7 @@ God has not revealed to us what becomes of those children who die without Baptis
 
 ### 5. Why do you say that we are baptized * by water and the word of God ' ?
 
-**Answer:** Because Baptism is administered by pouring water over the head or over the body of him who is baptized, and, at the same time^ pronouncing these words : ^ I bap-
-
-tize thee in the name of the Father, and of the Son, and of the Holy Ghost.'
+**Answer:** Because Baptism is administered by pouring water over the head or over the body of him who is baptized, and, at the same time^ pronouncing these words : ^ I baptize thee in the name of the Father, and of the Son, and of the Holy Ghost.'
 
 ### 6. Why do you say that * in Baptism we are cleansed from all sin * ?
 
@@ -75,9 +71,7 @@ tize thee in the name of the Father, and of the Son, and of the Holy Ghost.'
 
 ### 11. And why do you say that we are re-bom and sane-" tified * in Christ » ?
 
-**Answer:** To signify that all these graces are given to us, be-
-
-cause by Baptism we are united with Christ and incorporated into His Church.
+**Answer:** To signify that all these graces are given to us, because by Baptism we are united with Christ and incorporated into His Church.
 
 * There is now, therefore, no condemnation to them that are in Christ Jesus' (Eom. viii. 1).
 
@@ -107,9 +101,7 @@ III. If the former Baptism is held to be valid, the Abjuration or Profession of 
 
 ### 16. What intention must he have who baptizes?
 
-**Answer:** He must have the intention to baptize indeed — that
-
-is, to do what the Church does, or what Christ has ordained.
+**Answer:** He must have the intention to baptize indeed — that is, to do what the Church does, or what Christ has ordained.
 
 ### 17. What name should be given to the child in Baptism?
 
@@ -131,11 +123,7 @@ In Baptism we promise to believe, to avoid sin, and to lead a new life pleasing 
 
 'So let your light shine before men, that thev may see your good works, and glorify your Father who is in Heaven' (Matt. V. 16).
 
-The other ceremonies of Baptism are also very ancient, and have all a deep meaning. 1. The person to be baptized remains at first without the church, because only Baptism gives him entrance into it. 2. The Priest breathes three times in his face, to signify the new and spiritual life he receives by the grace of the Holy Ghost (Gen. ii. 7, and John xx. 22). 3. The sign of the Cross made upon his forehead and upon his breast denotes
-
-256 CATECHISM OF THE CATHOLIC EELIGION
-
-that he is becoming the property of his Crucified Redeemer, whose doctrine he is to carry in his heart, and to profess openly. 4. The blessed salt, which is put into his mouth, is an emblem of Christian wisdom, and of preservation from the corruption of sin. 5. By the exorcisms, which are repeated several times, the power of the devil, 'who has the empire of death' (Heb. ii. 14), is broken in the name of the Blessed Trinity, 6, The laying of the Priest 's hand upon the person to be baptized signifies the protection of God ; and the stole laid upon him, and his being led by it into the Church, is a sign of the ecclesiastical power, in virtue of which the Priest admits him into the Church. 7. The touching of the child's ears and nostrils with spittle, in imitation of our Saviour (Mark vii. 33), signifies that, by the grace of this Sacrament, his spiritual senses are opened to the doctrine of Christ. 8. After having renounced the devil and all his works, and all his pomps, he is anointed with holy oil on the breast and between the shoulders, because, as a champion of Christ, he has now manfully to fight against the devil and the world. 9. After the Baptism, the crown of the head is anointed with chrism, to intimate that he is now a Christian — i.e., an anointed of God, etc.
+The other ceremonies of Baptism are also very ancient, and have all a deep meaning. 1. The person to be baptized remains at first without the church, because only Baptism gives him entrance into it. 2. The Priest breathes three times in his face, to signify the new and spiritual life he receives by the grace of the Holy Ghost (Gen. ii. 7, and John xx. 22). 3. The sign of the Cross made upon his forehead and upon his breast denotes that he is becoming the property of his Crucified Redeemer, whose doctrine he is to carry in his heart, and to profess openly. 4. The blessed salt, which is put into his mouth, is an emblem of Christian wisdom, and of preservation from the corruption of sin. 5. By the exorcisms, which are repeated several times, the power of the devil, 'who has the empire of death' (Heb. ii. 14), is broken in the name of the Blessed Trinity, 6, The laying of the Priest 's hand upon the person to be baptized signifies the protection of God ; and the stole laid upon him, and his being led by it into the Church, is a sign of the ecclesiastical power, in virtue of which the Priest admits him into the Church. 7. The touching of the child's ears and nostrils with spittle, in imitation of our Saviour (Mark vii. 33), signifies that, by the grace of this Sacrament, his spiritual senses are opened to the doctrine of Christ. 8. After having renounced the devil and all his works, and all his pomps, he is anointed with holy oil on the breast and between the shoulders, because, as a champion of Christ, he has now manfully to fight against the devil and the world. 9. After the Baptism, the crown of the head is anointed with chrism, to intimate that he is now a Christian — i.e., an anointed of God, etc.
 
 ### 21. What should Sponsors, or Godfathers and Godmothers, be particularly mindful of?
 
@@ -149,6 +137,4 @@ that he is becoming the property of his Crucified Redeemer, whose doctrine he is
 
 ### 22. How many Godfathers and Godmothers does the Church admit?
 
-**Answer:** The Church generally admits but one Godfather for a boy, and one Godmother for a girl; or, at most, one Godfather and one Godmother for one person to be baptized. The others who may be admitted besides are only
-
-to be considered as witnesses of his Baptism, and, conse-
+**Answer:** The Church generally admits but one Godfather for a boy, and one Godmother for a girl; or, at most, one Godfather and one Godmother for one person to be baptized. The others who may be admitted besides are only to be considered as witnesses of his Baptism, and, conse-

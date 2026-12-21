@@ -3,7 +3,7 @@
 - **Section ID:** `P1-C2-A9-S1`
 - **Group:** Part I — On Faith
 - **Pages (6th American Ed., 1924):** 131–138
-- **Questions:** 24 | **Words:** 2618
+- **Questions:** 24 | **Words:** 2586
 
 ---
 
@@ -19,11 +19,7 @@
 
 **Answer:** There arose in many places communities of Christians,^ whose rulers were the Apostles- {Short Hist, of Revealed Eel., 30).
 
-^ See Acts of the Ap. ii. 41, 44, and iv. 32. * The whole Book of the Acts of the Apostles, and all their Epistles, bear witness that they did not only preach and baptize, but also rule their communities in every way. They made reg^ulations and laws, threatened, judged, and punished; they excluded the unworthy
-
-132 CATECHISM OF THE CATHOLIC EELIGION
-
-from the community of the faithful (1 Cor. v. 5, and 1 Tim. i. 20), and received them again when they repented (2 Cor. ii. ]0. and elsewhere).
+^ See Acts of the Ap. ii. 41, 44, and iv. 32. * The whole Book of the Acts of the Apostles, and all their Epistles, bear witness that they did not only preach and baptize, but also rule their communities in every way. They made reg^ulations and laws, threatened, judged, and punished; they excluded the unworthy from the community of the faithful (1 Cor. v. 5, and 1 Tim. i. 20), and received them again when they repented (2 Cor. ii. ]0. and elsewhere).
 
 ### 3. What further did the Apostles do when the communities of Christians increased?
 
@@ -49,9 +45,7 @@ from the community of the faithful (1 Cor. v. 5, and 1 Tim. i. 20), and received
 
 ### 8. How did Jesus Christ thus organize His Church?
 
-**Answer:** CATECHISM OF THE CATHOLIC EELIGION 133
-
-By conferring His own power upon the Apostles, and sending them forth everywhere, 1. To preach; 2. To baptize; and 3. To govern those who were baptized, under the supremacy of St. Peter.
+**Answer:** By conferring His own power upon the Apostles, and sending them forth everywhere, 1. To preach; 2. To baptize; and 3. To govern those who were baptized, under the supremacy of St. Peter.
 
 Before Christ ascended into Heaven, He said to His Apostles: *A11 power is given to me in Heaven and in earth. Going therefore, teach ye all nations; baptizing them in the name of the Father, and of the Son, and of the Holy Ghost. Teaching them to observe all things whatsoever I have commanded you: and behold, I am with you all days, even to the consummation of the world' (Matt, xxviii. 18-20). And even previously to that He said to them : * As the Father hath sent me, I also send you. Whose sins you shall forgive, they are forgiven them; and whose sins you shall retain, they are retained' (John xx. 21, 23). 'Amen I say to you, whatsoever you shall bind upon earth, shall be bound also in Heaven; and whatsoever you shall loose upon earth, shall be loosed also in Heaven' (Matt, xviii. 18). 'He that heareth you, heareth me; and he that despiseth you, despiseth me' (Luke x. 16, and elsewhere).
 
@@ -73,9 +67,7 @@ The Pastoral Office, in the full power to rule the Church, consequently also to 
 
 ### 12. But is not Christ Himself the Head of the Church?
 
-**Answer:** 134 CATECHISM OF THE CATHOLIC EELIGION
-
-Christ is undoubtedly the Head of the Church, but the invisible Head.
+**Answer:** Christ is undoubtedly the Head of the Church, but the invisible Head.
 
 ### 13. Why did Christ ordain that the Church should have also a * visible ' Head together with the invisible One ?
 
@@ -91,11 +83,7 @@ Thus no kingdom can exist without a visible government, although all kingdoms in
 
 ### 15. What facts are there to confirm us in our belief that Peter was appointed by Christ to be the Supreme Head of the Church?
 
-**Answer:** These : that after Christ's Ascension into Heaven Peter, 1. Really exercised the office of Head of the Church; and 2. That he likewise was always acknowl-
-
-CATECHISM OF THE CATHOLIC EELIGION 135
-
-edged by the Church as the Head of the Apostles, and the Pastor of the whole flock of Christ.
+**Answer:** These : that after Christ's Ascension into Heaven Peter, 1. Really exercised the office of Head of the Church; and 2. That he likewise was always acknowledged by the Church as the Head of the Apostles, and the Pastor of the whole flock of Christ.
 
 1. As often as something of importance was to be decided or executed, Peter arose first, and acted as the head of the rest; as, for instance, at the election of Matthias, on the Feast of Pentecost, at the contention about receiving the heathens into the Church, at the Council of the Apostles in Jerusalem, etc. (Acts i. 2, 11, 15). 2. Even the Evangelists, when enumerating the Apostles, always put St. Peter the first, although he was neither the oldest of them, nor had been called to the Apostleship before all the others. St. Matthew expressly says: ' The names of the twelve Apostles are these : The First Simon who is called Peter,' etc. (Alatt. x. 2). The Fathers at the General Council of Ephesus (a.d. 431) considered it as 'a fact questioned by no one, and known in all ages, that St. Peter was the Prince and the Head of the Apostles, the Foundation stone of the Catholic Church,' etc.
 
@@ -107,11 +95,7 @@ No; for, 1. If the Church was to continue as Christ had established it, the Eock
 
 **Answer:** The Bishop of Eome, commonly called the Pope, who is the lawful Successor of St. Peter in the Episcopal See of Rome, and who, in consequence, has always been acknowledged as the visible Head of the Church, and the Vicegerent of Christ on earth (Short Hist, of Revealed ReU 31).
 
-The Councils, as well as the Fathers of all ages individually have unanimously and most decidedly, by word and deed, acknowledged in the Eoman Popes the Primacy and Supremacy of St. Peter. The CEcumenical Council of Florence (1438) referred to 'the Decrees of the General Councils, and the Eccle-
-
-136 CATECHISM OF THE CATHOLIC EELIGION
-
-siastical Statutes/ when it declared 'that the Bishop of Rome (the Pope) possessed the Primacy over the whole universe; that he was the Successor of the Prince of the Apostles, St. Peter, and the true Vicegerent of Jesus Christ, the Head of the whole Church, the Father and Teacher of all Christians; and that he, in the person of St. Peter, had received from our Lord Jesus Christ the full power of feeding, guiding, and governing the whole Church.' No General Council was ever held at which the Pope, or his Legates, did not preside; and there never was a decision of the Church universally received before it had been confirmed by the Pope; and whosoever refused to recognize the Pope as the Head of the Church was at all times considered by all the faithful as an apostate.
+The Councils, as well as the Fathers of all ages individually have unanimously and most decidedly, by word and deed, acknowledged in the Eoman Popes the Primacy and Supremacy of St. Peter. The CEcumenical Council of Florence (1438) referred to 'the Decrees of the General Councils, and the Ecclesiastical Statutes/ when it declared 'that the Bishop of Rome (the Pope) possessed the Primacy over the whole universe; that he was the Successor of the Prince of the Apostles, St. Peter, and the true Vicegerent of Jesus Christ, the Head of the whole Church, the Father and Teacher of all Christians; and that he, in the person of St. Peter, had received from our Lord Jesus Christ the full power of feeding, guiding, and governing the whole Church.' No General Council was ever held at which the Pope, or his Legates, did not preside; and there never was a decision of the Church universally received before it had been confirmed by the Pope; and whosoever refused to recognize the Pope as the Head of the Church was at all times considered by all the faithful as an apostate.
 
 In the course of time, the Successor of St. Peter gained also, by Divine dispensation, possession of a secular territory of considerable extent, called the Ecclesiastical States, that he might exercise his spiritual power all the more freely, and be dependent, not on any human favor or force, but on God alone. (See Short History of Bevealed Religion, 48.)
 
@@ -129,9 +113,7 @@ Yes ; according to the appointment of Christ, it was to pass over from the Apost
 
 ### 21. Why can no one be a Successor of the Apostles ^ho is not in communion with the Head of the Church?
 
-**Answer:** 1. Because he who is separated from the Head cannot
-
-even be a member of the Church;^ and 2. Because no power has been conferred on the Apostles and their Successors, except when united with him to whom Christ has delegated the supreme and full power over the whole Church.
+**Answer:** 1. Because he who is separated from the Head cannot even be a member of the Church;^ and 2. Because no power has been conferred on the Apostles and their Successors, except when united with him to whom Christ has delegated the supreme and full power over the whole Church.
 
 ^ Hence the general rule: 'Where Peter [i.e., the Pope] is, there is the Church' (St. Ambrose, Doctor of the Church).
 
@@ -155,9 +137,7 @@ even be a member of the Church;^ and 2. Because no power has been conferred on t
 
 The Priest receives his ordination and mission, not from the faithful, but from God through a lawful Bishop. All and every one who have thus been ordained and sent are * ambassadors for Christ, God as it were exhorting by them' (2 Cor. v. 20) ; and to all of them is said what Jesus Christ said to His Disciples when sending them: 'He that heareth you, heareth me; and
 
-138 CATECHIS]\r OF THE CATHOLIC RELIGION
-
-he that despiseth you, despiseth me; and he that despiseth me, despiseth Him that sent me' (Luke x. 16).
+138 CATECHIS]\r OF THE CATHOLIC RELIGION he that despiseth you, despiseth me; and he that despiseth me, despiseth Him that sent me' (Luke x. 16).
 
 ### 26. By what means are unity and good order maintained in the whole Church?
 

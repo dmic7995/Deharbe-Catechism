@@ -1,0 +1,6250 @@
+{
+  "FM-01": {
+    "id": "FM-01",
+    "group": "Front Matter",
+    "title": "Preface to the Sixth American Edition",
+    "pages": "iii–iv",
+    "corpus_path": "corpus/00-front-matter/01-preface.md",
+    "grade": "restructure",
+    "flag_count": 13,
+    "issues": [
+      {
+        "section": "FM-01",
+        "index": 0,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...42 BARCLAY STREET"
+      },
+      {
+        "section": "FM-01",
+        "index": 1,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (9 chars): \"A9^^']55^\""
+      },
+      {
+        "section": "FM-01",
+        "index": 1,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...A9^^']55^"
+      },
+      {
+        "section": "FM-01",
+        "index": 2,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...anahan, D.D. Censor deputatus Catholic University of America"
+      },
+      {
+        "section": "FM-01",
+        "index": 4,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (11 chars): 'LOAN STACIC'"
+      },
+      {
+        "section": "FM-01",
+        "index": 4,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...LOAN STACIC"
+      },
+      {
+        "section": "FM-01",
+        "index": 5,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (11 chars): 'Smprimatttf'"
+      },
+      {
+        "section": "FM-01",
+        "index": 5,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...Smprimatttf"
+      },
+      {
+        "section": "FM-01",
+        "index": 6,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...►J< John M. Farley, April 21, 1908 Archbishop of New York"
+      },
+      {
+        "section": "FM-01",
+        "index": 9,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...ty of which He is the Head, the Way, the Truth and the Life,"
+      },
+      {
+        "section": "FM-01",
+        "index": 10,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[10]->[11] continues lowercase"
+      },
+      {
+        "section": "FM-01",
+        "index": 11,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: been made In a few places the order has been rearranged; simpler and m..."
+      },
+      {
+        "section": "FM-01",
+        "index": 12,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...vanced and intelligent should be deprived of anything useful"
+      }
+    ]
+  },
+  "FM-02": {
+    "id": "FM-02",
+    "group": "Front Matter",
+    "title": "The Teaching of the Catechism",
+    "pages": "iv–viii",
+    "corpus_path": "corpus/00-front-matter/02-teaching-of-the-catechism.md",
+    "grade": "minor",
+    "flag_count": 1,
+    "issues": [
+      {
+        "section": "FM-02",
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: to them. Besides, this work is not intended for the younger children, ..."
+      }
+    ]
+  },
+  "FM-03": {
+    "id": "FM-03",
+    "group": "Front Matter",
+    "title": "Explanation of Abbreviations and Marks",
+    "pages": "1–2",
+    "corpus_path": "corpus/00-front-matter/03-abbreviations-and-marks.md",
+    "grade": "restructure",
+    "flag_count": 13,
+    "issues": [
+      {
+        "section": "FM-03",
+        "index": 0,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (11 chars): 'EXPLANATION'"
+      },
+      {
+        "section": "FM-03",
+        "index": 0,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...EXPLANATION"
+      },
+      {
+        "section": "FM-03",
+        "index": 2,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[2]->[3] continues lowercase"
+      },
+      {
+        "section": "FM-03",
+        "index": 3,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (13 chars): 'died in 1584.'"
+      },
+      {
+        "section": "FM-03",
+        "index": 3,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: died in 1584...."
+      },
+      {
+        "section": "FM-03",
+        "index": 4,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (14 chars): 'Before Christ.'"
+      },
+      {
+        "section": "FM-03",
+        "index": 4,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[4]->[5] continues lowercase"
+      },
+      {
+        "section": "FM-03",
+        "index": 5,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: id est, or that is...."
+      },
+      {
+        "section": "FM-03",
+        "index": 5,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[5]->[6] continues lowercase"
+      },
+      {
+        "section": "FM-03",
+        "index": 6,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: videlicet, or namely...."
+      },
+      {
+        "section": "FM-03",
+        "index": 6,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[6]->[7] continues lowercase"
+      },
+      {
+        "section": "FM-03",
+        "index": 7,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (8 chars): 'compare.'"
+      },
+      {
+        "section": "FM-03",
+        "index": 7,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: compare...."
+      }
+    ]
+  },
+  "H-00": {
+    "id": "H-00",
+    "group": "History of Revealed Religion",
+    "title": "Introduction: Religion & Divine Revelation",
+    "pages": "3–6",
+    "corpus_path": "corpus/01-history-of-revealed-religion/00-introduction.md",
+    "grade": "restructure",
+    "flag_count": 7,
+    "issues": [
+      {
+        "section": "H-00",
+        "index": 4,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (13 chars): 'Ecclesiastes.'"
+      },
+      {
+        "section": "H-00",
+        "index": 6,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ... chaps, vi. viii. and xi. r First Epistle of St. Paul to the"
+      },
+      {
+        "section": "H-00",
+        "index": 9,
+        "kind": "PAGE_LAYOUT_ARTIFACT",
+        "detail": "Possible running header residue: A SHORT HISTORY OF REVEALED RELIGION."
+      },
+      {
+        "section": "H-00",
+        "index": 10,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (12 chars): 'INTKODUCTIOK'"
+      },
+      {
+        "section": "H-00",
+        "index": 10,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...INTKODUCTIOK"
+      },
+      {
+        "section": "H-00",
+        "index": 15,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...the .Bible. The Bible consists of two parts, the Old and the"
+      },
+      {
+        "section": "H-00",
+        "index": 18,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...Bible, no private person, however learned he may be, has the"
+      }
+    ]
+  },
+  "H-01": {
+    "id": "H-01",
+    "group": "History of Revealed Religion",
+    "title": "I.1 Before Christ: From Adam to Moses",
+    "pages": "7–11",
+    "corpus_path": "corpus/01-history-of-revealed-religion/01-before-christ-adam-to-moses.md",
+    "grade": "minor",
+    "flag_count": 3,
+    "issues": [
+      {
+        "section": "H-01",
+        "index": 0,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (14 chars): 'BEFORE CHRIST.'"
+      },
+      {
+        "section": "H-01",
+        "index": 15,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ... shores of the Eed Sea. Here, struck with alarm and dread of"
+      },
+      {
+        "section": "H-01",
+        "index": 16,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...9. What happened to the children of Israel in Egypt? Whom"
+      }
+    ]
+  },
+  "H-02": {
+    "id": "H-02",
+    "group": "History of Revealed Religion",
+    "title": "I.2 Before Christ: From Moses to Christ",
+    "pages": "11–18",
+    "corpus_path": "corpus/01-history-of-revealed-religion/02-before-christ-moses-to-christ.md",
+    "grade": "restructure",
+    "flag_count": 5,
+    "issues": [
+      {
+        "section": "H-02",
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: did God appoint to deliver them? How did He appear to Moses? Did Moses..."
+      },
+      {
+        "section": "H-02",
+        "index": 0,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[0]->[1] continues lowercase"
+      },
+      {
+        "section": "H-02",
+        "index": 1,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: being drowned or slaughtered, they implored the assistance of God; and..."
+      },
+      {
+        "section": "H-02",
+        "index": 6,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...ith their wish, God appointed Saul to be their king, and the"
+      },
+      {
+        "section": "H-02",
+        "index": 12,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: enlightened by God, who were called Prophets, had announced them long ..."
+      }
+    ]
+  },
+  "H-03": {
+    "id": "H-03",
+    "group": "History of Revealed Religion",
+    "title": "II. History of Christ",
+    "pages": "18–25",
+    "corpus_path": "corpus/01-history-of-revealed-religion/03-history-of-christ.md",
+    "grade": "restructure",
+    "flag_count": 6,
+    "issues": [
+      {
+        "section": "H-03",
+        "index": 1,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ... was Emperor (jf Rome, and Herod, the Idumean, King of Judea"
+      },
+      {
+        "section": "H-03",
+        "index": 3,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ... having fasted and prayed there forty days and forty nights,"
+      },
+      {
+        "section": "H-03",
+        "index": 6,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...ks, blessed and broke it, and gave it to His disciples, say-"
+      },
+      {
+        "section": "H-03",
+        "index": 8,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[8]->[9] continues lowercase"
+      },
+      {
+        "section": "H-03",
+        "index": 9,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: ing, ' Take ye, and eat; this is my Body which shall he delivered for ..."
+      },
+      {
+        "section": "H-03",
+        "index": 10,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...the cross, were struck with awe, and said, ' Indeed this was"
+      }
+    ]
+  },
+  "H-04": {
+    "id": "H-04",
+    "group": "History of Revealed Religion",
+    "title": "III.1 The Church: Ascension to Constantine",
+    "pages": "25–30",
+    "corpus_path": "corpus/01-history-of-revealed-religion/04-church-ascension-to-constantine.md",
+    "grade": "restructure",
+    "flag_count": 4,
+    "issues": [
+      {
+        "section": "H-04",
+        "index": 4,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...nd irreproachable; they served God with gladness and in sim-"
+      },
+      {
+        "section": "H-04",
+        "index": 7,
+        "kind": "PAGE_LAYOUT_ARTIFACT",
+        "detail": "Possible running header residue: '28 CATECHISM OF THE CATHOLIC RELIGION"
+      },
+      {
+        "section": "H-04",
+        "index": 7,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...'28 CATECHISM OF THE CATHOLIC RELIGION"
+      },
+      {
+        "section": "H-04",
+        "index": 13,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...ir temples deserted. In a short time paganism was completely"
+      }
+    ]
+  },
+  "H-05": {
+    "id": "H-05",
+    "group": "History of Revealed Religion",
+    "title": "III.2 The Church: Constantine to Protestantism",
+    "pages": "30–42",
+    "corpus_path": "corpus/01-history-of-revealed-religion/05-church-constantine-to-protestantism.md",
+    "grade": "restructure",
+    "flag_count": 12,
+    "issues": [
+      {
+        "section": "H-05",
+        "index": 0,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (6 chars): 'place?'"
+      },
+      {
+        "section": "H-05",
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: place?..."
+      },
+      {
+        "section": "H-05",
+        "index": 0,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[0]->[1] continues lowercase"
+      },
+      {
+        "section": "H-05",
+        "index": 1,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: overthrown throughout the Eoman Empire, and the Christian Religion was..."
+      },
+      {
+        "section": "H-05",
+        "index": 2,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...d by the Pope, are infallible, because they proceed from the"
+      },
+      {
+        "section": "H-05",
+        "index": 4,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...9), and St. John, surnamed Chrysostom, that is, Golden Mouth"
+      },
+      {
+        "section": "H-05",
+        "index": 6,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...38. In the fifth and sixth centuries the Church was"
+      },
+      {
+        "section": "H-05",
+        "index": 7,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...eatened with destruction. Holy men were sent by the Popes to"
+      },
+      {
+        "section": "H-05",
+        "index": 8,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[8]->[9] continues lowercase"
+      },
+      {
+        "section": "H-05",
+        "index": 9,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: announce the good tidings of salvation to them. These took the cross a..."
+      },
+      {
+        "section": "H-05",
+        "index": 11,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...40. In the year 637 Jerusalem, the capital of the"
+      },
+      {
+        "section": "H-05",
+        "index": 14,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...dy wars, revolts, and corruption of morals ensued ; the most"
+      }
+    ]
+  },
+  "H-06": {
+    "id": "H-06",
+    "group": "History of Revealed Religion",
+    "title": "III.3 The Church: Protestantism to the Present",
+    "pages": "42–57",
+    "corpus_path": "corpus/01-history-of-revealed-religion/06-church-protestantism-to-present.md",
+    "grade": "restructure",
+    "flag_count": 17,
+    "issues": [
+      {
+        "section": "H-06",
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: splendid establishments, founded by the piety of former ages, were des..."
+      },
+      {
+        "section": "H-06",
+        "index": 2,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...eing misled by the false rule of private judgment in its in-"
+      },
+      {
+        "section": "H-06",
+        "index": 3,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ... in many places to make the Catholics renounce their faith f"
+      },
+      {
+        "section": "H-06",
+        "index": 4,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...most rapidly. United only in their hatred against the Catho-"
+      },
+      {
+        "section": "H-06",
+        "index": 5,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[5]->[6] continues lowercase"
+      },
+      {
+        "section": "H-06",
+        "index": 6,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: t Epist. ad Melancht. an. 1521. De Captivit. Babyl. torn. ii. fol. 2S4..."
+      },
+      {
+        "section": "H-06",
+        "index": 7,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[7]->[8] continues lowercase"
+      },
+      {
+        "section": "H-06",
+        "index": 8,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: lies, they contrived all imaginable measures to gain the superiority o..."
+      },
+      {
+        "section": "H-06",
+        "index": 10,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...rs. Missionaries have again entered, and have found villages"
+      },
+      {
+        "section": "H-06",
+        "index": 11,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[11]->[12] continues lowercase"
+      },
+      {
+        "section": "H-06",
+        "index": 12,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: of these faithful Japanese Catholics. In America also, that newly-disc..."
+      },
+      {
+        "section": "H-06",
+        "index": 14,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: struction of youth, and other religious, again, with the nursing of th..."
+      },
+      {
+        "section": "H-06",
+        "index": 14,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...y St. John of God, St. John of the Cross, St. Thomas of Vil-"
+      },
+      {
+        "section": "H-06",
+        "index": 18,
+        "kind": "PAGE_LAYOUT_ARTIFACT",
+        "detail": "Possible running header residue: CATECHISM OF THE CATHOLIC RELIGION 5:5."
+      },
+      {
+        "section": "H-06",
+        "index": 19,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...as cast into prison, or immediately hanged up to the nearest"
+      },
+      {
+        "section": "H-06",
+        "index": 20,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[20]->[21] continues lowercase"
+      },
+      {
+        "section": "H-06",
+        "index": 21,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: lamp-post. The Christian era was annulled, the celebration of the Sund..."
+      }
+    ]
+  },
+  "H-07": {
+    "id": "H-07",
+    "group": "History of Revealed Religion",
+    "title": "Concluding Remarks on Revealed Religion",
+    "pages": "57–62",
+    "corpus_path": "corpus/01-history-of-revealed-religion/07-concluding-remarks.md",
+    "grade": "restructure",
+    "flag_count": 26,
+    "issues": [
+      {
+        "section": "H-07",
+        "index": 0,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...CONCLUDING REMARKS"
+      },
+      {
+        "section": "H-07",
+        "index": 2,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...e history of our Holy Religion, and considered the blessings"
+      },
+      {
+        "section": "H-07",
+        "index": 3,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[3]->[4] continues lowercase"
+      },
+      {
+        "section": "H-07",
+        "index": 4,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: it has conferred upon mankind from Adam, our first parent, to our Lord..."
+      },
+      {
+        "section": "H-07",
+        "index": 6,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ... be;ginning of mankind, yet its beginning is not lost in ob-"
+      },
+      {
+        "section": "H-07",
+        "index": 8,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: scure fables of ancient times; on the contrary, its truth is evident a..."
+      },
+      {
+        "section": "H-07",
+        "index": 10,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ... Their doctrine of the Cross, which contains the inscrutable"
+      },
+      {
+        "section": "H-07",
+        "index": 15,
+        "kind": "PAGE_LAYOUT_ARTIFACT",
+        "detail": "Possible running header residue: 6S CATECHISM OF THE CATHOLIC RELIGION"
+      },
+      {
+        "section": "H-07",
+        "index": 15,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...6S CATECHISM OF THE CATHOLIC RELIGION"
+      },
+      {
+        "section": "H-07",
+        "index": 17,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...LIST OF ROMAN PONTIFFS,"
+      },
+      {
+        "section": "H-07",
+        "index": 18,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...WITH BIRTHPLACE, DATES OF ACCESSION AND DEATH, AND"
+      },
+      {
+        "section": "H-07",
+        "index": 19,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...LENGTH OF PONTIFICATE. AS IN THE BASILICA"
+      },
+      {
+        "section": "H-07",
+        "index": 21,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (5 chars): 'NAME.'"
+      },
+      {
+        "section": "H-07",
+        "index": 22,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (7 chars): 'Date of'"
+      },
+      {
+        "section": "H-07",
+        "index": 22,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...Date of"
+      },
+      {
+        "section": "H-07",
+        "index": 23,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): 'Date'"
+      },
+      {
+        "section": "H-07",
+        "index": 23,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...Date"
+      },
+      {
+        "section": "H-07",
+        "index": 24,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (13 chars): 'Accesof sion.'"
+      },
+      {
+        "section": "H-07",
+        "index": 25,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (6 chars): 'Death.'"
+      },
+      {
+        "section": "H-07",
+        "index": 26,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): 'A.D.'"
+      },
+      {
+        "section": "H-07",
+        "index": 26,
+        "kind": "DUPLICATE",
+        "detail": "Exact duplicate of item [27]"
+      },
+      {
+        "section": "H-07",
+        "index": 27,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): 'A.D.'"
+      },
+      {
+        "section": "H-07",
+        "index": 28,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): \"'67\""
+      },
+      {
+        "section": "H-07",
+        "index": 28,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...'67"
+      },
+      {
+        "section": "H-07",
+        "index": 29,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): \"'78\""
+      },
+      {
+        "section": "H-07",
+        "index": 29,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...'78"
+      }
+    ]
+  },
+  "H-08": {
+    "id": "H-08",
+    "group": "History of Revealed Religion",
+    "title": "Chronological Succession of the Popes",
+    "pages": "63–69",
+    "corpus_path": "corpus/01-history-of-revealed-religion/08-chronological-succession-of-popes.md",
+    "grade": "restructure",
+    "flag_count": 471,
+    "issues": [
+      {
+        "section": "H-08",
+        "index": 1,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...at Rome, where he suffered martyrdom on the 29th of June, 67"
+      },
+      {
+        "section": "H-08",
+        "index": 2,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Linus, Volterra, Mart"
+      },
+      {
+        "section": "H-08",
+        "index": 3,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Cletus, Rome, Mart"
+      },
+      {
+        "section": "H-08",
+        "index": 4,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Clement I., Rome, Mart"
+      },
+      {
+        "section": "H-08",
+        "index": 5,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Anacletus, Greece, Mart"
+      },
+      {
+        "section": "H-08",
+        "index": 6,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Evaristus, Syria, Mart"
+      },
+      {
+        "section": "H-08",
+        "index": 7,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Alexander I., Rome, Mart"
+      },
+      {
+        "section": "H-08",
+        "index": 8,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Sixtus I., Rome, Mart"
+      },
+      {
+        "section": "H-08",
+        "index": 9,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Telesphorus, Greece. Mart"
+      },
+      {
+        "section": "H-08",
+        "index": 10,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Hyginus, Greece, Mart"
+      },
+      {
+        "section": "H-08",
+        "index": 11,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Pius I., Aquileia, Mart"
+      },
+      {
+        "section": "H-08",
+        "index": 12,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Anicetus, Syria, Mart"
+      },
+      {
+        "section": "H-08",
+        "index": 13,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Soter, Naples, Mart"
+      },
+      {
+        "section": "H-08",
+        "index": 14,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Eleutherius, Epirus, Mart"
+      },
+      {
+        "section": "H-08",
+        "index": 15,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Victor I., Africa, Mart"
+      },
+      {
+        "section": "H-08",
+        "index": 16,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Zephyrinus, Rome, Mart"
+      },
+      {
+        "section": "H-08",
+        "index": 17,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Calixtus I., Rome, Mart"
+      },
+      {
+        "section": "H-08",
+        "index": 18,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Urban I., Rome, Mart"
+      },
+      {
+        "section": "H-08",
+        "index": 19,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Pontian, Rome, Mart"
+      },
+      {
+        "section": "H-08",
+        "index": 20,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Anterus, Greece, Mart"
+      },
+      {
+        "section": "H-08",
+        "index": 21,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Fabian, Rome, Mart"
+      },
+      {
+        "section": "H-08",
+        "index": 22,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Cornelius, Rome, Mart"
+      },
+      {
+        "section": "H-08",
+        "index": 23,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Lucius I., Rome, Mart"
+      },
+      {
+        "section": "H-08",
+        "index": 24,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Stephen I., Rome, Mart"
+      },
+      {
+        "section": "H-08",
+        "index": 25,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Sixtus II., Greece, Mart"
+      },
+      {
+        "section": "H-08",
+        "index": 26,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Dionysius, Turin"
+      },
+      {
+        "section": "H-08",
+        "index": 27,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Felix I., Rome, Mart"
+      },
+      {
+        "section": "H-08",
+        "index": 28,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Eutychian, Tuscany, Mart"
+      },
+      {
+        "section": "H-08",
+        "index": 29,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Caius, Dalmatia, Mart"
+      },
+      {
+        "section": "H-08",
+        "index": 30,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Marcellinus, Rome, Mart"
+      },
+      {
+        "section": "H-08",
+        "index": 31,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Marcellus I., Rome, Mart"
+      },
+      {
+        "section": "H-08",
+        "index": 32,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Eusebius, Calabria"
+      },
+      {
+        "section": "H-08",
+        "index": 33,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Melchiades, Africa"
+      },
+      {
+        "section": "H-08",
+        "index": 34,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Sylvester I., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 35,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Marcus, Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 36,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Julius I., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 37,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Liberius, Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 38,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...St. Fe'lix II., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 39,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): '25 2'"
+      },
+      {
+        "section": "H-08",
+        "index": 39,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...25 2"
+      },
+      {
+        "section": "H-08",
+        "index": 40,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): '11 3'"
+      },
+      {
+        "section": "H-08",
+        "index": 40,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...11 3"
+      },
+      {
+        "section": "H-08",
+        "index": 41,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): '12 1'"
+      },
+      {
+        "section": "H-08",
+        "index": 41,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...12 1"
+      },
+      {
+        "section": "H-08",
+        "index": 42,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (10 chars): '10 2 12 10'"
+      },
+      {
+        "section": "H-08",
+        "index": 42,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...10 2 12 10"
+      },
+      {
+        "section": "H-08",
+        "index": 43,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): '9 7'"
+      },
+      {
+        "section": "H-08",
+        "index": 43,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...9 7"
+      },
+      {
+        "section": "H-08",
+        "index": 44,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (5 chars): '23 10'"
+      },
+      {
+        "section": "H-08",
+        "index": 44,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...23 10"
+      },
+      {
+        "section": "H-08",
+        "index": 45,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): '2 8'"
+      },
+      {
+        "section": "H-08",
+        "index": 45,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...2 8"
+      },
+      {
+        "section": "H-08",
+        "index": 46,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (9 chars): '11 2 10 7'"
+      },
+      {
+        "section": "H-08",
+        "index": 46,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...11 2 10 7"
+      },
+      {
+        "section": "H-08",
+        "index": 47,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): '1 3'"
+      },
+      {
+        "section": "H-08",
+        "index": 47,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...1 3"
+      },
+      {
+        "section": "H-08",
+        "index": 48,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (5 chars): 'NAME.'"
+      },
+      {
+        "section": "H-08",
+        "index": 49,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (7 chars): 'Date of'"
+      },
+      {
+        "section": "H-08",
+        "index": 49,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...Date of"
+      },
+      {
+        "section": "H-08",
+        "index": 50,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): 'Date'"
+      },
+      {
+        "section": "H-08",
+        "index": 50,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...Date"
+      },
+      {
+        "section": "H-08",
+        "index": 51,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (13 chars): 'Apcesof sion.'"
+      },
+      {
+        "section": "H-08",
+        "index": 52,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (6 chars): 'Death.'"
+      },
+      {
+        "section": "H-08",
+        "index": 53,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): 'A.D.'"
+      },
+      {
+        "section": "H-08",
+        "index": 53,
+        "kind": "DUPLICATE",
+        "detail": "Exact duplicate of item [54]"
+      },
+      {
+        "section": "H-08",
+        "index": 54,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): 'A.D.'"
+      },
+      {
+        "section": "H-08",
+        "index": 56,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...39. St. Damasus, Spain"
+      },
+      {
+        "section": "H-08",
+        "index": 57,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...40. St. Siricius, Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 58,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...41. St. Anastasius I., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 59,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...42. St. Innocent I., Albano"
+      },
+      {
+        "section": "H-08",
+        "index": 60,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...43. St. Zozimus, Greece"
+      },
+      {
+        "section": "H-08",
+        "index": 61,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...44. St. Boniface I., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 62,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...45. St. Celestine I., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 63,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...46. St. Sixtus III., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 65,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...48. St. Hilary, Sardinia"
+      },
+      {
+        "section": "H-08",
+        "index": 66,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...49. St. Simplicius, Tivoli"
+      },
+      {
+        "section": "H-08",
+        "index": 67,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...50. St. Felix III., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 68,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...51. St. Gelasiu.s I., Africa"
+      },
+      {
+        "section": "H-08",
+        "index": 69,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...62. St. Anastasius II., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 70,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...53. St. Symmachus, Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 71,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...54. St. Hormisdas, Frosinone"
+      },
+      {
+        "section": "H-08",
+        "index": 72,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...55. St. John I., Tuscany, Mart"
+      },
+      {
+        "section": "H-08",
+        "index": 73,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...66. St. Felix IV., Benevento"
+      },
+      {
+        "section": "H-08",
+        "index": 74,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...57. Boniface II., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 75,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...58. .John II., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 76,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...59. St. Agapitus, Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 78,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...61. Vigi'ius, Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 79,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...62. Pelagius I., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 80,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...63. John III, Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 81,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...64. Benedict I., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 82,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...65. Pelagius II., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 83,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...66. St. Gregory I. (the Great), Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 84,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...67. Sabinianus, Volterra"
+      },
+      {
+        "section": "H-08",
+        "index": 85,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...68. Boniface III., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 86,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...69. St. Boniface IV., Marso"
+      },
+      {
+        "section": "H-08",
+        "index": 87,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...70. St. Adeodatus I., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 88,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...71. Boniface V., Naples"
+      },
+      {
+        "section": "H-08",
+        "index": 89,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...72. Honorius I., Capua"
+      },
+      {
+        "section": "H-08",
+        "index": 90,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...73. Severinus, Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 91,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...74. John IV., Dalmatia"
+      },
+      {
+        "section": "H-08",
+        "index": 92,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...75. Theodorus I., Greece"
+      },
+      {
+        "section": "H-08",
+        "index": 93,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...76. St. Martin I., Todi, Mart"
+      },
+      {
+        "section": "H-08",
+        "index": 94,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...77. St. Eugenius I., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 95,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...78. St. Vitalian, Segni"
+      },
+      {
+        "section": "H-08",
+        "index": 96,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...79. Adeodatus II., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 97,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...80. Domnus I., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 98,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...81. St. Agatho, Greece"
+      },
+      {
+        "section": "H-08",
+        "index": 99,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...82. St. Leo II., Sicily"
+      },
+      {
+        "section": "H-08",
+        "index": 100,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...83. St. Benedict II., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 101,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...84. John v., Antioch"
+      },
+      {
+        "section": "H-08",
+        "index": 102,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...85. Conon, Thracia"
+      },
+      {
+        "section": "H-08",
+        "index": 103,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...86. St. Sergius I., Siculiana"
+      },
+      {
+        "section": "H-08",
+        "index": 104,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...87. John VI., Greece"
+      },
+      {
+        "section": "H-08",
+        "index": 105,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...88. John VII., Greece"
+      },
+      {
+        "section": "H-08",
+        "index": 106,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...89. Sisinnius, Syria"
+      },
+      {
+        "section": "H-08",
+        "index": 108,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...91. St. Gregory II., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 109,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (5 chars): 'Y. M.'"
+      },
+      {
+        "section": "H-08",
+        "index": 110,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): '18 2'"
+      },
+      {
+        "section": "H-08",
+        "index": 110,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...18 2"
+      },
+      {
+        "section": "H-08",
+        "index": 111,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): '13 1'"
+      },
+      {
+        "section": "H-08",
+        "index": 111,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...13 1"
+      },
+      {
+        "section": "H-08",
+        "index": 112,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): '2 10'"
+      },
+      {
+        "section": "H-08",
+        "index": 112,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...2 10"
+      },
+      {
+        "section": "H-08",
+        "index": 113,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): '15 2'"
+      },
+      {
+        "section": "H-08",
+        "index": 113,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...15 2"
+      },
+      {
+        "section": "H-08",
+        "index": 114,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (9 chars): '12 11 4 1'"
+      },
+      {
+        "section": "H-08",
+        "index": 114,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...12 11 4 1"
+      },
+      {
+        "section": "H-08",
+        "index": 115,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): '11 2'"
+      },
+      {
+        "section": "H-08",
+        "index": 115,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...11 2"
+      },
+      {
+        "section": "H-08",
+        "index": 116,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): '13 6'"
+      },
+      {
+        "section": "H-08",
+        "index": 116,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...13 6"
+      },
+      {
+        "section": "H-08",
+        "index": 117,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (5 chars): 'NAME.'"
+      },
+      {
+        "section": "H-08",
+        "index": 118,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (7 chars): 'Date of'"
+      },
+      {
+        "section": "H-08",
+        "index": 118,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...Date of"
+      },
+      {
+        "section": "H-08",
+        "index": 119,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): 'Date'"
+      },
+      {
+        "section": "H-08",
+        "index": 119,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...Date"
+      },
+      {
+        "section": "H-08",
+        "index": 120,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (8 chars): 'Duration'"
+      },
+      {
+        "section": "H-08",
+        "index": 120,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...Duration"
+      },
+      {
+        "section": "H-08",
+        "index": 122,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (6 chars): 'Death.'"
+      },
+      {
+        "section": "H-08",
+        "index": 122,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[122]->[123] continues lowercase"
+      },
+      {
+        "section": "H-08",
+        "index": 123,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (9 chars): 'tificate.'"
+      },
+      {
+        "section": "H-08",
+        "index": 123,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: tificate...."
+      },
+      {
+        "section": "H-08",
+        "index": 124,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): 'A.D.'"
+      },
+      {
+        "section": "H-08",
+        "index": 124,
+        "kind": "DUPLICATE",
+        "detail": "Exact duplicate of item [125]"
+      },
+      {
+        "section": "H-08",
+        "index": 125,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): 'A.D.'"
+      },
+      {
+        "section": "H-08",
+        "index": 126,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (2 chars): 'Y.'"
+      },
+      {
+        "section": "H-08",
+        "index": 126,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[126]->[127] continues lowercase"
+      },
+      {
+        "section": "H-08",
+        "index": 127,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): 'a e'"
+      },
+      {
+        "section": "H-08",
+        "index": 127,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: a e..."
+      },
+      {
+        "section": "H-08",
+        "index": 127,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...a e"
+      },
+      {
+        "section": "H-08",
+        "index": 128,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): 'Ibl'"
+      },
+      {
+        "section": "H-08",
+        "index": 128,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...Ibl"
+      },
+      {
+        "section": "H-08",
+        "index": 129,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (2 chars): \"'^\""
+      },
+      {
+        "section": "H-08",
+        "index": 129,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...'^"
+      },
+      {
+        "section": "H-08",
+        "index": 130,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...92. St. Gregory III., Syria"
+      },
+      {
+        "section": "H-08",
+        "index": 131,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...93. St. Zacharias, Greece"
+      },
+      {
+        "section": "H-08",
+        "index": 132,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...94. Stephen II., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 133,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...95. Stephen III., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 134,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...96. St. Paul I., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 135,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...97. Stephen IV., Syracuse"
+      },
+      {
+        "section": "H-08",
+        "index": 136,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...98. Adrian I., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 137,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...99. St. Leo III., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 138,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...100. Stephen V., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 139,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...101. St. Paschal I., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 140,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...102. Eugenius II., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 141,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...103. Valenrine, Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 142,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...104. Gregory IV., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 143,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...105. Sergius II., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 144,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...106. St. Leo IV., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 145,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...107. Benedict III., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 146,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...108. St. Nicholas I. (the Great), Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 147,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...109. Adrian II., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 149,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...111. Marinus I., Gallicia"
+      },
+      {
+        "section": "H-08",
+        "index": 150,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...112. Adrian III., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 151,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...113. Stephen VI., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 152,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...114. Formosus, Ostia"
+      },
+      {
+        "section": "H-08",
+        "index": 153,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...115. Boniface VI"
+      },
+      {
+        "section": "H-08",
+        "index": 154,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...116. Stephen VII., Rome ,"
+      },
+      {
+        "section": "H-08",
+        "index": 155,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...117. Romanus, Gallese"
+      },
+      {
+        "section": "H-08",
+        "index": 156,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...118. Theodoras II., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 157,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...119. John IX., Tivoli"
+      },
+      {
+        "section": "H-08",
+        "index": 158,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...120. Benedict IV., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 159,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...121. Leo v., Ardea"
+      },
+      {
+        "section": "H-08",
+        "index": 160,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...122. Christophorus, Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 161,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...123. Sergius III., Rome ., . ,"
+      },
+      {
+        "section": "H-08",
+        "index": 162,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...124. Anastasius III., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 163,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...125. Landus, Sabina"
+      },
+      {
+        "section": "H-08",
+        "index": 164,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...126. John X., Ravenna ,"
+      },
+      {
+        "section": "H-08",
+        "index": 165,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...127. Leo VI., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 166,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...128. Stephen VIII., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 167,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...129. John XL, Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 168,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...130. Leo VII., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 169,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...131. Stephen IX., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 170,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...132. Marinus IL, Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 171,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...133. Agapitus II. , Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 172,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...134. John XII., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 173,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...135. Benedict V., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 174,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...136. John XIII., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 175,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...137. Benedict VI., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 176,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...138. Domnus II. , Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 177,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...139. Benedict VII., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 178,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...140. John XIV., Pavia"
+      },
+      {
+        "section": "H-08",
+        "index": 179,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...141. Boniface VII., France"
+      },
+      {
+        "section": "H-08",
+        "index": 180,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...142. John XV., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 181,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (13 chars): '143. John XVI'"
+      },
+      {
+        "section": "H-08",
+        "index": 181,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...143. John XVI"
+      },
+      {
+        "section": "H-08",
+        "index": 182,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...144. Gregory V., Germany"
+      },
+      {
+        "section": "H-08",
+        "index": 183,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (5 chars): 'NAME.'"
+      },
+      {
+        "section": "H-08",
+        "index": 184,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (8 chars): 'IXate of'"
+      },
+      {
+        "section": "H-08",
+        "index": 184,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...IXate of"
+      },
+      {
+        "section": "H-08",
+        "index": 185,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): 'Date'"
+      },
+      {
+        "section": "H-08",
+        "index": 185,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...Date"
+      },
+      {
+        "section": "H-08",
+        "index": 186,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): 'Dura'"
+      },
+      {
+        "section": "H-08",
+        "index": 186,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...Dura"
+      },
+      {
+        "section": "H-08",
+        "index": 187,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): '■on'"
+      },
+      {
+        "section": "H-08",
+        "index": 187,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...■on"
+      },
+      {
+        "section": "H-08",
+        "index": 189,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (6 chars): 'Death.'"
+      },
+      {
+        "section": "H-08",
+        "index": 189,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[189]->[190] continues lowercase"
+      },
+      {
+        "section": "H-08",
+        "index": 190,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (9 chars): 'tificate.'"
+      },
+      {
+        "section": "H-08",
+        "index": 190,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: tificate...."
+      },
+      {
+        "section": "H-08",
+        "index": 191,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): 'A.D.'"
+      },
+      {
+        "section": "H-08",
+        "index": 191,
+        "kind": "DUPLICATE",
+        "detail": "Exact duplicate of item [192]"
+      },
+      {
+        "section": "H-08",
+        "index": 192,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): 'A.D.'"
+      },
+      {
+        "section": "H-08",
+        "index": 193,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (2 chars): 'T.'"
+      },
+      {
+        "section": "H-08",
+        "index": 193,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[193]->[194] continues lowercase"
+      },
+      {
+        "section": "H-08",
+        "index": 194,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): 'n a'"
+      },
+      {
+        "section": "H-08",
+        "index": 194,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: n a..."
+      },
+      {
+        "section": "H-08",
+        "index": 194,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...n a"
+      },
+      {
+        "section": "H-08",
+        "index": 195,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (1 chars): 'A'"
+      },
+      {
+        "section": "H-08",
+        "index": 195,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...A"
+      },
+      {
+        "section": "H-08",
+        "index": 196,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (14 chars): '145. John XVII'"
+      },
+      {
+        "section": "H-08",
+        "index": 196,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...145. John XVII"
+      },
+      {
+        "section": "H-08",
+        "index": 197,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...146. Sylvester II., France"
+      },
+      {
+        "section": "H-08",
+        "index": 198,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...147. John XVIII., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 199,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...148. John XIX., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 200,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...149. Sergius IV., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 201,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...150. Benedict VIII., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 202,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...151. John XX., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 203,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...152. Benedict IX., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 204,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...153. Gregory VI., Rome (abdicated in 1046).,"
+      },
+      {
+        "section": "H-08",
+        "index": 205,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...154. Clement II., Saxony"
+      },
+      {
+        "section": "H-08",
+        "index": 206,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...165. Damasus II., Bavaria ,"
+      },
+      {
+        "section": "H-08",
+        "index": 207,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...156. St. Leo IX., Germany ,"
+      },
+      {
+        "section": "H-08",
+        "index": 208,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...157. Victor II., Svevia"
+      },
+      {
+        "section": "H-08",
+        "index": 209,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...158. Stephen X., Germany ,"
+      },
+      {
+        "section": "H-08",
+        "index": 210,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...159. Benedict X"
+      },
+      {
+        "section": "H-08",
+        "index": 211,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...160. Nicholas II., France"
+      },
+      {
+        "section": "H-08",
+        "index": 212,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...161. Alexander II., Milan ,"
+      },
+      {
+        "section": "H-08",
+        "index": 213,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...162. St. Gregory VII., Soana"
+      },
+      {
+        "section": "H-08",
+        "index": 214,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...163. Victor III., Benevento"
+      },
+      {
+        "section": "H-08",
+        "index": 215,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...164. Urban II., Reims ,"
+      },
+      {
+        "section": "H-08",
+        "index": 216,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...165. Paschal II., Tuscany"
+      },
+      {
+        "section": "H-08",
+        "index": 217,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...166. Gelasius II., Gaeta"
+      },
+      {
+        "section": "H-08",
+        "index": 218,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...167. Calixtus II., Burgundy"
+      },
+      {
+        "section": "H-08",
+        "index": 219,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...168. Honorius II., Bologna"
+      },
+      {
+        "section": "H-08",
+        "index": 220,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...169. Innocent II., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 221,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...170. Celestine II., Citta di Castello"
+      },
+      {
+        "section": "H-08",
+        "index": 222,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...171. Lucius II., Bologna"
+      },
+      {
+        "section": "H-08",
+        "index": 223,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...172. B. Eugenius III., Montemagno"
+      },
+      {
+        "section": "H-08",
+        "index": 224,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...173. Anastasius IV., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 225,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...174. Adrian IV., England"
+      },
+      {
+        "section": "H-08",
+        "index": 226,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...175. Alexander III., Siena"
+      },
+      {
+        "section": "H-08",
+        "index": 227,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...176. Lucius III., Lucca"
+      },
+      {
+        "section": "H-08",
+        "index": 228,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...177. Urban III., Milan"
+      },
+      {
+        "section": "H-08",
+        "index": 229,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...178. Gregory VIII., Benevento"
+      },
+      {
+        "section": "H-08",
+        "index": 230,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...179. Clement III., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 231,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...180. Celestine III., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 232,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...181. Innocent III., Anagni"
+      },
+      {
+        "section": "H-08",
+        "index": 233,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...182. Honorius III., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 234,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...183. Gregory IX., Anagni"
+      },
+      {
+        "section": "H-08",
+        "index": 235,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...184. Celestine IV., Milan"
+      },
+      {
+        "section": "H-08",
+        "index": 236,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...185. Innocent IV., Genoa"
+      },
+      {
+        "section": "H-08",
+        "index": 237,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...186. Alexander IV., Anagni"
+      },
+      {
+        "section": "H-08",
+        "index": 238,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...187. Urban IV., Troyes"
+      },
+      {
+        "section": "H-08",
+        "index": 239,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...188. Clement IV., France"
+      },
+      {
+        "section": "H-08",
+        "index": 240,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...189. B. Gregory X., Piacenza"
+      },
+      {
+        "section": "H-08",
+        "index": 241,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...190. Innocent V., Savoy"
+      },
+      {
+        "section": "H-08",
+        "index": 242,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...191. Adrian V., Genoa"
+      },
+      {
+        "section": "H-08",
+        "index": 243,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...192. John XXL, Lisbon"
+      },
+      {
+        "section": "H-08",
+        "index": 244,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...193. Nicholas III., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 245,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...194. Martin IV., France"
+      },
+      {
+        "section": "H-08",
+        "index": 246,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...195. Honorius IV., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 247,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...196. Nicholas IV., Ascoli"
+      },
+      {
+        "section": "H-08",
+        "index": 249,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (5 chars): 'NAME.'"
+      },
+      {
+        "section": "H-08",
+        "index": 251,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (14 chars): 'Date of Death.'"
+      },
+      {
+        "section": "H-08",
+        "index": 253,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...198. Boniface VIII., Anagni"
+      },
+      {
+        "section": "H-08",
+        "index": 254,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): 'A.D.'"
+      },
+      {
+        "section": "H-08",
+        "index": 254,
+        "kind": "DUPLICATE",
+        "detail": "Exact duplicate of item [255]"
+      },
+      {
+        "section": "H-08",
+        "index": 255,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): 'A.D.'"
+      },
+      {
+        "section": "H-08",
+        "index": 256,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...1.362 iiib iisi"
+      },
+      {
+        "section": "H-08",
+        "index": 257,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (5 chars): 'T. M.'"
+      },
+      {
+        "section": "H-08",
+        "index": 258,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): '8 9'"
+      },
+      {
+        "section": "H-08",
+        "index": 258,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...8 9"
+      },
+      {
+        "section": "H-08",
+        "index": 259,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...199 B Benedict XL, Treviso"
+      },
+      {
+        "section": "H-08",
+        "index": 260,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): '0 8'"
+      },
+      {
+        "section": "H-08",
+        "index": 260,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...0 8"
+      },
+      {
+        "section": "H-08",
+        "index": 262,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...201. John XXII., France"
+      },
+      {
+        "section": "H-08",
+        "index": 263,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (9 chars): '8 10 18 3'"
+      },
+      {
+        "section": "H-08",
+        "index": 263,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...8 10 18 3"
+      },
+      {
+        "section": "H-08",
+        "index": 264,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...202 Benedict XII., France"
+      },
+      {
+        "section": "H-08",
+        "index": 265,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): '7 4'"
+      },
+      {
+        "section": "H-08",
+        "index": 265,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...7 4"
+      },
+      {
+        "section": "H-08",
+        "index": 266,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...203. Clement VI., France"
+      },
+      {
+        "section": "H-08",
+        "index": 267,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): '10 6'"
+      },
+      {
+        "section": "H-08",
+        "index": 267,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...10 6"
+      },
+      {
+        "section": "H-08",
+        "index": 268,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...204. Innocent VI., France"
+      },
+      {
+        "section": "H-08",
+        "index": 269,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): '9 S'"
+      },
+      {
+        "section": "H-08",
+        "index": 269,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...9 S"
+      },
+      {
+        "section": "H-08",
+        "index": 270,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...205 B Urban V. France"
+      },
+      {
+        "section": "H-08",
+        "index": 271,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): '8 1'"
+      },
+      {
+        "section": "H-08",
+        "index": 271,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...8 1"
+      },
+      {
+        "section": "H-08",
+        "index": 273,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...207. Urban VI., Naples"
+      },
+      {
+        "section": "H-08",
+        "index": 274,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (8 chars): '7 2 11 6'"
+      },
+      {
+        "section": "H-08",
+        "index": 274,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...7 2 11 6"
+      },
+      {
+        "section": "H-08",
+        "index": 275,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...208. Boniface IX., Naples"
+      },
+      {
+        "section": "H-08",
+        "index": 276,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (5 chars): '14 11'"
+      },
+      {
+        "section": "H-08",
+        "index": 276,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...14 11"
+      },
+      {
+        "section": "H-08",
+        "index": 277,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...209. Innocent VII., Sulmona"
+      },
+      {
+        "section": "H-08",
+        "index": 278,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): '2 0'"
+      },
+      {
+        "section": "H-08",
+        "index": 278,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...2 0"
+      },
+      {
+        "section": "H-08",
+        "index": 280,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...211. Alexander V., Bologna"
+      },
+      {
+        "section": "H-08",
+        "index": 281,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (8 chars): '2 6 0 10'"
+      },
+      {
+        "section": "H-08",
+        "index": 281,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...2 6 0 10"
+      },
+      {
+        "section": "H-08",
+        "index": 283,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...213. Martin V., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 284,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (8 chars): '5 0 13 3'"
+      },
+      {
+        "section": "H-08",
+        "index": 284,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...5 0 13 3"
+      },
+      {
+        "section": "H-08",
+        "index": 285,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...214. Eugenius IV., Venice"
+      },
+      {
+        "section": "H-08",
+        "index": 286,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (5 chars): '15 11'"
+      },
+      {
+        "section": "H-08",
+        "index": 286,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...15 11"
+      },
+      {
+        "section": "H-08",
+        "index": 287,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...215. Nicholas V., Sarzana"
+      },
+      {
+        "section": "H-08",
+        "index": 288,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): '8 0'"
+      },
+      {
+        "section": "H-08",
+        "index": 288,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...8 0"
+      },
+      {
+        "section": "H-08",
+        "index": 289,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...216. Calixtus III., Spain"
+      },
+      {
+        "section": "H-08",
+        "index": 290,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): '3 3'"
+      },
+      {
+        "section": "H-08",
+        "index": 290,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...3 3"
+      },
+      {
+        "section": "H-08",
+        "index": 291,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...217. Pius IL, Siena"
+      },
+      {
+        "section": "H-08",
+        "index": 292,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): '5 11'"
+      },
+      {
+        "section": "H-08",
+        "index": 292,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...5 11"
+      },
+      {
+        "section": "H-08",
+        "index": 294,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): '6 10'"
+      },
+      {
+        "section": "H-08",
+        "index": 294,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...6 10"
+      },
+      {
+        "section": "H-08",
+        "index": 295,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...219. Sixtus IV., Savona"
+      },
+      {
+        "section": "H-08",
+        "index": 296,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): '13 0'"
+      },
+      {
+        "section": "H-08",
+        "index": 296,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...13 0"
+      },
+      {
+        "section": "H-08",
+        "index": 297,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...220. Innocent VIIL, Genoa"
+      },
+      {
+        "section": "H-08",
+        "index": 298,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): '7 10'"
+      },
+      {
+        "section": "H-08",
+        "index": 298,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...7 10"
+      },
+      {
+        "section": "H-08",
+        "index": 299,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...221. Alexander VI., Spain"
+      },
+      {
+        "section": "H-08",
+        "index": 300,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): '11 0'"
+      },
+      {
+        "section": "H-08",
+        "index": 300,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...11 0"
+      },
+      {
+        "section": "H-08",
+        "index": 301,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...222. Pius III., Siena"
+      },
+      {
+        "section": "H-08",
+        "index": 302,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): '0 0'"
+      },
+      {
+        "section": "H-08",
+        "index": 302,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...0 0"
+      },
+      {
+        "section": "H-08",
+        "index": 303,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...223. Julius II. , Savona"
+      },
+      {
+        "section": "H-08",
+        "index": 304,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): '9 3'"
+      },
+      {
+        "section": "H-08",
+        "index": 304,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...9 3"
+      },
+      {
+        "section": "H-08",
+        "index": 305,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...224. Leo X., Florence"
+      },
+      {
+        "section": "H-08",
+        "index": 306,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): '8 8'"
+      },
+      {
+        "section": "H-08",
+        "index": 306,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...8 8"
+      },
+      {
+        "section": "H-08",
+        "index": 307,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...225. Adrian VI., Utrecht"
+      },
+      {
+        "section": "H-08",
+        "index": 308,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): '1 8'"
+      },
+      {
+        "section": "H-08",
+        "index": 308,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...1 8"
+      },
+      {
+        "section": "H-08",
+        "index": 309,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...226. Clement VII., Florence"
+      },
+      {
+        "section": "H-08",
+        "index": 310,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): '10 1'"
+      },
+      {
+        "section": "H-08",
+        "index": 310,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...10 1"
+      },
+      {
+        "section": "H-08",
+        "index": 311,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...227. Paul III., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 312,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): '15 0'"
+      },
+      {
+        "section": "H-08",
+        "index": 312,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...15 0"
+      },
+      {
+        "section": "H-08",
+        "index": 313,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...228. Julius III., Tuscany"
+      },
+      {
+        "section": "H-08",
+        "index": 314,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): '5 1'"
+      },
+      {
+        "section": "H-08",
+        "index": 314,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...5 1"
+      },
+      {
+        "section": "H-08",
+        "index": 315,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): '0 0'"
+      },
+      {
+        "section": "H-08",
+        "index": 315,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...0 0"
+      },
+      {
+        "section": "H-08",
+        "index": 316,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...230. Paul IV., Naples"
+      },
+      {
+        "section": "H-08",
+        "index": 317,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): '4 2'"
+      },
+      {
+        "section": "H-08",
+        "index": 317,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...4 2"
+      },
+      {
+        "section": "H-08",
+        "index": 318,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...231. Pius IV., Milan"
+      },
+      {
+        "section": "H-08",
+        "index": 319,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): '5 11'"
+      },
+      {
+        "section": "H-08",
+        "index": 319,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...5 11"
+      },
+      {
+        "section": "H-08",
+        "index": 320,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...232. St. Pius v., Bosco"
+      },
+      {
+        "section": "H-08",
+        "index": 321,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): '6 3'"
+      },
+      {
+        "section": "H-08",
+        "index": 321,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...6 3"
+      },
+      {
+        "section": "H-08",
+        "index": 322,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...233. Gregory XIIL, Bologna"
+      },
+      {
+        "section": "H-08",
+        "index": 323,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (5 chars): '12 10'"
+      },
+      {
+        "section": "H-08",
+        "index": 323,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...12 10"
+      },
+      {
+        "section": "H-08",
+        "index": 324,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...234. Sixtus v., Ancona"
+      },
+      {
+        "section": "H-08",
+        "index": 325,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): '5 4'"
+      },
+      {
+        "section": "H-08",
+        "index": 325,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...5 4"
+      },
+      {
+        "section": "H-08",
+        "index": 326,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...235. Urban VII., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 327,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): '0 0'"
+      },
+      {
+        "section": "H-08",
+        "index": 327,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...0 0"
+      },
+      {
+        "section": "H-08",
+        "index": 328,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...236. Gregorv XIV., Cremona"
+      },
+      {
+        "section": "H-08",
+        "index": 329,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): '0 10'"
+      },
+      {
+        "section": "H-08",
+        "index": 329,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...0 10"
+      },
+      {
+        "section": "H-08",
+        "index": 330,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...237. Innocent IX Bologna"
+      },
+      {
+        "section": "H-08",
+        "index": 331,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): '0 2'"
+      },
+      {
+        "section": "H-08",
+        "index": 331,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...0 2"
+      },
+      {
+        "section": "H-08",
+        "index": 332,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...238. Clement VIIL, Florence"
+      },
+      {
+        "section": "H-08",
+        "index": 333,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): '13 1'"
+      },
+      {
+        "section": "H-08",
+        "index": 333,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...13 1"
+      },
+      {
+        "section": "H-08",
+        "index": 334,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...239. Leo XL, Florence"
+      },
+      {
+        "section": "H-08",
+        "index": 335,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): '0 0'"
+      },
+      {
+        "section": "H-08",
+        "index": 335,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...0 0"
+      },
+      {
+        "section": "H-08",
+        "index": 336,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...240. Paul v., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 337,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): '15 8'"
+      },
+      {
+        "section": "H-08",
+        "index": 337,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...15 8"
+      },
+      {
+        "section": "H-08",
+        "index": 338,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...241. Gregory XV., Bologna"
+      },
+      {
+        "section": "H-08",
+        "index": 339,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): '2 5'"
+      },
+      {
+        "section": "H-08",
+        "index": 339,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...2 5"
+      },
+      {
+        "section": "H-08",
+        "index": 340,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...242. Urban VIIL, Florence"
+      },
+      {
+        "section": "H-08",
+        "index": 341,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (5 chars): '20 11'"
+      },
+      {
+        "section": "H-08",
+        "index": 341,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...20 11"
+      },
+      {
+        "section": "H-08",
+        "index": 342,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): '10 3'"
+      },
+      {
+        "section": "H-08",
+        "index": 342,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...10 3"
+      },
+      {
+        "section": "H-08",
+        "index": 343,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...244. Alexander VII., Siena"
+      },
+      {
+        "section": "H-08",
+        "index": 344,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): '12 1'"
+      },
+      {
+        "section": "H-08",
+        "index": 344,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...12 1"
+      },
+      {
+        "section": "H-08",
+        "index": 345,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...245. Clement IX., Pistoia"
+      },
+      {
+        "section": "H-08",
+        "index": 346,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): '2 5'"
+      },
+      {
+        "section": "H-08",
+        "index": 346,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...2 5"
+      },
+      {
+        "section": "H-08",
+        "index": 347,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...246. Clement X., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 348,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): '6 2'"
+      },
+      {
+        "section": "H-08",
+        "index": 348,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...6 2"
+      },
+      {
+        "section": "H-08",
+        "index": 349,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...247. Innocent XL, Como"
+      },
+      {
+        "section": "H-08",
+        "index": 350,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (5 chars): '12 10'"
+      },
+      {
+        "section": "H-08",
+        "index": 350,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...12 10"
+      },
+      {
+        "section": "H-08",
+        "index": 352,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): '1 3'"
+      },
+      {
+        "section": "H-08",
+        "index": 352,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...1 3"
+      },
+      {
+        "section": "H-08",
+        "index": 353,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...249. Innocent XII., Naples"
+      },
+      {
+        "section": "H-08",
+        "index": 354,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): '9 2'"
+      },
+      {
+        "section": "H-08",
+        "index": 354,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...9 2"
+      },
+      {
+        "section": "H-08",
+        "index": 355,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...250. Clement XL, Urbino"
+      },
+      {
+        "section": "H-08",
+        "index": 356,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): '20 3'"
+      },
+      {
+        "section": "H-08",
+        "index": 356,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...20 3"
+      },
+      {
+        "section": "H-08",
+        "index": 357,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (4 chars): 'NAME'"
+      },
+      {
+        "section": "H-08",
+        "index": 357,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...NAME"
+      },
+      {
+        "section": "H-08",
+        "index": 358,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...251. Innocent XIII., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 359,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...252. Benedict XIII., Rome"
+      },
+      {
+        "section": "H-08",
+        "index": 360,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...253. Clement XII., Florence"
+      },
+      {
+        "section": "H-08",
+        "index": 361,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...254. Benedict XIV., Bologna"
+      },
+      {
+        "section": "H-08",
+        "index": 362,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...255. Clement XIII., Venice"
+      },
+      {
+        "section": "H-08",
+        "index": 363,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...256. Clement XIV., S. Angelo in Vado"
+      },
+      {
+        "section": "H-08",
+        "index": 364,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...257. Pius VI., Cesena"
+      },
+      {
+        "section": "H-08",
+        "index": 365,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...258. Pius VII., Cesena"
+      },
+      {
+        "section": "H-08",
+        "index": 366,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...259. Leo XII., Spoleto"
+      },
+      {
+        "section": "H-08",
+        "index": 367,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...260. Pius VIII., Cingoli"
+      },
+      {
+        "section": "H-08",
+        "index": 368,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...261. Gregory XVI., Belluno"
+      },
+      {
+        "section": "H-08",
+        "index": 369,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...262. Pius IX., Sinigaglia"
+      },
+      {
+        "section": "H-08",
+        "index": 370,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...263. Leo XIII, Carpineto"
+      },
+      {
+        "section": "H-08",
+        "index": 371,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...264. Pius X., Riese"
+      },
+      {
+        "section": "H-08",
+        "index": 372,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...265. Benedict XV., Genoa"
+      },
+      {
+        "section": "H-08",
+        "index": 374,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (7 chars): 'Date of'"
+      },
+      {
+        "section": "H-08",
+        "index": 374,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...Date of"
+      },
+      {
+        "section": "H-08",
+        "index": 374,
+        "kind": "DUPLICATE",
+        "detail": "Exact duplicate of item [375]"
+      },
+      {
+        "section": "H-08",
+        "index": 375,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (7 chars): 'Date of'"
+      },
+      {
+        "section": "H-08",
+        "index": 375,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...Date of"
+      },
+      {
+        "section": "H-08",
+        "index": 376,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (10 chars): 'Accession.'"
+      },
+      {
+        "section": "H-08",
+        "index": 377,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (6 chars): 'Death.'"
+      },
+      {
+        "section": "H-08",
+        "index": 378,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (5 chars): 'A. D.'"
+      },
+      {
+        "section": "H-08",
+        "index": 378,
+        "kind": "DUPLICATE",
+        "detail": "Exact duplicate of item [379]"
+      },
+      {
+        "section": "H-08",
+        "index": 379,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (5 chars): 'A. D.'"
+      },
+      {
+        "section": "H-08",
+        "index": 380,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (6 chars): '— 1903'"
+      },
+      {
+        "section": "H-08",
+        "index": 380,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...— 1903"
+      },
+      {
+        "section": "H-08",
+        "index": 382,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (5 chars): 'Y. M.'"
+      },
+      {
+        "section": "H-08",
+        "index": 383,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (7 chars): '2 9 5 8'"
+      },
+      {
+        "section": "H-08",
+        "index": 383,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...2 9 5 8"
+      },
+      {
+        "section": "H-08",
+        "index": 384,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (3 chars): '-€5'"
+      },
+      {
+        "section": "H-08",
+        "index": 384,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...-€5"
+      },
+      {
+        "section": "H-08",
+        "index": 388,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...CATECHISM OF TH^ CATHOLIC RELIGION 69"
+      },
+      {
+        "section": "H-08",
+        "index": 391,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...A COMPLETE CATECHISM"
+      },
+      {
+        "section": "H-08",
+        "index": 392,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (2 chars): 'OF'"
+      },
+      {
+        "section": "H-08",
+        "index": 392,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...OF"
+      }
+    ]
+  },
+  "P1-00": {
+    "id": "P1-00",
+    "group": "Part I — On Faith",
+    "title": "Introduction to Christian Doctrine",
+    "pages": "70–72",
+    "corpus_path": "corpus/02-part-i-on-faith/00-introduction-christian-doctrine.md",
+    "grade": "restructure",
+    "flag_count": 7,
+    "issues": [
+      {
+        "section": "P1-00",
+        "index": 0,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (13 chars): 'INTRODUCTION.'"
+      },
+      {
+        "section": "P1-00",
+        "index": 11,
+        "kind": "PAGE_LAYOUT_ARTIFACT",
+        "detail": "Possible running header residue: CATECHISM OF THE CATHOLIC KELIGION 71"
+      },
+      {
+        "section": "P1-00",
+        "index": 11,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...CATECHISM OF THE CATHOLIC KELIGION 71"
+      },
+      {
+        "section": "P1-00",
+        "index": 25,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...n (from religare) is the lively union of man with God. which"
+      },
+      {
+        "section": "P1-00",
+        "index": 30,
+        "kind": "PAGE_LAYOUT_ARTIFACT",
+        "detail": "Possible running header residue: In the Christian Doctrine."
+      },
+      {
+        "section": "P1-00",
+        "index": 35,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...2. Of the Commandments; and"
+      },
+      {
+        "section": "P1-00",
+        "index": 36,
+        "kind": "PAGE_LAYOUT_ARTIFACT",
+        "detail": "Possible running header residue: 3. Of the Means of Grace, namely, the Sacraments and Prayer."
+      }
+    ]
+  },
+  "P1-C1-S1": {
+    "id": "P1-C1-S1",
+    "group": "Part I — On Faith",
+    "title": "Ch. I §1: Nature and Necessity of Faith",
+    "pages": "73–75",
+    "corpus_path": "corpus/02-part-i-on-faith/01-faith-nature-and-necessity.md",
+    "grade": "minor",
+    "flag_count": 1,
+    "issues": [
+      {
+        "section": "P1-C1-S1",
+        "index": 1,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (6 chars): 'FAITH.'"
+      }
+    ]
+  },
+  "P1-C1-S2": {
+    "id": "P1-C1-S2",
+    "group": "Part I — On Faith",
+    "title": "Ch. I §2: Object and Rule of Faith",
+    "pages": "75–77",
+    "corpus_path": "corpus/02-part-i-on-faith/02-faith-object-and-rule.md",
+    "grade": "restructure",
+    "flag_count": 4,
+    "issues": [
+      {
+        "section": "P1-C1-S2",
+        "index": 10,
+        "kind": "PAGE_LAYOUT_ARTIFACT",
+        "detail": "Possible running header residue: 76 CATECHISM OF THE CATHOLIC KELIGION"
+      },
+      {
+        "section": "P1-C1-S2",
+        "index": 10,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...76 CATECHISM OF THE CATHOLIC KELIGION"
+      },
+      {
+        "section": "P1-C1-S2",
+        "index": 18,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ... single article proposed to us by the Church to be believed,"
+      },
+      {
+        "section": "P1-C1-S2",
+        "index": 23,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: .... are a child of the Catholic Church; for ' there is/ as St^"
+      }
+    ]
+  },
+  "P1-C1-S3": {
+    "id": "P1-C1-S3",
+    "group": "Part I — On Faith",
+    "title": "Ch. I §3: Mysteries",
+    "pages": "77",
+    "corpus_path": "corpus/02-part-i-on-faith/03-faith-mysteries.md",
+    "grade": "clean",
+    "flag_count": 0,
+    "issues": []
+  },
+  "P1-C1-S4": {
+    "id": "P1-C1-S4",
+    "group": "Part I — On Faith",
+    "title": "Ch. I §4: Holy Scripture",
+    "pages": "77–80",
+    "corpus_path": "corpus/02-part-i-on-faith/04-faith-holy-scripture.md",
+    "grade": "clean",
+    "flag_count": 0,
+    "issues": []
+  },
+  "P1-C1-S5": {
+    "id": "P1-C1-S5",
+    "group": "Part I — On Faith",
+    "title": "Ch. I §5: Tradition",
+    "pages": "80–82",
+    "corpus_path": "corpus/02-part-i-on-faith/05-faith-tradition.md",
+    "grade": "clean",
+    "flag_count": 0,
+    "issues": []
+  },
+  "P1-C1-S6": {
+    "id": "P1-C1-S6",
+    "group": "Part I — On Faith",
+    "title": "Ch. I §6: Qualities of Faith",
+    "pages": "82–84",
+    "corpus_path": "corpus/02-part-i-on-faith/06-faith-qualities.md",
+    "grade": "minor",
+    "flag_count": 3,
+    "issues": [
+      {
+        "section": "P1-C1-S6",
+        "index": 21,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[21]->[22] continues lowercase"
+      },
+      {
+        "section": "P1-C1-S6",
+        "index": 22,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: and hast revealed them to little ones' (Matt. xi. 25). 2. 'The kingdom..."
+      },
+      {
+        "section": "P1-C1-S6",
+        "index": 27,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: rYes, the Sign of the Cross...."
+      }
+    ]
+  },
+  "P1-C2-A1-S1": {
+    "id": "P1-C2-A1-S1",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. I §1: God and His Attributes",
+    "pages": "85–91",
+    "corpus_path": "corpus/02-part-i-on-faith/07-creed-art1-god-attributes.md",
+    "grade": "restructure",
+    "flag_count": 8,
+    "issues": [
+      {
+        "section": "P1-C2-A1-S1",
+        "index": 7,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...ve in God the Father Almighty, Creator of heaven and earth.*"
+      },
+      {
+        "section": "P1-C2-A1-S1",
+        "index": 8,
+        "kind": "PAGE_LAYOUT_ARTIFACT",
+        "detail": "Possible running header residue: S6 CATECHISM OF THE CATHOLIC EELIGION"
+      },
+      {
+        "section": "P1-C2-A1-S1",
+        "index": 8,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...S6 CATECHISM OF THE CATHOLIC EELIGION"
+      },
+      {
+        "section": "P1-C2-A1-S1",
+        "index": 20,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...human nature, in order that we might be taught by its voice,"
+      },
+      {
+        "section": "P1-C2-A1-S1",
+        "index": 56,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...e in God; and 2. To be always resigned to His dispensations,"
+      },
+      {
+        "section": "P1-C2-A1-S1",
+        "index": 65,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...ness for the wicked,^ and no true unhappiness for the just.^"
+      },
+      {
+        "section": "P1-C2-A1-S1",
+        "index": 78,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[78]->[79] continues lowercase"
+      },
+      {
+        "section": "P1-C2-A1-S1",
+        "index": 79,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: and live' (Ez. xxxiii. 11). — Ex.: The Ninivates; Parable of the prodi..."
+      }
+    ]
+  },
+  "P1-C2-A1-S2": {
+    "id": "P1-C2-A1-S2",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. I §2: The Three Divine Persons",
+    "pages": "92–94",
+    "corpus_path": "corpus/02-part-i-on-faith/08-creed-art1-three-divine-persons.md",
+    "grade": "clean",
+    "flag_count": 0,
+    "issues": []
+  },
+  "P1-C2-A1-S3": {
+    "id": "P1-C2-A1-S3",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. I §3: Creation and Government of the World",
+    "pages": "94–97",
+    "corpus_path": "corpus/02-part-i-on-faith/09-creed-art1-creation-government.md",
+    "grade": "restructure",
+    "flag_count": 4,
+    "issues": [
+      {
+        "section": "P1-C2-A1-S3",
+        "index": 21,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ... all things to the end for which He has created the world. -"
+      },
+      {
+        "section": "P1-C2-A1-S3",
+        "index": 22,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ... therefore from end to end mightily, and ordereth all things"
+      },
+      {
+        "section": "P1-C2-A1-S3",
+        "index": 39,
+        "kind": "PAGE_LAYOUT_ARTIFACT",
+        "detail": "Possible running header residue: •98 CATECHISM OF THE CATHOLIC EELIGION"
+      },
+      {
+        "section": "P1-C2-A1-S3",
+        "index": 39,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...•98 CATECHISM OF THE CATHOLIC EELIGION"
+      }
+    ]
+  },
+  "P1-C2-A1-S4": {
+    "id": "P1-C2-A1-S4",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. I §4: The Angels",
+    "pages": "98–100",
+    "corpus_path": "corpus/02-part-i-on-faith/10-creed-art1-angels.md",
+    "grade": "minor",
+    "flag_count": 3,
+    "issues": [
+      {
+        "section": "P1-C2-A1-S4",
+        "index": 7,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...hey were' ■cast away from Him for ever, and hurled into he^L"
+      },
+      {
+        "section": "P1-C2-A1-S4",
+        "index": 18,
+        "kind": "PAGE_LAYOUT_ARTIFACT",
+        "detail": "Possible running header residue: CATECHISM OF THE CATHOLIC RELIGION ^3"
+      },
+      {
+        "section": "P1-C2-A1-S4",
+        "index": 18,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...CATECHISM OF THE CATHOLIC RELIGION ^3"
+      }
+    ]
+  },
+  "P1-C2-A1-S5": {
+    "id": "P1-C2-A1-S5",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. I §5: Man and His Fall",
+    "pages": "100–105",
+    "corpus_path": "corpus/02-part-i-on-faith/11-creed-art1-man-and-fall.md",
+    "grade": "minor",
+    "flag_count": 3,
+    "issues": [
+      {
+        "section": "P1-C2-A1-S5",
+        "index": 0,
+        "kind": "PAGE_LAYOUT_ARTIFACT",
+        "detail": "Possible running header residue: § 5. Man and his Fall. (See Short History of Revealed Religion, l, 2.)"
+      },
+      {
+        "section": "P1-C2-A1-S5",
+        "index": 56,
+        "kind": "PAGE_LAYOUT_ARTIFACT",
+        "detail": "Possible running header residue: CATECHISM OF THE CATHOLIC RELIGION\" 105"
+      },
+      {
+        "section": "P1-C2-A1-S5",
+        "index": 56,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...CATECHISM OF THE CATHOLIC RELIGION\" 105"
+      }
+    ]
+  },
+  "P1-C2-A2-S0": {
+    "id": "P1-C2-A2-S0",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. II: Jesus Christ, His Only Son",
+    "pages": "105–107",
+    "corpus_path": "corpus/02-part-i-on-faith/12-creed-art2-jesus-christ-intro.md",
+    "grade": "restructure",
+    "flag_count": 5,
+    "issues": [
+      {
+        "section": "P1-C2-A2-S0",
+        "index": 20,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...day our Judge,- and our Head and King through all eternity.^"
+      },
+      {
+        "section": "P1-C2-A2-S0",
+        "index": 22,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ..., especially in times of temptation. Take a delight in using"
+      },
+      {
+        "section": "P1-C2-A2-S0",
+        "index": 23,
+        "kind": "PAGE_LAYOUT_ARTIFACT",
+        "detail": "Possible running header residue: CATECHISM OF THE CATHOLIC RELIGION 107\""
+      },
+      {
+        "section": "P1-C2-A2-S0",
+        "index": 23,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[23]->[24] continues lowercase"
+      },
+      {
+        "section": "P1-C2-A2-S0",
+        "index": 24,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: this beautiful form of salutation : ^ Praised be Jesus Christ for ever..."
+      }
+    ]
+  },
+  "P1-C2-A2-S1": {
+    "id": "P1-C2-A2-S1",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. II §1: Jesus Christ the Promised Messias",
+    "pages": "107–111",
+    "corpus_path": "corpus/02-part-i-on-faith/13-creed-art2-promised-messias.md",
+    "grade": "minor",
+    "flag_count": 3,
+    "issues": [
+      {
+        "section": "P1-C2-A2-S1",
+        "index": 1,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: g. How do we know that Jesus Christ is the * Messias' or * Redeemer' p..."
+      },
+      {
+        "section": "P1-C2-A2-S1",
+        "index": 11,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[11]->[12] continues lowercase"
+      },
+      {
+        "section": "P1-C2-A2-S1",
+        "index": 12,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: for example, that they would sell Him for thirty pieces of silver, str..."
+      }
+    ]
+  },
+  "P1-C2-A2-S2": {
+    "id": "P1-C2-A2-S2",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. II §2: Jesus Christ, True God",
+    "pages": "111–115",
+    "corpus_path": "corpus/02-part-i-on-faith/14-creed-art2-true-god.md",
+    "grade": "restructure",
+    "flag_count": 4,
+    "issues": [
+      {
+        "section": "P1-C2-A2-S2",
+        "index": 4,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ... the name that they shall call Him, The Lord, our Just One.^"
+      },
+      {
+        "section": "P1-C2-A2-S2",
+        "index": 5,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...y Father? At the Baptism of Christ in the Jordan, and at His"
+      },
+      {
+        "section": "P1-C2-A2-S2",
+        "index": 9,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...3). 'Amen, amen I say to you, before Abraham was made, I am*"
+      },
+      {
+        "section": "P1-C2-A2-S2",
+        "index": 20,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...h God alone could know; for instance, His betrayal by Judas,"
+      }
+    ]
+  },
+  "P1-C2-A3": {
+    "id": "P1-C2-A3",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. III: Conceived by the Holy Ghost, Born of the Virgin Mary",
+    "pages": "115–118",
+    "corpus_path": "corpus/02-part-i-on-faith/15-creed-art3-incarnation.md",
+    "grade": "restructure",
+    "flag_count": 5,
+    "issues": [
+      {
+        "section": "P1-C2-A3",
+        "index": 12,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...We mean that He had a human body and a human"
+      },
+      {
+        "section": "P1-C2-A3",
+        "index": 29,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[29]->[30] continues lowercase"
+      },
+      {
+        "section": "P1-C2-A3",
+        "index": 30,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: o^ATECHISM OF THE CATHOLIC EELIGION 11?..."
+      },
+      {
+        "section": "P1-C2-A3",
+        "index": 41,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...nemies ;^ and obedience to His Heavenly Father unto death. ^"
+      },
+      {
+        "section": "P1-C2-A3",
+        "index": 44,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ..., to take delight in prayer and instruction, to love to stay"
+      }
+    ]
+  },
+  "P1-C2-A4": {
+    "id": "P1-C2-A4",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. IV: Suffered under Pontius Pilate",
+    "pages": "118–121",
+    "corpus_path": "corpus/02-part-i-on-faith/16-creed-art4-passion-death.md",
+    "grade": "minor",
+    "flag_count": 2,
+    "issues": [
+      {
+        "section": "P1-C2-A4",
+        "index": 15,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ... sins, and thereby to redeem and save us (p. 100, q. 91-93),"
+      },
+      {
+        "section": "P1-C2-A4",
+        "index": 27,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ... ; and also that we might bear our cross the more patiently,"
+      }
+    ]
+  },
+  "P1-C2-A5": {
+    "id": "P1-C2-A5",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. V: Descended into Hell; Rose Again",
+    "pages": "121–124",
+    "corpus_path": "corpus/02-part-i-on-faith/17-creed-art5-descent-resurrection.md",
+    "grade": "minor",
+    "flag_count": 3,
+    "issues": [
+      {
+        "section": "P1-C2-A5",
+        "index": 6,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...2. Why were the souls of the just detained in Limbo I"
+      },
+      {
+        "section": "P1-C2-A5",
+        "index": 22,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[22]->[23] continues lowercase"
+      },
+      {
+        "section": "P1-C2-A5",
+        "index": 23,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: g. What effect ought the doctrine of the resurrection of Christ to pro..."
+      }
+    ]
+  },
+  "P1-C2-A6": {
+    "id": "P1-C2-A6",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. VI: Ascended into Heaven",
+    "pages": "124–125",
+    "corpus_path": "corpus/02-part-i-on-faith/18-creed-art6-ascension.md",
+    "grade": "minor",
+    "flag_count": 2,
+    "issues": [
+      {
+        "section": "P1-C2-A6",
+        "index": 15,
+        "kind": "PAGE_LAYOUT_ARTIFACT",
+        "detail": "Possible running header residue: CATECHISM OF THE CATHOLIC BELIGION 125"
+      },
+      {
+        "section": "P1-C2-A6",
+        "index": 15,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...CATECHISM OF THE CATHOLIC BELIGION 125"
+      }
+    ]
+  },
+  "P1-C2-A7": {
+    "id": "P1-C2-A7",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. VII: From Thence He Shall Come to Judge",
+    "pages": "125–128",
+    "corpus_path": "corpus/02-part-i-on-faith/19-creed-art7-judgment.md",
+    "grade": "restructure",
+    "flag_count": 6,
+    "issues": [
+      {
+        "section": "P1-C2-A7",
+        "index": 21,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[21]->[22] continues lowercase"
+      },
+      {
+        "section": "P1-C2-A7",
+        "index": 22,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: and 3. That the good may receive the honor due to them, and the wicked..."
+      },
+      {
+        "section": "P1-C2-A7",
+        "index": 23,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[23]->[24] continues lowercase"
+      },
+      {
+        "section": "P1-C2-A7",
+        "index": 24,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: g. Whither does the soul go after the particular judgment?..."
+      },
+      {
+        "section": "P1-C2-A7",
+        "index": 27,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...m the Holy Scripture/ and from the Tradition of the Church.^"
+      },
+      {
+        "section": "P1-C2-A7",
+        "index": 32,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...1. Such souls as have departed this life, not in mortal,"
+      }
+    ]
+  },
+  "P1-C2-A8": {
+    "id": "P1-C2-A8",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. VIII: I Believe in the Holy Ghost",
+    "pages": "128–131",
+    "corpus_path": "corpus/02-part-i-on-faith/20-creed-art8-holy-ghost.md",
+    "grade": "minor",
+    "flag_count": 3,
+    "issues": [
+      {
+        "section": "P1-C2-A8",
+        "index": 14,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...ty in particular named the ' Holy Spirit,' since the name of"
+      },
+      {
+        "section": "P1-C2-A8",
+        "index": 17,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...Hence the Third Person is also called the * Sanctifier* and"
+      },
+      {
+        "section": "P1-C2-A8",
+        "index": 39,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...OATECHISM OF THE CATHOLIC RELIGION 131"
+      }
+    ]
+  },
+  "P1-C2-A9-S1": {
+    "id": "P1-C2-A9-S1",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. IX §1: The Church & Her Government",
+    "pages": "131–138",
+    "corpus_path": "corpus/02-part-i-on-faith/21-creed-art9-church-government.md",
+    "grade": "restructure",
+    "flag_count": 4,
+    "issues": [
+      {
+        "section": "P1-C2-A9-S1",
+        "index": 9,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...ders] in every city, as I also appointed thee' (Titus i. 5),"
+      },
+      {
+        "section": "P1-C2-A9-S1",
+        "index": 45,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[45]->[46] continues lowercase"
+      },
+      {
+        "section": "P1-C2-A9-S1",
+        "index": 46,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: i8. Was the threefold office, which was common to all the Apostles, to..."
+      },
+      {
+        "section": "P1-C2-A9-S1",
+        "index": 64,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...les when sending them: 'He that heareth you, heareth me; and"
+      }
+    ]
+  },
+  "P1-C2-A9-S2": {
+    "id": "P1-C2-A9-S2",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. IX §2: The Marks of the Church",
+    "pages": "138–142",
+    "corpus_path": "corpus/02-part-i-on-faith/22-creed-art9-marks-of-church.md",
+    "grade": "restructure",
+    "flag_count": 8,
+    "issues": [
+      {
+        "section": "P1-C2-A9-S2",
+        "index": 3,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...hrist said : ' Upon this rock I will build my Church ' — noi"
+      },
+      {
+        "section": "P1-C2-A9-S2",
+        "index": 6,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...eternal damnation, to apply to the Church, and to hear her.-"
+      },
+      {
+        "section": "P1-C2-A9-S2",
+        "index": 22,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...urch in the days of the Apostles? — for even then there were"
+      },
+      {
+        "section": "P1-C2-A9-S2",
+        "index": 23,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[23]->[24] continues lowercase"
+      },
+      {
+        "section": "P1-C2-A9-S2",
+        "index": 24,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: scandals (1 Cor. xi.), and also blameworthy Bishops, in the Church (Ap..."
+      },
+      {
+        "section": "P1-C2-A9-S2",
+        "index": 25,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...35. Why is the Roman Church evidently * Catholic ' or"
+      },
+      {
+        "section": "P1-C2-A9-S2",
+        "index": 29,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...36. Why is the Roman Catholic Church evidently"
+      },
+      {
+        "section": "P1-C2-A9-S2",
+        "index": 30,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (14 chars): \"* ApostoUc ' ?\""
+      }
+    ]
+  },
+  "P1-C2-A9-S3": {
+    "id": "P1-C2-A9-S3",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. IX §3: End and Qualities of the Church",
+    "pages": "142–148",
+    "corpus_path": "corpus/02-part-i-on-faith/23-creed-art9-end-and-qualities.md",
+    "grade": "minor",
+    "flag_count": 3,
+    "issues": [
+      {
+        "section": "P1-C2-A9-S3",
+        "index": 16,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...o be instructed and guided by the former; and then the whole"
+      },
+      {
+        "section": "P1-C2-A9-S3",
+        "index": 25,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...ss, by which they lie in wait to deceive' (Eph. iv. 11, 14)-"
+      },
+      {
+        "section": "P1-C2-A9-S3",
+        "index": 52,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ... i. 9). 'What has been believed in all places, at all times,"
+      }
+    ]
+  },
+  "P1-C2-A9-S4": {
+    "id": "P1-C2-A9-S4",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. IX §4: Salvation in the True Church Alone",
+    "pages": "148–150",
+    "corpus_path": "corpus/02-part-i-on-faith/24-creed-art9-salvation-in-church.md",
+    "grade": "minor",
+    "flag_count": 2,
+    "issues": [
+      {
+        "section": "P1-C2-A9-S4",
+        "index": 9,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ... i.e., who profess a doctrine that has been condemned by the"
+      },
+      {
+        "section": "P1-C2-A9-S4",
+        "index": 11,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...ut thei^ obedience to her, or to her Supreme Head, the Pope,"
+      }
+    ]
+  },
+  "P1-C2-A9-S5": {
+    "id": "P1-C2-A9-S5",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. IX §5: The Communion of Saints",
+    "pages": "150–152",
+    "corpus_path": "corpus/02-part-i-on-faith/25-creed-art9-communion-of-saints.md",
+    "grade": "minor",
+    "flag_count": 1,
+    "issues": [
+      {
+        "section": "P1-C2-A9-S5",
+        "index": 3,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ..., the Church Suffering; and the Saints in Heaven, the Church"
+      }
+    ]
+  },
+  "P1-C2-A10": {
+    "id": "P1-C2-A10",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. X: The Forgiveness of Sins",
+    "pages": "152–153",
+    "corpus_path": "corpus/02-part-i-on-faith/26-creed-art10-forgiveness-of-sins.md",
+    "grade": "minor",
+    "flag_count": 2,
+    "issues": [
+      {
+        "section": "P1-C2-A10",
+        "index": 4,
+        "kind": "PAGE_LAYOUT_ARTIFACT",
+        "detail": "Possible running header residue: CATECHISM OF THE CATHOLIC EELIGION\" 153"
+      },
+      {
+        "section": "P1-C2-A10",
+        "index": 4,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...CATECHISM OF THE CATHOLIC EELIGION\" 153"
+      }
+    ]
+  },
+  "P1-C2-A11": {
+    "id": "P1-C2-A11",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. XI: The Resurrection of the Body",
+    "pages": "153–156",
+    "corpus_path": "corpus/02-part-i-on-faith/27-creed-art11-resurrection-of-body.md",
+    "grade": "minor",
+    "flag_count": 3,
+    "issues": [
+      {
+        "section": "P1-C2-A11",
+        "index": 6,
+        "kind": "PAGE_LAYOUT_ARTIFACT",
+        "detail": "Possible running header residue: 154 CATECHISM OF THE CATHOLIC EELIGIOIS"
+      },
+      {
+        "section": "P1-C2-A11",
+        "index": 6,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...154 CATECHISM OF THE CATHOLIC EELIGIOIS"
+      },
+      {
+        "section": "P1-C2-A11",
+        "index": 14,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...i.e., to hear the sentence of condemnation (John v. 28, 29),"
+      }
+    ]
+  },
+  "P1-C2-A12": {
+    "id": "P1-C2-A12",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. XII: Life Everlasting",
+    "pages": "156–160",
+    "corpus_path": "corpus/02-part-i-on-faith/28-creed-art12-life-everlasting.md",
+    "grade": "minor",
+    "flag_count": 1,
+    "issues": [
+      {
+        "section": "P1-C2-A12",
+        "index": 28,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...a sufficient means to deter man, even in secret, from evil.-"
+      }
+    ]
+  },
+  "P2-C1-S0": {
+    "id": "P2-C1-S0",
+    "group": "Part II — The Commandments",
+    "title": "Ch. I: The Commandments in General & Charity",
+    "pages": "161–162",
+    "corpus_path": "corpus/03-part-ii-the-commandments/01-commandments-in-general.md",
+    "grade": "minor",
+    "flag_count": 1,
+    "issues": [
+      {
+        "section": "P2-C1-S0",
+        "index": 1,
+        "kind": "PAGE_LAYOUT_ARTIFACT",
+        "detail": "Possible running header residue: ON THE COMMANDMENTS. CHAPTER I."
+      }
+    ]
+  },
+  "P2-C1-S1": {
+    "id": "P2-C1-S1",
+    "group": "Part II — The Commandments",
+    "title": "Ch. I §1: The Love of God",
+    "pages": "162–164",
+    "corpus_path": "corpus/03-part-ii-the-commandments/02-love-of-god.md",
+    "grade": "clean",
+    "flag_count": 0,
+    "issues": []
+  },
+  "P2-C1-S2": {
+    "id": "P2-C1-S2",
+    "group": "Part II — The Commandments",
+    "title": "Ch. I §2: The Love of Our Neighbor",
+    "pages": "164–169",
+    "corpus_path": "corpus/03-part-ii-the-commandments/03-love-of-neighbor.md",
+    "grade": "minor",
+    "flag_count": 3,
+    "issues": [
+      {
+        "section": "P2-C1-S2",
+        "index": 15,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...wouldst hate to have done to thee by another' (Tob. iv. 16),"
+      },
+      {
+        "section": "P2-C1-S2",
+        "index": 24,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ... and the unjust ' (Matt. v. 44, 45). — Example: St. Stephen,"
+      },
+      {
+        "section": "P2-C1-S2",
+        "index": 47,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...r to obtain forgiveness of their sins and life everiascing.-"
+      }
+    ]
+  },
+  "P2-C1-S3": {
+    "id": "P2-C1-S3",
+    "group": "Part II — The Commandments",
+    "title": "Ch. I §3: Christian Self-Love",
+    "pages": "169–171",
+    "corpus_path": "corpus/03-part-ii-the-commandments/04-christian-self-love.md",
+    "grade": "minor",
+    "flag_count": 3,
+    "issues": [
+      {
+        "section": "P2-C1-S3",
+        "index": 2,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...for Christ says : ' Thou shalt love thy neighbor as thyself/"
+      },
+      {
+        "section": "P2-C1-S3",
+        "index": 13,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[13]->[14] continues lowercase"
+      },
+      {
+        "section": "P2-C1-S3",
+        "index": 14,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: and 2. Because it also was sanctified in Baptism^ and is destined for ..."
+      }
+    ]
+  },
+  "P2-C2-00": {
+    "id": "P2-C2-00",
+    "group": "Part II — The Commandments",
+    "title": "Ch. II: The Ten Commandments in General",
+    "pages": "171–172",
+    "corpus_path": "corpus/03-part-ii-the-commandments/05-ten-commandments-intro.md",
+    "grade": "minor",
+    "flag_count": 2,
+    "issues": [
+      {
+        "section": "P2-C2-00",
+        "index": 16,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[16]->[17] continues lowercase"
+      },
+      {
+        "section": "P2-C2-00",
+        "index": 17,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: but to fulfil it' (Matt. v. 17) — i.e., to confirm it, and to teach us..."
+      }
+    ]
+  },
+  "P2-C2-01A": {
+    "id": "P2-C2-01A",
+    "group": "Part II — The Commandments",
+    "title": "1st Commandment §1: Honor and Worship of God",
+    "pages": "172–177",
+    "corpus_path": "corpus/03-part-ii-the-commandments/06-cmd-01-worship-of-god.md",
+    "grade": "minor",
+    "flag_count": 2,
+    "issues": [
+      {
+        "section": "P2-C2-01A",
+        "index": 17,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...God,^ or when we do not hope for it with confidence in Him.-"
+      },
+      {
+        "section": "P2-C2-01A",
+        "index": 32,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...hould we throw off all sense of fear and solicitude for it.^"
+      }
+    ]
+  },
+  "P2-C2-01B": {
+    "id": "P2-C2-01B",
+    "group": "Part II — The Commandments",
+    "title": "1st Commandment §2: Veneration & Invocation of Saints",
+    "pages": "177–182",
+    "corpus_path": "corpus/03-part-ii-the-commandments/07-cmd-01-veneration-of-saints.md",
+    "grade": "restructure",
+    "flag_count": 4,
+    "issues": [
+      {
+        "section": "P2-C2-01B",
+        "index": 2,
+        "kind": "PAGE_LAYOUT_ARTIFACT",
+        "detail": "Possible running header residue: •'78 CATECHISM OF THE CATHOLIC RELIGIOT^J"
+      },
+      {
+        "section": "P2-C2-01B",
+        "index": 2,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...•'78 CATECHISM OF THE CATHOLIC RELIGIOT^J"
+      },
+      {
+        "section": "P2-C2-01B",
+        "index": 33,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[33]->[34] continues lowercase"
+      },
+      {
+        "section": "P2-C2-01B",
+        "index": 34,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: were supported hj the Greek Emperor, and they raged most obstinately a..."
+      }
+    ]
+  },
+  "P2-C2-02": {
+    "id": "P2-C2-02",
+    "group": "Part II — The Commandments",
+    "title": "2nd Commandment: Holy Name of God",
+    "pages": "182–186",
+    "corpus_path": "corpus/03-part-ii-the-commandments/08-cmd-02-name-of-god.md",
+    "grade": "restructure",
+    "flag_count": 4,
+    "issues": [
+      {
+        "section": "P2-C2-02",
+        "index": 18,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...Swearing or taking an oath is to call the All-knowing"
+      },
+      {
+        "section": "P2-C2-02",
+        "index": 43,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...' (Gen. xxviii. 20-22). ''Anna made a vow, saying: O Lord of"
+      },
+      {
+        "section": "P2-C2-02",
+        "index": 44,
+        "kind": "PAGE_LAYOUT_ARTIFACT",
+        "detail": "Possible running header residue: 186 CATECHISM OF THE CATHOLIC ^(ELIGION"
+      },
+      {
+        "section": "P2-C2-02",
+        "index": 44,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...186 CATECHISM OF THE CATHOLIC ^(ELIGION"
+      }
+    ]
+  },
+  "P2-C2-03": {
+    "id": "P2-C2-03",
+    "group": "Part II — The Commandments",
+    "title": "3rd Commandment: Keep Holy the Sabbath Day",
+    "pages": "186–189",
+    "corpus_path": "corpus/03-part-ii-the-commandments/09-cmd-03-lords-day.md",
+    "grade": "minor",
+    "flag_count": 1,
+    "issues": [
+      {
+        "section": "P2-C2-03",
+        "index": 27,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...3. That the observance of the Sunday is a public pro-"
+      }
+    ]
+  },
+  "P2-C2-04": {
+    "id": "P2-C2-04",
+    "group": "Part II — The Commandments",
+    "title": "4th Commandment: Honor Father and Mother",
+    "pages": "189–197",
+    "corpus_path": "corpus/03-part-ii-the-commandments/10-cmd-04-parents-superiors.md",
+    "grade": "restructure",
+    "flag_count": 4,
+    "issues": [
+      {
+        "section": "P2-C2-04",
+        "index": 22,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[22]->[23] continues lowercase"
+      },
+      {
+        "section": "P2-C2-04",
+        "index": 23,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: t). When do children sin against the obedience due to icheir parents?..."
+      },
+      {
+        "section": "P2-C2-04",
+        "index": 47,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[47]->[48] continues lowercase"
+      },
+      {
+        "section": "P2-C2-04",
+        "index": 48,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: i8. How do we sin against our Civil Rulers?..."
+      }
+    ]
+  },
+  "P2-C2-05": {
+    "id": "P2-C2-05",
+    "group": "Part II — The Commandments",
+    "title": "5th Commandment: Thou Shalt Not Kill",
+    "pages": "197–200",
+    "corpus_path": "corpus/03-part-ii-the-commandments/11-cmd-05-thou-shalt-not-kill.md",
+    "grade": "clean",
+    "flag_count": 0,
+    "issues": []
+  },
+  "P2-C2-06": {
+    "id": "P2-C2-06",
+    "group": "Part II — The Commandments",
+    "title": "6th & 9th Commandments: Chastity and Purity",
+    "pages": "200–204",
+    "corpus_path": "corpus/03-part-ii-the-commandments/12-cmd-06-09-purity.md",
+    "grade": "clean",
+    "flag_count": 0,
+    "issues": []
+  },
+  "P2-C2-07": {
+    "id": "P2-C2-07",
+    "group": "Part II — The Commandments",
+    "title": "7th Commandment: Justice & Property",
+    "pages": "204–207",
+    "corpus_path": "corpus/03-part-ii-the-commandments/13-cmd-07-justice-property.md",
+    "grade": "minor",
+    "flag_count": 2,
+    "issues": [
+      {
+        "section": "P2-C2-07",
+        "index": 30,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...lishness than to forfeit Heaven for the perishable things of"
+      },
+      {
+        "section": "P2-C2-07",
+        "index": 31,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ... this world, and to plunge our soul into unquenchable fire.^"
+      }
+    ]
+  },
+  "P2-C2-08": {
+    "id": "P2-C2-08",
+    "group": "Part II — The Commandments",
+    "title": "8th Commandment: Truthfulness & Reputation",
+    "pages": "207–211",
+    "corpus_path": "corpus/03-part-ii-the-commandments/14-cmd-08-truthfulness.md",
+    "grade": "minor",
+    "flag_count": 2,
+    "issues": [
+      {
+        "section": "P2-C2-08",
+        "index": 37,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[37]->[38] continues lowercase"
+      },
+      {
+        "section": "P2-C2-08",
+        "index": 38,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: i6. What are we * commanded* by the Eighth Commandment?..."
+      }
+    ]
+  },
+  "P2-C2-10": {
+    "id": "P2-C2-10",
+    "group": "Part II — The Commandments",
+    "title": "10th Commandment: Coveting Neighbor's Goods",
+    "pages": "211–212",
+    "corpus_path": "corpus/03-part-ii-the-commandments/15-cmd-10-covetousness.md",
+    "grade": "minor",
+    "flag_count": 2,
+    "issues": [
+      {
+        "section": "P2-C2-10",
+        "index": 10,
+        "kind": "PAGE_LAYOUT_ARTIFACT",
+        "detail": "Possible running header residue: 212 CATECHISM OF THE CATHOLIC KELIGION"
+      },
+      {
+        "section": "P2-C2-10",
+        "index": 10,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...212 CATECHISM OF THE CATHOLIC KELIGION"
+      }
+    ]
+  },
+  "P2-C3-00": {
+    "id": "P2-C3-00",
+    "group": "Part II — The Commandments",
+    "title": "Ch. III: The Six Commandments of the Church",
+    "pages": "212–213",
+    "corpus_path": "corpus/03-part-ii-the-commandments/16-church-commandments-intro.md",
+    "grade": "minor",
+    "flag_count": 1,
+    "issues": [
+      {
+        "section": "P2-C3-00",
+        "index": 0,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (12 chars): 'CHAPTER III.'"
+      }
+    ]
+  },
+  "P2-C3-01": {
+    "id": "P2-C3-01",
+    "group": "Part II — The Commandments",
+    "title": "Church 1st Commandment: Sundays & Holydays",
+    "pages": "213–217",
+    "corpus_path": "corpus/03-part-ii-the-commandments/17-church-cmd-01-mass-holydays.md",
+    "grade": "minor",
+    "flag_count": 3,
+    "issues": [
+      {
+        "section": "P2-C3-01",
+        "index": 22,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[22]->[23] continues lowercase"
+      },
+      {
+        "section": "P2-C3-01",
+        "index": 23,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: g. Where should the faithful hear Mass on Sundays and Holydays?..."
+      },
+      {
+        "section": "P2-C3-01",
+        "index": 31,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...edly reminded of the truths of Edition, and to be admonished"
+      }
+    ]
+  },
+  "P2-C3-02": {
+    "id": "P2-C3-02",
+    "group": "Part II — The Commandments",
+    "title": "Church 2nd Commandment: Fasting & Abstinence",
+    "pages": "217–221",
+    "corpus_path": "corpus/03-part-ii-the-commandments/18-church-cmd-02-fast-abstinence.md",
+    "grade": "minor",
+    "flag_count": 2,
+    "issues": [
+      {
+        "section": "P2-C3-02",
+        "index": 26,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...f obedience and penance, as the Catholic Church prescribes.^"
+      },
+      {
+        "section": "P2-C3-02",
+        "index": 30,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...only then a grievous sin when it proceeds from a contempt of"
+      }
+    ]
+  },
+  "P2-C3-03": {
+    "id": "P2-C3-03",
+    "group": "Part II — The Commandments",
+    "title": "Church 3rd–6th Commandments: Confession, Easter Duty, Support & Marriage",
+    "pages": "221–223",
+    "corpus_path": "corpus/03-part-ii-the-commandments/19-church-cmd-03-to-06.md",
+    "grade": "minor",
+    "flag_count": 2,
+    "issues": [
+      {
+        "section": "P2-C3-03",
+        "index": 18,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...ule to go to Confession and Communion at least once a month,"
+      },
+      {
+        "section": "P2-C3-03",
+        "index": 27,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (11 chars): 'CHAPTEE lY.'"
+      }
+    ]
+  },
+  "P2-C4-S1": {
+    "id": "P2-C4-S1",
+    "group": "Part II — The Commandments",
+    "title": "Ch. IV §1: Sin in General",
+    "pages": "223–226",
+    "corpus_path": "corpus/03-part-ii-the-commandments/20-sin-in-general.md",
+    "grade": "minor",
+    "flag_count": 3,
+    "issues": [
+      {
+        "section": "P2-C4-S1",
+        "index": 23,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...In this : that mortal sin is —"
+      },
+      {
+        "section": "P2-C4-S1",
+        "index": 37,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...l, and hinders many graces which God intends to give us; and"
+      },
+      {
+        "section": "P2-C4-S1",
+        "index": 40,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...from all sin, and do that which is good ' (Tob. iv. 6, 23 )„"
+      }
+    ]
+  },
+  "P2-C4-S2": {
+    "id": "P2-C4-S2",
+    "group": "Part II — The Commandments",
+    "title": "Ch. IV §2: Different Kinds of Sin (Mortal & Venial)",
+    "pages": "226–229",
+    "corpus_path": "corpus/03-part-ii-the-commandments/21-sin-kinds-mortal-venial.md",
+    "grade": "minor",
+    "flag_count": 2,
+    "issues": [
+      {
+        "section": "P2-C4-S2",
+        "index": 30,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...s the service of God or the salvation of our soul. Therefore"
+      },
+      {
+        "section": "P2-C4-S2",
+        "index": 33,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (6 chars): 'XXV.).'"
+      }
+    ]
+  },
+  "P2-C4-S3": {
+    "id": "P2-C4-S3",
+    "group": "Part II — The Commandments",
+    "title": "Ch. IV §3: Capital Sins & Sins Against the Holy Ghost",
+    "pages": "229–231",
+    "corpus_path": "corpus/03-part-ii-the-commandments/22-sin-capital-and-crying.md",
+    "grade": "clean",
+    "flag_count": 0,
+    "issues": []
+  },
+  "P2-C5-S1": {
+    "id": "P2-C5-S1",
+    "group": "Part II — The Commandments",
+    "title": "Ch. V §1: Virtue (Theological & Cardinal)",
+    "pages": "231–236",
+    "corpus_path": "corpus/03-part-ii-the-commandments/23-virtue.md",
+    "grade": "restructure",
+    "flag_count": 8,
+    "issues": [
+      {
+        "section": "P2-C5-S1",
+        "index": 0,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (10 chars): 'CHAPTER y.'"
+      },
+      {
+        "section": "P2-C5-S1",
+        "index": 14,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...to the soul? The three Theological Virtues: Faith, Hope, and"
+      },
+      {
+        "section": "P2-C5-S1",
+        "index": 15,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (8 chars): 'Charity.'"
+      },
+      {
+        "section": "P2-C5-S1",
+        "index": 34,
+        "kind": "PAGE_LAYOUT_ARTIFACT",
+        "detail": "Possible running header residue: 234 CATECHISM OF THE CATHOLIC KELIGION"
+      },
+      {
+        "section": "P2-C5-S1",
+        "index": 34,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...234 CATECHISM OF THE CATHOLIC KELIGION"
+      },
+      {
+        "section": "P2-C5-S1",
+        "index": 39,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (6 chars): 'XXV.).'"
+      },
+      {
+        "section": "P2-C5-S1",
+        "index": 50,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[50]->[51] continues lowercase"
+      },
+      {
+        "section": "P2-C5-S1",
+        "index": 51,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: i8. What is * HumiHty ' ?..."
+      }
+    ]
+  },
+  "P2-C5-S2": {
+    "id": "P2-C5-S2",
+    "group": "Part II — The Commandments",
+    "title": "Ch. V §2: Christian Perfection",
+    "pages": "236–241",
+    "corpus_path": "corpus/03-part-ii-the-commandments/24-christian-perfection.md",
+    "grade": "restructure",
+    "flag_count": 10,
+    "issues": [
+      {
+        "section": "P2-C5-S2",
+        "index": 4,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...pon earthy the greater will be our happiness in Heaven ; and"
+      },
+      {
+        "section": "P2-C5-S2",
+        "index": 13,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...Chiefly those which are called '' Evangelical Counsels/"
+      },
+      {
+        "section": "P2-C5-S2",
+        "index": 34,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...nces of our Saviour which are called the ' Eight Beatitudes/"
+      },
+      {
+        "section": "P2-C5-S2",
+        "index": 61,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[61]->[62] continues lowercase"
+      },
+      {
+        "section": "P2-C5-S2",
+        "index": 62,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: and 2. Prudent, that we may not in any manner be seduced to evil...."
+      },
+      {
+        "section": "P2-C5-S2",
+        "index": 65,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...Application. Think that these words, which God"
+      },
+      {
+        "section": "P2-C5-S2",
+        "index": 66,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...CATECHtSM OF THE CATHOLIC EELTGION 241"
+      },
+      {
+        "section": "P2-C5-S2",
+        "index": 67,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...ake Him, He will cast thee off for ever' (1 Par. xxviii. 9),"
+      },
+      {
+        "section": "P2-C5-S2",
+        "index": 68,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (9 chars): 'PAET III.'"
+      },
+      {
+        "section": "P2-C5-S2",
+        "index": 69,
+        "kind": "PAGE_LAYOUT_ARTIFACT",
+        "detail": "Possible running header residue: ON\" THE MEANS OF GRACE."
+      }
+    ]
+  },
+  "P3-C1-S1": {
+    "id": "P3-C1-S1",
+    "group": "Part III — The Means of Grace",
+    "title": "Ch. I §1: Grace in General & Actual Grace",
+    "pages": "242–244",
+    "corpus_path": "corpus/04-part-iii-the-means-of-grace/01-grace-of-assistance.md",
+    "grade": "minor",
+    "flag_count": 2,
+    "issues": [
+      {
+        "section": "P3-C1-S1",
+        "index": 0,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (10 chars): 'CHAPTER I.'"
+      },
+      {
+        "section": "P3-C1-S1",
+        "index": 23,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...e, but will make also with temptation issue, that you may bo"
+      }
+    ]
+  },
+  "P3-C1-S2": {
+    "id": "P3-C1-S2",
+    "group": "Part III — The Means of Grace",
+    "title": "Ch. I §2: Sanctifying Grace & Justification",
+    "pages": "244–249",
+    "corpus_path": "corpus/04-part-iii-the-means-of-grace/02-grace-of-sanctification.md",
+    "grade": "restructure",
+    "flag_count": 6,
+    "issues": [
+      {
+        "section": "P3-C1-S2",
+        "index": 29,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...rsion,^ sometimes also the averting of temporal punishment.^"
+      },
+      {
+        "section": "P3-C1-S2",
+        "index": 31,
+        "kind": "PAGE_LAYOUT_ARTIFACT",
+        "detail": "Possible running header residue: CATECHISM OF THE CATHOLIC KELIGION 247"
+      },
+      {
+        "section": "P3-C1-S2",
+        "index": 31,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...CATECHISM OF THE CATHOLIC KELIGION 247"
+      },
+      {
+        "section": "P3-C1-S2",
+        "index": 47,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ... Whosoever shall give to drink to one of these little ones a"
+      },
+      {
+        "section": "P3-C1-S2",
+        "index": 54,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...o make it several times a day, and especially every morning,"
+      },
+      {
+        "section": "P3-C1-S2",
+        "index": 59,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...fered an affront to the Spirit of grace?' (Hebr. x. 28, 29),"
+      }
+    ]
+  },
+  "P3-C2-00": {
+    "id": "P3-C2-00",
+    "group": "Part III — The Means of Grace",
+    "title": "Ch. II: The Sacraments in General",
+    "pages": "249–252",
+    "corpus_path": "corpus/04-part-iii-the-means-of-grace/03-sacraments-in-general.md",
+    "grade": "minor",
+    "flag_count": 2,
+    "issues": [
+      {
+        "section": "P3-C2-00",
+        "index": 0,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (11 chars): 'CHAPTER II.'"
+      },
+      {
+        "section": "P3-C2-00",
+        "index": 15,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...aments, in order that they may produce these graces in us? •"
+      }
+    ]
+  },
+  "P3-C2-01": {
+    "id": "P3-C2-01",
+    "group": "Part III — The Means of Grace",
+    "title": "Sacrament I: Baptism",
+    "pages": "252–257",
+    "corpus_path": "corpus/04-part-iii-the-means-of-grace/04-baptism.md",
+    "grade": "restructure",
+    "flag_count": 4,
+    "issues": [
+      {
+        "section": "P3-C2-01",
+        "index": 6,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (8 chars): 'Baptism.'"
+      },
+      {
+        "section": "P3-C2-01",
+        "index": 60,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...profession of faith and the baptismal vows; that therefore —"
+      },
+      {
+        "section": "P3-C2-01",
+        "index": 62,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...uty in this respect, or be prevented from performing it; and"
+      },
+      {
+        "section": "P3-C2-01",
+        "index": 65,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...ly to be considered as witnesses of his Baptism, and, conse-"
+      }
+    ]
+  },
+  "P3-C2-02": {
+    "id": "P3-C2-02",
+    "group": "Part III — The Means of Grace",
+    "title": "Sacrament II: Confirmation",
+    "pages": "257–261",
+    "corpus_path": "corpus/04-part-iii-the-means-of-grace/05-confirmation.md",
+    "grade": "restructure",
+    "flag_count": 4,
+    "issues": [
+      {
+        "section": "P3-C2-02",
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: quently, contract no spiritual relationship...."
+      },
+      {
+        "section": "P3-C2-02",
+        "index": 9,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (13 chars): 'COXFIRMATIOX.'"
+      },
+      {
+        "section": "P3-C2-02",
+        "index": 13,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ... Fathers,- and with the practice of the most ancient times.^"
+      },
+      {
+        "section": "P3-C2-02",
+        "index": 24,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ... name of the Father, and of the Son, and of tlie Holy Ghost/"
+      }
+    ]
+  },
+  "P3-C2-03A": {
+    "id": "P3-C2-03A",
+    "group": "Part III — The Means of Grace",
+    "title": "Sacrament III §1: Real Presence in the Eucharist",
+    "pages": "261–265",
+    "corpus_path": "corpus/04-part-iii-the-means-of-grace/06-eucharist-real-presence.md",
+    "grade": "restructure",
+    "flag_count": 7,
+    "issues": [
+      {
+        "section": "P3-C2-03A",
+        "index": 18,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...We know it—"
+      },
+      {
+        "section": "P3-C2-03A",
+        "index": 19,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ... His disciples that He would give them His real Flesh to eat"
+      },
+      {
+        "section": "P3-C2-03A",
+        "index": 20,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ... as food and drink was really His Body and His Blood ; ^ and"
+      },
+      {
+        "section": "P3-C2-03A",
+        "index": 21,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ... Catholic Church have at all times believed and taught so. ^"
+      },
+      {
+        "section": "P3-C2-03A",
+        "index": 22,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...t indeed, and my blood is drink indeed' (John vi. 52, etc.),"
+      },
+      {
+        "section": "P3-C2-03A",
+        "index": 30,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ... and wine these words : ' This is my Body, this is my Blood/"
+      },
+      {
+        "section": "P3-C2-03A",
+        "index": 45,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ... offer Himself for us in the Holy Sacrifice of the Mass; and"
+      }
+    ]
+  },
+  "P3-C2-03B": {
+    "id": "P3-C2-03B",
+    "group": "Part III — The Means of Grace",
+    "title": "Sacrament III §2: The Holy Sacrifice of the Mass",
+    "pages": "265–272",
+    "corpus_path": "corpus/04-part-iii-the-means-of-grace/07-eucharist-holy-mass.md",
+    "grade": "restructure",
+    "flag_count": 8,
+    "issues": [
+      {
+        "section": "P3-C2-03B",
+        "index": 13,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...us by God? Yes, even in the Old Law it was prefigured by the"
+      },
+      {
+        "section": "P3-C2-03B",
+        "index": 14,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...f Melchisedech,^ and was foretold by the Prophet Malachias.^"
+      },
+      {
+        "section": "P3-C2-03B",
+        "index": 15,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...re is offered to my name a clean oblation' (Mai. i. 10, 11),"
+      },
+      {
+        "section": "P3-C2-03B",
+        "index": 40,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...We offer it to God,"
+      },
+      {
+        "section": "P3-C2-03B",
+        "index": 43,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...ice of Propitiation for the many offences given to Him ; and"
+      },
+      {
+        "section": "P3-C2-03B",
+        "index": 46,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...By it we obtain from the Divine Mercy,"
+      },
+      {
+        "section": "P3-C2-03B",
+        "index": 47,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...f contrition and repentance for the forgiveness of sins; and"
+      },
+      {
+        "section": "P3-C2-03B",
+        "index": 55,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...t least spiritually. 11. The Communion being over, the whole"
+      }
+    ]
+  },
+  "P3-C2-03C": {
+    "id": "P3-C2-03C",
+    "group": "Part III — The Means of Grace",
+    "title": "Sacrament III §3: Holy Communion",
+    "pages": "272–279",
+    "corpus_path": "corpus/04-part-iii-the-means-of-grace/08-eucharist-holy-communion.md",
+    "grade": "restructure",
+    "flag_count": 15,
+    "issues": [
+      {
+        "section": "P3-C2-03C",
+        "index": 14,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...many feel a disgust at drinking out of a common chalice; and"
+      },
+      {
+        "section": "P3-C2-03C",
+        "index": 18,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ... my Blood, abideth in me, and I in him ' (John vi. 57) ; and"
+      },
+      {
+        "section": "P3-C2-03C",
+        "index": 24,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...leanses us from venial and preserves us from mortal sin; and"
+      },
+      {
+        "section": "P3-C2-03C",
+        "index": 30,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...f the Body and of the Blood of the Lord (1 Cor. xi. 27); and"
+      },
+      {
+        "section": "P3-C2-03C",
+        "index": 34,
+        "kind": "PAGE_LAYOUT_ARTIFACT",
+        "detail": "Possible running header residue: CATECHISM OF THE CATHOLIC KELIGION 275"
+      },
+      {
+        "section": "P3-C2-03C",
+        "index": 34,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...CATECHISM OF THE CATHOLIC KELIGION 275"
+      },
+      {
+        "section": "P3-C2-03C",
+        "index": 48,
+        "kind": "PAGE_LAYOUT_ARTIFACT",
+        "detail": "Possible running header residue: 276 CATECHISM OF THE CATHOLIC KELIGION"
+      },
+      {
+        "section": "P3-C2-03C",
+        "index": 48,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...276 CATECHISM OF THE CATHOLIC KELIGION"
+      },
+      {
+        "section": "P3-C2-03C",
+        "index": 62,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...1. We must be fasting; that is, from twelve o'clock"
+      },
+      {
+        "section": "P3-C2-03C",
+        "index": 63,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...even the least thing b}'- way of eating or drinlving ; ^ and"
+      },
+      {
+        "section": "P3-C2-03C",
+        "index": 76,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[76]->[77] continues lowercase"
+      },
+      {
+        "section": "P3-C2-03C",
+        "index": 77,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: therefore we should avail ourselves of it in the best manner we can. I..."
+      },
+      {
+        "section": "P3-C2-03C",
+        "index": 91,
+        "kind": "PAGE_LAYOUT_ARTIFACT",
+        "detail": "Possible running header residue: CATECHISM OF THE CATHOLIC KELIGIOX 279"
+      },
+      {
+        "section": "P3-C2-03C",
+        "index": 91,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...CATECHISM OF THE CATHOLIC KELIGIOX 279"
+      },
+      {
+        "section": "P3-C2-03C",
+        "index": 95,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (8 chars): 'Pexance.'"
+      }
+    ]
+  },
+  "P3-C2-04A": {
+    "id": "P3-C2-04A",
+    "group": "Part III — The Means of Grace",
+    "title": "Sacrament IV §1: Penance & Examination of Conscience",
+    "pages": "279–283",
+    "corpus_path": "corpus/04-part-iii-the-means-of-grace/09-penance-intro-examination.md",
+    "grade": "restructure",
+    "flag_count": 7,
+    "issues": [
+      {
+        "section": "P3-C2-04A",
+        "index": 20,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...hurch, who unanimously teach that we have not to expect fmin"
+      },
+      {
+        "section": "P3-C2-04A",
+        "index": 21,
+        "kind": "PAGE_LAYOUT_ARTIFACT",
+        "detail": "Possible running header residue: CATECHISM OF THE CATHOLIC KELIGION 281"
+      },
+      {
+        "section": "P3-C2-04A",
+        "index": 21,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...CATECHISM OF THE CATHOLIC KELIGION 281"
+      },
+      {
+        "section": "P3-C2-04A",
+        "index": 22,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...sins, if we are ashamed to confess them to the Priest; ^ and"
+      },
+      {
+        "section": "P3-C2-04A",
+        "index": 23,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...ople would certainly never have generally complied with it.2"
+      },
+      {
+        "section": "P3-C2-04A",
+        "index": 35,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...or, if it is not lost, it increases, sanctifying grace ; and"
+      },
+      {
+        "section": "P3-C2-04A",
+        "index": 47,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...and whether we perform.ed the penance then laid upon us; and"
+      }
+    ]
+  },
+  "P3-C2-04B": {
+    "id": "P3-C2-04B",
+    "group": "Part III — The Means of Grace",
+    "title": "Sacrament IV §2–3: Contrition & Resolution of Amendment",
+    "pages": "283–288",
+    "corpus_path": "corpus/04-part-iii-the-means-of-grace/10-penance-contrition-resolution.md",
+    "grade": "restructure",
+    "flag_count": 5,
+    "issues": [
+      {
+        "section": "P3-C2-04B",
+        "index": 12,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...whether we have committed any sin since the last Confession,"
+      },
+      {
+        "section": "P3-C2-04B",
+        "index": 25,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...evils, for the reason that it offends God, the Supreme Good,"
+      },
+      {
+        "section": "P3-C2-04B",
+        "index": 29,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...deserves to be loved by us, on account of His infinite good-"
+      },
+      {
+        "section": "P3-C2-04B",
+        "index": 49,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...He must be determined,"
+      },
+      {
+        "section": "P3-C2-04B",
+        "index": 53,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...4. To make due satisfaction for his sins ; and"
+      }
+    ]
+  },
+  "P3-C2-04C": {
+    "id": "P3-C2-04C",
+    "group": "Part III — The Means of Grace",
+    "title": "Sacrament IV §4–5: Confession & Satisfaction",
+    "pages": "288–295",
+    "corpus_path": "corpus/04-part-iii-the-means-of-grace/11-penance-confession-satisfaction.md",
+    "grade": "restructure",
+    "flag_count": 8,
+    "issues": [
+      {
+        "section": "P3-C2-04C",
+        "index": 20,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...vous sin — a sacrilege — and deserves eternal damnation; and"
+      },
+      {
+        "section": "P3-C2-04C",
+        "index": 24,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...t is onlyrequired to mention it in the next Confession ; but"
+      },
+      {
+        "section": "P3-C2-04C",
+        "index": 37,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...he Almighty, and to you, my Father, in His stead, that since"
+      },
+      {
+        "section": "P3-C2-04C",
+        "index": 53,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...1. For the expiation of the temporal punishment of sin; and"
+      },
+      {
+        "section": "P3-C2-04C",
+        "index": 59,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...should make some reparation for the injury done to Him ; and"
+      },
+      {
+        "section": "P3-C2-04C",
+        "index": 63,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...h Him, we shall be also glorified with Him' (Rom. viii. 17),"
+      },
+      {
+        "section": "P3-C2-04C",
+        "index": 77,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...We are also obliged,"
+      },
+      {
+        "section": "P3-C2-04C",
+        "index": 78,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...n and the injury we have unjustly done to our neighbor ; and"
+      }
+    ]
+  },
+  "P3-C2-04D": {
+    "id": "P3-C2-04D",
+    "group": "Part III — The Means of Grace",
+    "title": "Sacrament IV §6: Indulgences",
+    "pages": "295–298",
+    "corpus_path": "corpus/04-part-iii-the-means-of-grace/12-penance-indulgences.md",
+    "grade": "restructure",
+    "flag_count": 8,
+    "issues": [
+      {
+        "section": "P3-C2-04D",
+        "index": 10,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...he good works prescribed foi the gainins\" of the Indulgence-"
+      },
+      {
+        "section": "P3-C2-04D",
+        "index": 11,
+        "kind": "PAGE_LAYOUT_ARTIFACT",
+        "detail": "Possible running header residue: 296 CATECHISM OF THE CATHOLIC KELIGION"
+      },
+      {
+        "section": "P3-C2-04D",
+        "index": 11,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...296 CATECHISM OF THE CATHOLIC KELIGION"
+      },
+      {
+        "section": "P3-C2-04D",
+        "index": 13,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...We must believe,"
+      },
+      {
+        "section": "P3-C2-04D",
+        "index": 14,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...That the Catholic Church has power to grant Indulgences; and"
+      },
+      {
+        "section": "P3-C2-04D",
+        "index": 27,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[27]->[28] continues lowercase"
+      },
+      {
+        "section": "P3-C2-04D",
+        "index": 28,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: t To assert that, by an Indulgence, the Church forgives sins, past or ..."
+      },
+      {
+        "section": "P3-C2-04D",
+        "index": 47,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...nd the prayer of faith shall save the sick man, and the Lord"
+      }
+    ]
+  },
+  "P3-C2-05": {
+    "id": "P3-C2-05",
+    "group": "Part III — The Means of Grace",
+    "title": "Sacrament V: Extreme Unction",
+    "pages": "298–301",
+    "corpus_path": "corpus/04-part-iii-the-means-of-grace/13-extreme-unction.md",
+    "grade": "restructure",
+    "flag_count": 16,
+    "issues": [
+      {
+        "section": "P3-C2-05",
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: shall raise him up, and if he be in sins, they shall be forgiven him.'..."
+      },
+      {
+        "section": "P3-C2-05",
+        "index": 2,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...al power of forgiving sins, if Christ had not so ordained it"
+      },
+      {
+        "section": "P3-C2-05",
+        "index": 3,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...CATECHISM or THE CATHOLIC EELIGION 299"
+      },
+      {
+        "section": "P3-C2-05",
+        "index": 12,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...How are we to receive Extreme Unction? We are to receive it,"
+      },
+      {
+        "section": "P3-C2-05",
+        "index": 13,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...r sins, or, at least, make an Act of Perfect Contrition; and"
+      },
+      {
+        "section": "P3-C2-05",
+        "index": 15,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[15]->[16] continues lowercase"
+      },
+      {
+        "section": "P3-C2-05",
+        "index": 16,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: and all present ought to help him to do so. It may be briefly done in ..."
+      },
+      {
+        "section": "P3-C2-05",
+        "index": 17,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...I believe, my God, in Thee,"
+      },
+      {
+        "section": "P3-C2-05",
+        "index": 18,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...I most firmly hope in Thee,"
+      },
+      {
+        "section": "P3-C2-05",
+        "index": 19,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...And I love most truly Thee,"
+      },
+      {
+        "section": "P3-C2-05",
+        "index": 23,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...I resign myself to Thee,"
+      },
+      {
+        "section": "P3-C2-05",
+        "index": 31,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...Certainly; for,"
+      },
+      {
+        "section": "P3-C2-05",
+        "index": 33,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...f he waits until he cannot recover except by a miracle ; and"
+      },
+      {
+        "section": "P3-C2-05",
+        "index": 37,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: a dangerous illness, be sure not to put off the receiving of the Holy ..."
+      },
+      {
+        "section": "P3-C2-05",
+        "index": 38,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (12 chars): 'Holy Orders.'"
+      },
+      {
+        "section": "P3-C2-05",
+        "index": 49,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...ins He gave after His E^surrection (comp. p. 275, quest. 4),"
+      }
+    ]
+  },
+  "P3-C2-06": {
+    "id": "P3-C2-06",
+    "group": "Part III — The Means of Grace",
+    "title": "Sacrament VI: Holy Orders",
+    "pages": "301–304",
+    "corpus_path": "corpus/04-part-iii-the-means-of-grace/14-holy-orders.md",
+    "grade": "minor",
+    "flag_count": 3,
+    "issues": [
+      {
+        "section": "P3-C2-06",
+        "index": 17,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ... who has to assist the Deacon when serving at the altar; and"
+      },
+      {
+        "section": "P3-C2-06",
+        "index": 25,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (10 chars): 'Matrimony.'"
+      },
+      {
+        "section": "P3-C2-06",
+        "index": 34,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...contract a second marriage whilst the other party is living,"
+      }
+    ]
+  },
+  "P3-C2-07": {
+    "id": "P3-C2-07",
+    "group": "Part III — The Means of Grace",
+    "title": "Sacrament VII: Matrimony",
+    "pages": "304–311",
+    "corpus_path": "corpus/04-part-iii-the-means-of-grace/15-matrimony.md",
+    "grade": "restructure",
+    "flag_count": 11,
+    "issues": [
+      {
+        "section": "P3-C2-07",
+        "index": 2,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: jMatrimony is a Sacrament by which two single persons, man and woman, ..."
+      },
+      {
+        "section": "P3-C2-07",
+        "index": 2,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...ingle persons, man and woman, are married to each other, and"
+      },
+      {
+        "section": "P3-C2-07",
+        "index": 8,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...2. They should edify each other by leading a holy life;^"
+      },
+      {
+        "section": "P3-C2-07",
+        "index": 10,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...onorable, and conscientiously manage the domestic concerns.^"
+      },
+      {
+        "section": "P3-C2-07",
+        "index": 15,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...children, and destroy the happiness of the whole family; and"
+      },
+      {
+        "section": "P3-C2-07",
+        "index": 23,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...nter the marriage state with a pure and holy intention ; and"
+      },
+      {
+        "section": "P3-C2-07",
+        "index": 28,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...religion and virtue than for temporal advantages, etc. ; and"
+      },
+      {
+        "section": "P3-C2-07",
+        "index": 31,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...12. How is a binding engagement to marry entered into"
+      },
+      {
+        "section": "P3-C2-07",
+        "index": 59,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...ain, which the Catholic consort is not permitted to do ; and"
+      },
+      {
+        "section": "P3-C2-07",
+        "index": 68,
+        "kind": "PAGE_LAYOUT_ARTIFACT",
+        "detail": "Possible running header residue: CATECHISM OF THE CATHOLIC EELIGIC"
+      },
+      {
+        "section": "P3-C2-07",
+        "index": 68,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...CATECHISM OF THE CATHOLIC EELIGIC"
+      }
+    ]
+  },
+  "P3-C3-S1": {
+    "id": "P3-C3-S1",
+    "group": "Part III — The Means of Grace",
+    "title": "Ch. III §1–2: Prayer in General & Meditation",
+    "pages": "311–315",
+    "corpus_path": "corpus/04-part-iii-the-means-of-grace/16-prayer-in-general.md",
+    "grade": "restructure",
+    "flag_count": 10,
+    "issues": [
+      {
+        "section": "P3-C3-S1",
+        "index": 0,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (12 chars): 'CHAPTER III.'"
+      },
+      {
+        "section": "P3-C3-S1",
+        "index": 1,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (7 chars): 'Prayer.'"
+      },
+      {
+        "section": "P3-C3-S1",
+        "index": 7,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...furnace (Dan. iii.) ; the Blessed Virgin (Luke 1, 46, etc.)-"
+      },
+      {
+        "section": "P3-C3-S1",
+        "index": 29,
+        "kind": "PAGE_LAYOUT_ARTIFACT",
+        "detail": "Possible running header residue: CATECHISM OF THE CATHOLIC EELIGiOX 31^"
+      },
+      {
+        "section": "P3-C3-S1",
+        "index": 29,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...CATECHISM OF THE CATHOLIC EELIGiOX 31^"
+      },
+      {
+        "section": "P3-C3-S1",
+        "index": 33,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (10 chars): 'DO O -7 1/'"
+      },
+      {
+        "section": "P3-C3-S1",
+        "index": 33,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...DO O -7 1/"
+      },
+      {
+        "section": "P3-C3-S1",
+        "index": 46,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...1. Either because we do not pray as we ought ; or"
+      },
+      {
+        "section": "P3-C3-S1",
+        "index": 47,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...se that which we ask for is prejudicial to our salvation; or"
+      },
+      {
+        "section": "P3-C3-S1",
+        "index": 65,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...1. In ti]ue of temptation and other pressing need, and"
+      }
+    ]
+  },
+  "P3-C3-S3": {
+    "id": "P3-C3-S3",
+    "group": "Part III — The Means of Grace",
+    "title": "Ch. III §3: The Lord's Prayer",
+    "pages": "315–319",
+    "corpus_path": "corpus/04-part-iii-the-means-of-grace/17-lords-prayer.md",
+    "grade": "restructure",
+    "flag_count": 12,
+    "issues": [
+      {
+        "section": "P3-C3-S3",
+        "index": 8,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...These words: ' Our Father who art in Heaven/"
+      },
+      {
+        "section": "P3-C3-S3",
+        "index": 9,
+        "kind": "PAGE_LAYOUT_ARTIFACT",
+        "detail": "Possible running header residue: 316 CATECHISM OF THE CATHOLIC EELIGIOIN"
+      },
+      {
+        "section": "P3-C3-S3",
+        "index": 9,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...316 CATECHISM OF THE CATHOLIC EELIGIOIN"
+      },
+      {
+        "section": "P3-C3-S3",
+        "index": 15,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...To call to our mind,"
+      },
+      {
+        "section": "P3-C3-S3",
+        "index": 17,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...ims upon earth, and that our true country is in Heaven ; and"
+      },
+      {
+        "section": "P3-C3-S3",
+        "index": 25,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...nd love may now be established in our hearts, in order that,"
+      },
+      {
+        "section": "P3-C3-S3",
+        "index": 27,
+        "kind": "PAGE_LAYOUT_ARTIFACT",
+        "detail": "Possible running header residue: CATECHISM OF THE CATHOLIC RELIGION 3l7"
+      },
+      {
+        "section": "P3-C3-S3",
+        "index": 27,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...CATECHISM OF THE CATHOLIC RELIGION 3l7"
+      },
+      {
+        "section": "P3-C3-S3",
+        "index": 29,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...and cheerfully as the Angels and Saints do it in Heaven; and"
+      },
+      {
+        "section": "P3-C3-S3",
+        "index": 45,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...e., by its vain pomps, bad examples, and wicked maxims ; and"
+      },
+      {
+        "section": "P3-C3-S3",
+        "index": 49,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...To try our faithfulness or to punish our unfaithfulness; and"
+      },
+      {
+        "section": "P3-C3-S3",
+        "index": 61,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...Application. Always say the Lord's Prayer with rev*"
+      }
+    ]
+  },
+  "P3-C3-S4": {
+    "id": "P3-C3-S4",
+    "group": "Part III — The Means of Grace",
+    "title": "Ch. III §4: The Angelical Salutation (Hail Mary)",
+    "pages": "319–323",
+    "corpus_path": "corpus/04-part-iii-the-means-of-grace/18-angelical-salutation.md",
+    "grade": "restructure",
+    "flag_count": 6,
+    "issues": [
+      {
+        "section": "P3-C3-S4",
+        "index": 8,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...the Lord is icith thee; blessed art thou among women ' ; and"
+      },
+      {
+        "section": "P3-C3-S4",
+        "index": 22,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ... she alone is a Mother and, at the same time, a Virgin ; and"
+      },
+      {
+        "section": "P3-C3-S4",
+        "index": 27,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...ray for us sinners, now, and at the hour of our death. Amen/"
+      },
+      {
+        "section": "P3-C3-S4",
+        "index": 41,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (12 chars): 'Let us pray:'"
+      },
+      {
+        "section": "P3-C3-S4",
+        "index": 45,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...1. To give thanks to God for the Incarnation of"
+      },
+      {
+        "section": "P3-C3-S4",
+        "index": 49,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...The titles of honor^ which are given to our Blessed Lady in"
+      }
+    ]
+  },
+  "P3-C4": {
+    "id": "P3-C4",
+    "group": "Part III — The Means of Grace",
+    "title": "Ch. IV: Sacramentals",
+    "pages": "323–326",
+    "corpus_path": "corpus/04-part-iii-the-means-of-grace/19-sacramentals.md",
+    "grade": "restructure",
+    "flag_count": 10,
+    "issues": [
+      {
+        "section": "P3-C4",
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: the Litany of Loretto, as Mystical Eose, Tower of David, Morning Star,..."
+      },
+      {
+        "section": "P3-C4",
+        "index": 2,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (11 chars): 'CHAPTEE IV.'"
+      },
+      {
+        "section": "P3-C4",
+        "index": 3,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (13 chars): 'Sacramextals.'"
+      },
+      {
+        "section": "P3-C4",
+        "index": 5,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...By Sacraitientals we understand,"
+      },
+      {
+        "section": "P3-C4",
+        "index": 16,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...The Church consecrates or blesses all those thinsrs that"
+      },
+      {
+        "section": "P3-C4",
+        "index": 20,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...The Church blesses these things,"
+      },
+      {
+        "section": "P3-C4",
+        "index": 22,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ... things [may] work together unto good^ (Eom. viii. 28) ; and"
+      },
+      {
+        "section": "P3-C4",
+        "index": 29,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...s the Body of Christ, animated and guided by His Spirit; and"
+      },
+      {
+        "section": "P3-C4",
+        "index": 39,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (10 chars): 'CHAPTEE Y.'"
+      },
+      {
+        "section": "P3-C4",
+        "index": 44,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...ted to give praise and glory to God, no less than Prayer it-"
+      }
+    ]
+  },
+  "P3-C5": {
+    "id": "P3-C5",
+    "group": "Part III — The Means of Grace",
+    "title": "Ch. V: Religious Practices and Ceremonies",
+    "pages": "326–329",
+    "corpus_path": "corpus/04-part-iii-the-means-of-grace/20-religious-practices-ceremonies.md",
+    "grade": "restructure",
+    "flag_count": 8,
+    "issues": [
+      {
+        "section": "P3-C5",
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: self; and 2. Because they help us to raise our souls to God and to the..."
+      },
+      {
+        "section": "P3-C5",
+        "index": 5,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...2. Christ our Lord also used various Ceremonies; and"
+      },
+      {
+        "section": "P3-C5",
+        "index": 21,
+        "kind": "PAGE_LAYOUT_ARTIFACT",
+        "detail": "Possible running header residue: 328 CATECHISM OF THE CATHOLIC KELIGION"
+      },
+      {
+        "section": "P3-C5",
+        "index": 21,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...328 CATECHISM OF THE CATHOLIC KELIGION"
+      },
+      {
+        "section": "P3-C5",
+        "index": 32,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...eligion, for which purpose the Cross and Banner precede; and"
+      },
+      {
+        "section": "P3-C5",
+        "index": 36,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...f the Church, they are certainly much to be commended ; nay,"
+      },
+      {
+        "section": "P3-C5",
+        "index": 38,
+        "kind": "ORPHAN_FRAGMENT",
+        "detail": "[38]->[39] continues lowercase"
+      },
+      {
+        "section": "P3-C5",
+        "index": 39,
+        "kind": "ABRUPT_OPEN",
+        "detail": "Starts lowercase: i6. How does the Church wish Pilgrimages to be made?..."
+      }
+    ]
+  },
+  "REC-01": {
+    "id": "REC-01",
+    "group": "Recapitulation",
+    "title": "Recapitulation of Christian Doctrine",
+    "pages": "330",
+    "corpus_path": "corpus/05-recapitulation/01-recapitulation.md",
+    "grade": "restructure",
+    "flag_count": 4,
+    "issues": [
+      {
+        "section": "REC-01",
+        "index": 0,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (14 chars): 'RECAPITULATION'"
+      },
+      {
+        "section": "REC-01",
+        "index": 0,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...RECAPITULATION"
+      },
+      {
+        "section": "REC-01",
+        "index": 4,
+        "kind": "TRUNCATED_OR_SPLIT",
+        "detail": "Lacks terminal punctuation: ...en. (See Introduction, pp. 71 and 72.) Por this end we must,"
+      },
+      {
+        "section": "REC-01",
+        "index": 8,
+        "kind": "SHORT_JUNK",
+        "detail": "Very short fragment (8 chars): 'THE END.'"
+      }
+    ]
+  }
+}

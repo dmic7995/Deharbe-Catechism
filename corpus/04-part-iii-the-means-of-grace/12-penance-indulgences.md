@@ -3,7 +3,7 @@
 - **Section ID:** `P3-C2-04D`
 - **Group:** Part III — The Means of Grace
 - **Pages (6th American Ed., 1924):** 295–298
-- **Questions:** 16 | **Words:** 1108
+- **Questions:** 16 | **Words:** 1102
 
 ---
 
@@ -63,9 +63,7 @@ That the Catholic Church has from the earliest times exercised this full power, 
 
 5. They console fervent penitents in their fear of the judgments of God.
 
-t To assert that, by an Indulgence, the Church forgives sins, past or future, or that she grants indulgences for money, is a
-
-gross calumny. It is true that, when granting an Indulgence, she has sometimes, besides the conditions of a sincere repentance, prescribed alms-deeds for charitable purposes; for instance, for the building of a church or of an hospital; but as this, laudable as it was in the beginning, gave nevertheless, in the course of time, occasion to abuses, the Council of Trent abolished the abuses, declaring, however, that 'the use of Indulgences is very salutary to Christian people, and approved of by the authority of the Sacred Councils' (Sess. 25).
+t To assert that, by an Indulgence, the Church forgives sins, past or future, or that she grants indulgences for money, is a gross calumny. It is true that, when granting an Indulgence, she has sometimes, besides the conditions of a sincere repentance, prescribed alms-deeds for charitable purposes; for instance, for the building of a church or of an hospital; but as this, laudable as it was in the beginning, gave nevertheless, in the course of time, occasion to abuses, the Council of Trent abolished the abuses, declaring, however, that 'the use of Indulgences is very salutary to Christian people, and approved of by the authority of the Sacred Councils' (Sess. 25).
 
 ### 91. Is it, then, not true that the Church, by Indulgences, frees us from the obUgation of doing Penance?
 
@@ -82,8 +80,6 @@ gross calumny. It is true that, when granting an Indulgence, she has sometimes, 
 ### 94. What is meant by a * Jubilee ' ?
 
 **Answer:** A Jubilee is a Plenary Indulgence which the Holy Father grants every twenty-fifth year, or upon extraordinary occasions; during which time, in order to increase the fervor of repentance in the faithful, Confessors have a special power to commute private vows into other works of piety, and to absolve in reserved ca.^es.
-
-298 CATECHISM OF THE CATHOLIC EELIGION
 
 ### 95. Can Indulgences also be gained for the benefit of the souls in Purgatory?
 

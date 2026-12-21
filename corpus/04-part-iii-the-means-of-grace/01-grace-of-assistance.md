@@ -3,7 +3,7 @@
 - **Section ID:** `P3-C1-S1`
 - **Group:** Part III — The Means of Grace
 - **Pages (6th American Ed., 1924):** 242–244
-- **Questions:** 9 | **Words:** 1034
+- **Questions:** 9 | **Words:** 1028
 
 ---
 
@@ -33,11 +33,7 @@ The grace of assistance is called actual and transient, because it acts transien
 
 **Answer:** Actual Grace consists in this : that God enlightens our understanding, and inclines our will to avoid evil, and both to will and to do what is good.
 
-'Give me understanding, and I will search Thy law, and I
-
-CATECHISM OF THE CATHOLIC EELIGION 243
-
-will keep it with my whole heart. . . . Incline my heart unto Thy testimonies,' etc. (Ps. cxviii. 34, 36).
+'Give me understanding, and I will search Thy law, and I will keep it with my whole heart. . . . Incline my heart unto Thy testimonies,' etc. (Ps. cxviii. 34, 36).
 
 ### 5. How far is the assistance of grace necessary to us?
 
@@ -59,9 +55,7 @@ By this, however, it is not meant that man is naturally quite incapable of perfo
 
 'The Son of Man is come to save that which was lost' (Matt, xviii. 11). 'God will have all men to be saved, and to come to the knowledge of the truth' (1 Tim. ii. 4). 'God is faithful, who will not suffer you to be tempted above that which you are able, but will make also with temptation issue, that you may bo
 
-244 CATECHISM OF THE CATHOLIC EELIGI0:N
-
-able to bear it' (1 Cor. x. 13). 'God does not command impossibilities; but, when commanding, He admonishes us to do what we are able, and to pray for what we are not able to do, and aids us, that we may be able' (Counc. of Trent, Sess. 6, Ch. xiv.).
+244 CATECHISM OF THE CATHOLIC EELIGI0:N able to bear it' (1 Cor. x. 13). 'God does not command impossibilities; but, when commanding, He admonishes us to do what we are able, and to pray for what we are not able to do, and aids us, that we may be able' (Counc. of Trent, Sess. 6, Ch. xiv.).
 
 ### 8. But what must we do on our part, in order that the grace of God may conduce to our salvation?
 

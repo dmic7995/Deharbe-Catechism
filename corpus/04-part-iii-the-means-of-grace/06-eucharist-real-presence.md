@@ -3,7 +3,7 @@
 - **Section ID:** `P3-C2-03A`
 - **Group:** Part III — The Means of Grace
 - **Pages (6th American Ed., 1924):** 261–265
-- **Questions:** 17 | **Words:** 1499
+- **Questions:** 17 | **Words:** 1493
 
 ---
 
@@ -47,9 +47,7 @@ It is called 'Eucharist' from the Greek word ' Eucliaristia,* which means 'Good 
 
 1. Because Christ had long before promised to His disciples that He would give them His real Flesh to eat
 
-UATECHISM OF THE CATHOLIC RELIGION 263
-
-and. His real Blood to drink, ^ and because, at the Last Supper, He expressly declared tliat that which He then gave them as food and drink was really His Body and His Blood ; ^ and
+UATECHISM OF THE CATHOLIC RELIGION 263 and. His real Blood to drink, ^ and because, at the Last Supper, He expressly declared tliat that which He then gave them as food and drink was really His Body and His Blood ; ^ and
 
 2. Because the Apostles and the Catholic Church have at all times believed and taught so. ^
 
@@ -62,8 +60,6 @@ and. His real Blood to drink, ^ and because, at the Last Supper, He expressly de
 ### 9. Did Christ give also to His Apostles pov^rer to change bread and wine into His Sacred Flesh and Blood?
 
 **Answer:** Yes ; He gave them that power with these words : ' Do this for a commemoration of me' (Luke xxii. 19).
-
-264 CATECHISM OF THE CATHOLIC EELIGION
 
 ### 10. To whom did this power pass from the Apostles?
 

@@ -3,7 +3,7 @@
 - **Section ID:** `P2-C5-S1`
 - **Group:** Part II — The Commandments
 - **Pages (6th American Ed., 1924):** 231–236
-- **Questions:** 20 | **Words:** 1387
+- **Questions:** 20 | **Words:** 1368
 
 ---
 
@@ -15,11 +15,7 @@ I. Should we be contented with avoiding grievous sins and crimes?
 
 No; we should also diligently endeavor to become more and more virtuous, and to attain the perfection suitable to our condition.
 
-' He that is just, let him be justified still ; and he that is holy, let him be sanctified still' (Apoc. xxii. 11). 'Be not afraid to be justified even to death' (Ecclus. xv'iii. 22). — Example of St. Paul: 'Not as though I had already attained, or were already perfect; but I follow after. . . . One thing I do; forgetting
-
-232 CATECHISM OF THE CATHOLIC EELIGION
-
-the things that are behind, and stretching forth myself to those that are before' (Philip iii. 12, 13).
+' He that is just, let him be justified still ; and he that is holy, let him be sanctified still' (Apoc. xxii. 11). 'Be not afraid to be justified even to death' (Ecclus. xv'iii. 22). — Example of St. Paul: 'Not as though I had already attained, or were already perfect; but I follow after. . . . One thing I do; forgetting the things that are behind, and stretching forth myself to those that are before' (Philip iii. 12, 13).
 
 ## §1. Virtue.
 
@@ -43,9 +39,7 @@ the things that are behind, and stretching forth myself to those that are before
 
 Charity.
 
-7. Why are they called * Theological Virtues * ? Because they come directly from, and directly relate
-
-to, God.
+7. Why are they called * Theological Virtues * ? Because they come directly from, and directly relate to, God.
 
 ### 8. When should we make Acts of Faith, Hope, and Charity?
 
@@ -115,8 +109,6 @@ Examples: The seven Machabees and their mother, who esteemed the torments as not
 
 **Answer:** 1. Humility; 2. Liberality; 3. Chastity; 4. Meekness; 5. Temperance in eating and drinking; 6. Brotherly love; and 7. Diligence.
 
-CATECHISM OF THE CATHOLIC EELIGION 235
-
 i8. What is * HumiHty ' ?
 
 Humility is a virtue which teaches us to acknowledge our own unworthiness, weakness, and sinfulness, and to look upon all good as coming from God.
@@ -149,15 +141,9 @@ Examples: Daniel, Ananias, Misael, and Azarias (Dan. i.) ; John the Baptist (Mat
 
 ### 23. What is * Brotherly Love ' ?
 
-**Answer:** Brotherly love is a virtue by which we wish every one
+**Answer:** Brotherly love is a virtue by which we wish every one well, and sincerely rejoice and condole with our neighbor.
 
-well, and sincerely rejoice and condole with our neighbor.
-
-Examples : The history of Kuth and of Tobias. ' Love one an-
-
-236 CATECHISM OF THE CATHOLIC EELIGION
-
-other with the charity of brotherhood. Eejoice with them that rejoice; weep with them that weep' (Rom. xii. 10, 15).
+Examples : The history of Kuth and of Tobias. ' Love one another with the charity of brotherhood. Eejoice with them that rejoice; weep with them that weep' (Rom. xii. 10, 15).
 
 ### 24. What is * Diligence * ?
 

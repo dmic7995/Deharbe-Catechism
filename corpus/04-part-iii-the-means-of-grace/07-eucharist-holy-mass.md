@@ -3,7 +3,7 @@
 - **Section ID:** `P3-C2-03B`
 - **Group:** Part III — The Means of Grace
 - **Pages (6th American Ed., 1924):** 265–272
-- **Questions:** 21 | **Words:** 2271
+- **Questions:** 21 | **Words:** 2247
 
 ---
 
@@ -14,8 +14,6 @@
 **Answer:** A Sacrifice is that first and highest act of Religion, in which a duly authorized person olfers to God some sensible thing which is visibly immolated either physically or mystically, in token and acknowledgment of God's supreme dominion over all things and of our total dependence on Him.
 
 He who sacrifices is styled a priest; the sensible thing which is sacrificed is called the victim; the place where it is sacrificed is the altar. These four — priest, victim, altar, and sacrifice — are inseparable. Each one of them calls for the others.
-
-266 CATECHISM OF THE CATHOLIC EELIGION
 
 ### 19. Have there been Sacrifices at all times?
 
@@ -39,9 +37,7 @@ He who sacrifices is styled a priest; the sensible thing which is sacrificed is 
 
 Sacrifice of Melchisedech,^ and was foretold by the Prophet Malachias.^
 
-*As Melchisedech offered bread and wine (Gen, xiv. 18), so also Christ offers Himself under the species of bread and wine unto the end of the world. Therefore it is said in Ps. cix. : *The Lord hath sworn, and Be ivill not repent: Thou art a Priest for ever according to the order of Melchisedech.* ^'I have no pleasure in you [Jews], saith the Lord of Hosts, and J
-
-will not receive a gift of your hand; for from the rising of the sun even to the going down, my name is great among the Gentiles, and in every place there is sacrifice, and there is offered to my name a clean oblation' (Mai. i. 10, 11),
+*As Melchisedech offered bread and wine (Gen, xiv. 18), so also Christ offers Himself under the species of bread and wine unto the end of the world. Therefore it is said in Ps. cix. : *The Lord hath sworn, and Be ivill not repent: Thou art a Priest for ever according to the order of Melchisedech.* ^'I have no pleasure in you [Jews], saith the Lord of Hosts, and J will not receive a gift of your hand; for from the rising of the sun even to the going down, my name is great among the Gentiles, and in every place there is sacrifice, and there is offered to my name a clean oblation' (Mai. i. 10, 11),
 
 ### 24. Which is this perpetual Sacrifice, foretold by Malaehias?
 
@@ -65,8 +61,6 @@ will not receive a gift of your hand; for from the rising of the sun even to the
 
 The Priest is only the minister and visible representative of Christ ; therefore he does not speak in his own name, but in the name of Christ; 'This is my Body, . . . this is my Blood.'
 
-268 CATECHISM OF THE CATHOLIC EELIGION
-
 ### 29. How is the manner of offering different in both?
 
 **Answer:** On the Cross Christ offered Himself in a bloody manner; but in the Mass He offers Himself in an unbloody manner, whilst He renews the Sacrifice accomplished on the Cross, without suffering or dying any more.
@@ -82,8 +76,6 @@ By virtue of the words whicli the Priest pronounces, theBody of Christ becomes p
 **Answer:** We prove this, 1. By the words of St. Paul, which clearly show that as early as in the times of the Apostles the Christians had an altar of their own ; ^ for where an altar is, there must also be a Sacrifice; and 2. By the undeniable testimonies of the holy Fathers, the decrees of the Councils, the most ancient prayers of the Mass, and by many other memorials of the Eastern and Western Churches.
 
 ^'We [Christians] have an altar, w^hereof they have no power to eat who serve the tabernacle,' t.e., the Jews (Hebr. xiii. 10 J comp. 1 Cor. x. 18-21).
-
-CATECHISM OF THE CATHOLIC EELIGION 269
 
 ### 32. To whom do we offer the Sacrifice of the Mass?
 
@@ -113,9 +105,7 @@ CATECHISM OF THE CATHOLIC EELIGION 269
 
 2. Remission of temporal punishment deserved for sins.
 
-36. To whom are the fruits of the Mass applied? The general fruits are applied to the whole Church,
-
-both the living and the dead;
+36. To whom are the fruits of the Mass applied? The general fruits are applied to the whole Church, both the living and the dead;
 
 The special fruits are applied, 1. Chiefly to the Priest who celebrates the Mass; 2. Xext. to those for whom in particular he offers it up ; and 3. To all those who assist at it with devotion.
 
@@ -129,9 +119,7 @@ The special fruits are applied, 1. Chiefly to the Priest who celebrates the Mass
 
 1. The Priest first prays with heartfelt sorrow, and profoundly bowing, at the foot of the altar; then having ascended the steps, he kisses it reverently, reads the Introit, and prays again in the spirit of humility to God, by reciting alternately with the server the 'Kyrie eleison' (Lord, have mercy on us). 2. He intones joyfully the Hymn of the Angels (Gloria), and turns then towards the people, to wish them the Divine Blessing. 3. He prays f,t the side of the altar, in the name of all who are present, to God for the necessities of all. After that, he reads two portions of the Holy Scripture, the Epistle and the Gospel, the latter, however, at the other side of the altar, to intimate that the Evangelical doctrine, rejected by the Jews, passed over to the Heathens. 4. The Gospel is followed, on certain days, by the Nicene Creed. This is the preparation for the Sacrifice. It was anciently called the Mass of the Catechumens— i.e., of those who were still in the first rudiments of Christianity, because they were permitted to assist at it thus far before they were baptized. Next begins, 5. The Sacrifice itself by the Offertory: the Priest, united with the people, offers bread and wine, and then washes his hands, to show the purity of heart with which we should assist at the Holy Sacrifice. 6. He invites all to fei*vent prayer, and, praising God, he joins with the Choirs of Angels, saying: 'Holy, holy, holy,' etc. 7. Next follow prayers, said in a low voice, for the Church, her Rulers, and all the faithful, under the invocation of the Blessed Virgin and all the Saints. 8. Then he pronounces the mysterious words of Consecration., adores, making a genuflection, and elevates the Sacred Body and the Sacred Blood above his head. At the ringing of the bell the people adore on their knees, and strike their breasts in token of repentance for their sins. 9. The Priest begs of God graciously to accept the Sacrifice, to have mercy on all mankind, also on the souls in Purgatory, and con'^.ludes with the Lord 's Prayer, which contains the substance of all petitions. 10. After a preparatory prayer, during which, at Solemn Masses, the Kiss of Peace is given, follows the Holy Communion, of which all those who are present should partake, at least spiritually. 11. The Communion being over, the whole
 
-CATECHISM OF THE CATHOLIC KELIGION 271
-
-concludes with a prayer of thanksgiving, the blessing of the people, and the reading of the Gospel of St. John.
+CATECHISM OF THE CATHOLIC KELIGION 271 concludes with a prayer of thanksgiving, the blessing of the people, and the reading of the Gospel of St. John.
 
 ### 39. Why is the Mass said in Latin?
 
@@ -148,5 +136,3 @@ In the Old Testament God Himself minutely appointed the vestments for the Priest
 The different colors of the Priest 's vestments have also their meaning. The White signifies innocence and spiritual joy; the Bed, the love of God; the Green, the hope of eternal life; the Violet or Purple, humility and penance; the Black, deep mourning.
 
 A p plication. Endeavor to assist daily at the Holy Sacrifice of the Mass with sincere devotion and profound reverence; for there is no other act so holy and Divine, so rich in graces and heavenly blessings. At the Offertory, ofi'er yourself with Jesus Christ to your Heavenly Father; at the Consecration, humbly adore your Saviour, and beg His pardon; at the Communion, communicate, at least spiritually — that is to say, desire most earnestly to be united with your dearest Lord in this Sacrament of Love.
-
-272 CATECHISM OF THE CATHOLIC EELIGION

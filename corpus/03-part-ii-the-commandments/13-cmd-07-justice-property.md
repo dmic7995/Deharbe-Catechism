@@ -3,7 +3,7 @@
 - **Section ID:** `P2-C2-07`
 - **Group:** Part II — The Commandments
 - **Pages (6th American Ed., 1924):** 204–207
-- **Questions:** 14 | **Words:** 1007
+- **Questions:** 14 | **Words:** 1006
 
 ---
 
@@ -51,9 +51,7 @@ Servants may not give alms of the property of their employers without their cons
 
 ### 10. How much must be restored?
 
-**Answer:** 1. If one has hnowingJy and unjustly taken or de-
-
-tained his neighbor's goods^ he must fully compensate him.
+**Answer:** 1. If one has hnowingJy and unjustly taken or detained his neighbor's goods^ he must fully compensate him.
 
 2. If he did it unhnowingly and unwillingly, he must, as soon as he comes to know that it is another man's property, restore all that is still left and as much more as his wealth has increased by it.
 
@@ -71,9 +69,7 @@ In the former case, full restitution must be made not only of the things stolen,
 
 **Answer:** 1. That death will at length wrest the ill-gotten goods from us, and perhaps sooner than we expect ; 2. That the stolen property will bring us, not happiness and blessing, but misfortune and malediction, uneasiness and a miserable end;^ and 3. That there is no greater foolishness than to forfeit Heaven for the perishable things of
 
-CATECHISM OF THE CATHOLIC RELIGION :^U7
-
-this world, and to plunge our soul into unquenchable fire.^
+CATECHISM OF THE CATHOLIC RELIGION :^U7 this world, and to plunge our soul into unquenchable fire.^
 
 ^*He who soweth iniquity shall reap evils' (Prov. xxii. 8). * ' What doth it profit a man if he gain the whole world, and suffer the loss of his own soul? Or what exchange shall a man give for his soulf (Matt. xvi. 26).
 

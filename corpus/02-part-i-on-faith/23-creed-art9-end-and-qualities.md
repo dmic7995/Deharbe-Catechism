@@ -3,7 +3,7 @@
 - **Section ID:** `P1-C2-A9-S3`
 - **Group:** Part I — On Faith
 - **Pages (6th American Ed., 1924):** 142–148
-- **Questions:** 20 | **Words:** 1888
+- **Questions:** 20 | **Words:** 1876
 
 ---
 
@@ -35,9 +35,7 @@ They are also called the Teaching Church, or simply the Church (Matt, xviii. 17)
 
 **Answer:** Because, by the assistance of the Holy Ghost, she is secured against erring both in matters of faith and of morals.
 
-48. Who assures us that the Church cannot err? Christ Himself, who has promised us, 1. That ' He
-
-will be with her all davs, even to the consummation of the world' (Matt, xxviii. 20); 2. That ^ the Spirit of Truth shall abide with her for ever ' (John xiv. 16, 17) ;
+48. Who assures us that the Church cannot err? Christ Himself, who has promised us, 1. That ' He will be with her all davs, even to the consummation of the world' (Matt, xxviii. 20); 2. That ^ the Spirit of Truth shall abide with her for ever ' (John xiv. 16, 17) ;
 
 3. That ^ the gates of hell shall not prevail against her '^ (Matt. xvi. 18).
 
@@ -60,8 +58,6 @@ If non-Catholics pretend to say that the whole Catholic Church has, in the cours
 **Answer:** We must adhere to the decisions of the Church.
 
 'And He gave some Apostles, . . . and other some Pastors and Doctors, . . . that henceforth we be no more children tossed to and fro, and carried about with every wind of doctrine by the wickedness of men, by cunning craftiness, by which they lie in wait to deceive' (Eph. iv. 11, 14)-
-
-CATECHISM OF THE CATHOLIC EELIGION 145
 
 ### 52. By whom are the decisions of the Church given?
 
@@ -91,11 +87,7 @@ In doing this the Church acted just as she had done in the first General Council
 
 ### 58. When does the Pope speak * ex cathedra ' ?
 
-**Answer:** The Pope speaks ex cathedra when, in the exercise of
-
-146 CATECHISM OF THE CATHOLIC EELIGION
-
-his office as Head of the Church, and Chief Pastor and Teacher of all the faithful, he declare's what is to be held by the Universal Church as the true doctrine on any matter of faith or morals.
+**Answer:** The Pope speaks ex cathedra when, in the exercise of his office as Head of the Church, and Chief Pastor and Teacher of all the faithful, he declare's what is to be held by the Universal Church as the true doctrine on any matter of faith or morals.
 
 ### 59. Why cannot the Pope teach error when he speaks * ex cathedra ' ?
 
@@ -109,9 +101,7 @@ his office as Head of the Church, and Chief Pastor and Teacher of all the faithf
 
 **Answer:** Because from the beginning whoever obstinately refused to accept and believe a doctrine of Catholic Faith, when so declared ex cathedra by the Pope, was always cut off from the communion of the Church, and condemned as a heretic.
 
-' I will give to thee the keys of the kingdom of heaven, and whatsoever thou shalt bind upon earth, it shall be bound also in Heaven; and whatsoever thou shalt loose on earth, it shall be loosed also in Heaven' (Matt. xvi. 19). 'I have prayed for thee, that thy faith fail not, and thou, being once converted, confirm thy brethren' (Luke xxii. 32). 'Feed my lambs, feed my sheep' (John xxi. 15-17). The authority of the Pope to decide doctrinal controversies conclusively, and to define the true faith- for the whole Church, was ever acknowledged and
-
-acted on. Those who broached heresies in any part of the world, and were condemned by their own local Bishops, often appealed to the supreme decision of the Bishop of Rome. On the other hand. Catholic Bishops and Patriarchs, like St. Athanasius, St. John Chrysostom, and others, who were often persecuted and unjustly condemned by synods, appealed to the Pope, who reversed and annulled the unjust decrees, and decided in favor of the condemned ones, as holding the true doctrine. Nestorius, Eutyc"hes, and other heresiarchs were condemned by the Popes, and the decisions of the Roman Pontiffs were received as conclusive, and w^ere honored as 'the voice of Peter speaking through his successor, ' which it would be heresy to depart from. St. Augustine held that a controversy was closed definitively when the Pope had decided it. Eoma locuta est! In defining the infallibility of the Roman Pontiff, the Vatican Council did not introduce a new doctrine, but simply defined the ordinary and normal mode in which Christ has willed and provided that his Church shall in fact be kept infallibly in the path of Divine truth and saved from the assaults of hell, ever striving to lead her into error.
+' I will give to thee the keys of the kingdom of heaven, and whatsoever thou shalt bind upon earth, it shall be bound also in Heaven; and whatsoever thou shalt loose on earth, it shall be loosed also in Heaven' (Matt. xvi. 19). 'I have prayed for thee, that thy faith fail not, and thou, being once converted, confirm thy brethren' (Luke xxii. 32). 'Feed my lambs, feed my sheep' (John xxi. 15-17). The authority of the Pope to decide doctrinal controversies conclusively, and to define the true faith- for the whole Church, was ever acknowledged and acted on. Those who broached heresies in any part of the world, and were condemned by their own local Bishops, often appealed to the supreme decision of the Bishop of Rome. On the other hand. Catholic Bishops and Patriarchs, like St. Athanasius, St. John Chrysostom, and others, who were often persecuted and unjustly condemned by synods, appealed to the Pope, who reversed and annulled the unjust decrees, and decided in favor of the condemned ones, as holding the true doctrine. Nestorius, Eutyc"hes, and other heresiarchs were condemned by the Popes, and the decisions of the Roman Pontiffs were received as conclusive, and w^ere honored as 'the voice of Peter speaking through his successor, ' which it would be heresy to depart from. St. Augustine held that a controversy was closed definitively when the Pope had decided it. Eoma locuta est! In defining the infallibility of the Roman Pontiff, the Vatican Council did not introduce a new doctrine, but simply defined the ordinary and normal mode in which Christ has willed and provided that his Church shall in fact be kept infallibly in the path of Divine truth and saved from the assaults of hell, ever striving to lead her into error.
 
 ### 62. How does the Church decide when differences arise in matters of faith?
 
@@ -123,6 +113,4 @@ acted on. Those who broached heresies in any part of the world, and were condemn
 
 The doctrine of the Catholic Church is no other than the doctrine of Christ and the Apostles, which she has been entrusted with, in order that she may faithfully preserve and preach it. The Church, therefore, perpetually adheres to the old doctrine, inherited from the Fathers, and cries out with the Apostle to all: 'Keep that which is committed to thy trust, avoiding the profane novelties of words, and oppositions of knowledge falsely so called' (1 Tim. vi. 20, and 2 Tim. i. 14). * But evil men and seducers shall grow worse and worse : erring, and driving into error. But continue thou in those things which thou hast learned, and which have been committed to thee' (2 Tim. iii. 13, 14). *If any one preach to you a Gospel besides that which you have received, let him be anathema' (Gal. i. 9). 'What has been believed in all places, at all times,
 
-148 CATECHISM OF THE CATHOLIC KELIGION
-
-and by all people, that is really and truly Catholic* (Vincent of Lerins; d. 450).
+148 CATECHISM OF THE CATHOLIC KELIGION and by all people, that is really and truly Catholic* (Vincent of Lerins; d. 450).

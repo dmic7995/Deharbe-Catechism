@@ -33,9 +33,7 @@ When Christ says, 'I and the Father are one,' He speaks of Himself as God; and w
 
 **Answer:** We mean that He had a human body and a human
 
-* The history of the Birth, Life, and Passion of Christ is to be learned troxa he Short History of Revealed Religion,
-
-soul ; that He could feel and suffer as we can ; and that He was like to us in all things except in sin.
+* The history of the Birth, Life, and Passion of Christ is to be learned troxa he Short History of Revealed Religion, soul ; that He could feel and suffer as we can ; and that He was like to us in all things except in sin.
 
 ### 5. How many natures, then, are there in Jesus Christ?
 
@@ -99,9 +97,7 @@ She is justly so called because Christ, who was bora of her according to the fle
 
 **Answer:** He teaches them, by His example, readily to obey, to take delight in prayer and instruction, to love to stay
 
-118 CATECHISM OF THE CATHOLIC EELIGIOI^
-
-in the house of God, and to advance in wisdom and grace as they do in age.
+118 CATECHISM OF THE CATHOLIC EELIGIOI^ in the house of God, and to advance in wisdom and grace as they do in age.
 
 The Child Jesus in the Temple and at Na!!areth.
 

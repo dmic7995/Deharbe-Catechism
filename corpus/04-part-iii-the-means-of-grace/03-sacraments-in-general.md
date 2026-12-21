@@ -3,7 +3,7 @@
 - **Section ID:** `P3-C2-00`
 - **Group:** Part III — The Means of Grace
 - **Pages (6th American Ed., 1924):** 249–252
-- **Questions:** 14 | **Words:** 910
+- **Questions:** 14 | **Words:** 904
 
 ---
 
@@ -36,8 +36,6 @@ Thus Christ himself sometimes made use of certain signs when He conferred spirit
 1. They communicate, or increase, sanctifying grace ;
 
 2. Each Sacrament communicates other special graces according to the end for which it has been instituted.
-
-250 CATECHISM OF THE CATHOLIC EELIGION
 
 6. How must we receive the Sacraments, in order that they may produce these graces in us? •
 

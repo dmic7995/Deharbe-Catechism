@@ -3,7 +3,7 @@
 - **Section ID:** `P1-C2-A2-S0`
 - **Group:** Part I — On Faith
 - **Pages (6th American Ed., 1924):** 105–107
-- **Questions:** 8 | **Words:** 803
+- **Questions:** 8 | **Words:** 797
 
 ---
 
@@ -32,8 +32,6 @@
 ### 5. Why is Jesus called our Prophet, Priest, and King?
 
 **Answer:** Jesus is called, and is, 1. Our Prophet, because He revealed the mysteries of God to us, and taught us all that we are to believe, to hope, and to do in order to be saved ; 2. Our Priest, because He ofi^ered Himself for us on the Cross, and offers himself daily on the altar, and is also our mediator and intercessor for ever in Heaven ; and 3. Our King, because He established a spiritual kingdom (the Church) of which He is, and will be through all eternity, the Head.
-
-106 CATECHISM OF THE CATHOLIC EELIGION
 
 ### 6. Why is Jesus Christ called the ** only Son of God"?
 

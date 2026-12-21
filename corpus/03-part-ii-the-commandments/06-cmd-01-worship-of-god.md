@@ -3,7 +3,7 @@
 - **Section ID:** `P2-C2-01A`
 - **Group:** Part II — The Commandments
 - **Pages (6th American Ed., 1924):** 172–177
-- **Questions:** 26 | **Words:** 1639
+- **Questions:** 26 | **Words:** 1633
 
 ---
 
@@ -49,11 +49,7 @@ Examples: ^ Cain and Judas; -Moses and the Israelites in the desert.
 
 **Answer:** We are, above all, to hope for life everlasting, and for whatever is necessary and conducive to it — that is, the forgiveness of our sins and the grace of God.
 
-14. On what grounds are we to hope for these things? Because God, who is infinitely powerful, merciful, and
-
-faithful, has promised them to us_, and Jesus Christ has merited them for us.
-
-174 CATECHISM OF THE CATHOLIC EELIGION
+14. On what grounds are we to hope for these things? Because God, who is infinitely powerful, merciful, and faithful, has promised them to us_, and Jesus Christ has merited them for us.
 
 ### 15. What, then, is Christian hope?
 
@@ -125,9 +121,7 @@ For instance: When we consult fortune-tellers and make them tell us our fortunes
 
 **Answer:** When they try, with the help of the evil spirits, to find hidden treasures, to injure others, or to work wonderful things.
 
-Thus one day that wicked one, Antichrist, will do, 'Whose coming is according to the working of Satan, in all [deluding] power, and signs, and lying wonders, and in all seduction of iniquity to them that perish' (2 Thess. ii. 9, 10). This God will
-
-permit for the just punishment of those who rejected the Christian truth and the Divine miracles.
+Thus one day that wicked one, Antichrist, will do, 'Whose coming is according to the working of Satan, in all [deluding] power, and signs, and lying wonders, and in all seduction of iniquity to them that perish' (2 Thess. ii. 9, 10). This God will permit for the just punishment of those who rejected the Christian truth and the Divine miracles.
 
 ### 30. What is to be thought of consulting spiritistic mediums, engaging in spiritistic meetings, evoking the spirits of the dead, and other such practices?
 

@@ -89,8 +89,51 @@
   var views = {
     planner: document.getElementById("view-planner"),
     reader: document.getElementById("view-reader"),
+    orgchart: document.getElementById("view-orgchart"),
     apparatus: document.getElementById("view-apparatus")
   };
+
+  var orgLoaded = false;
+  function loadOrgChart() {
+    if (orgLoaded) return;
+    orgLoaded = true;
+    fetch("data/org_chart.json")
+      .then(function (r) { return r.json(); })
+      .then(function (org) {
+        var sumEl = document.getElementById("org-summary");
+        var rs = org.recertification_summary || {};
+        sumEl.innerHTML =
+          '<div class="overall-head">' +
+            '<strong>Folder-Structure Organizational Chart &amp; Disconnecting-Paragraph Audit</strong>' +
+            '<span>' + org.total_sections + ' sections · clean: ' + rs.clean + ' · minor: ' + rs.minor + ' · restructure: ' + rs.restructure + ' (' + rs.total_flags + ' flags queued post-Einstein)</span>' +
+          '</div>';
+        var treeEl = document.getElementById("org-tree");
+        treeEl.innerHTML = "";
+        (org.groups || []).forEach(function (g) {
+          var folder = g.sections[0] ? g.sections[0].corpus_path.split("/").slice(0, 2).join("/") : "corpus/";
+          var secEl = document.createElement("section");
+          secEl.className = "cx-nat-sec";
+          var rows = g.sections.map(function (s) {
+            var gradeColor = s.grade === "clean" ? "var(--done)" : (s.grade === "minor" ? "var(--gilt)" : "var(--rubric)");
+            return '<li class="lesson-row">' +
+              '<span class="lesson-badge">' + escapeHtml(s.id) + '</span>' +
+              '<div class="lesson-info">' +
+                '<p class="lesson-name">' + escapeHtml(s.title) + '</p>' +
+                '<div class="lesson-sub"><code>' + escapeHtml(s.corpus_path) + '</code> · pp. ' + escapeHtml(s.pages) + ' · Regions: ' + escapeHtml((s.page_layout_regions || []).join(", ")) + '</div>' +
+              '</div>' +
+              '<span class="lesson-badge" style="color:' + gradeColor + ';border-color:' + gradeColor + ';">' + escapeHtml(s.grade.toUpperCase()) + ' (' + s.flag_count + ')</span>' +
+            '</li>';
+          }).join("");
+          secEl.innerHTML =
+            '<div class="cx-sec-head">' +
+              '<div class="unit-title">' + escapeHtml(g.group) + ' <code style="font-size:0.82rem;color:var(--mute);">' + escapeHtml(folder) + '/</code></div>' +
+              '<span class="unit-stats">' + g.sections.length + ' files</span>' +
+            '</div>' +
+            '<ul class="lesson-list">' + rows + '</ul>';
+          treeEl.appendChild(secEl);
+        });
+      });
+  }
 
   function switchView(name) {
     tabs.forEach(function (t) {
@@ -101,6 +144,9 @@
     });
     if (name === "reader" && !activeLessonId && sections.length) {
       openLessonInReader(sections[0].id);
+    }
+    if (name === "orgchart") {
+      loadOrgChart();
     }
   }
 

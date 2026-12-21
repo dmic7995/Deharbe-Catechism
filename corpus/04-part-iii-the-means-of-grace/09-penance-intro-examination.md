@@ -3,7 +3,7 @@
 - **Section ID:** `P3-C2-04A`
 - **Group:** Part III — The Means of Grace
 - **Pages (6th American Ed., 1924):** 279–283
-- **Questions:** 22 | **Words:** 1399
+- **Questions:** 22 | **Words:** 1386
 
 ---
 
@@ -25,11 +25,7 @@
 
 ### 5. Did not Christ impart this power to the Apostles alone?
 
-**Answer:** No ; He imparted it also to all those who were to sue-
-
-280 CATECHISM OF THE CATHOLIC EELIGION
-
-ceed the Apostles in the Priesthood, as the Church has always believed and taught.
+**Answer:** No ; He imparted it also to all those who were to sueceed the Apostles in the Priesthood, as the Church has always believed and taught.
 
 ### 6. Why was the power of forgiving sins to pass from the Apostles to their Successors also?
 
@@ -75,8 +71,6 @@ God forgiveness of our sins, if we are ashamed to confess them to the Priest; ^ 
 
 **Answer:** When the Sacrament of Penance cannot be received, it can be supplied by a perfect Contrition, and a firm resolution to confess our sins as soon as an opportunity offers.
 
-282 CATECHISM OF THE CATHOLIC EELIGION
-
 ### 13. What are the effects of the Sacrament of Penance?
 
 **Answer:** 1. It remits the guilt of sins committed after Baptism ;
@@ -109,9 +103,7 @@ God forgiveness of our sins, if we are ashamed to confess them to the Priest; ^ 
 
 **Answer:** 1. We should examine when it was that we last made a good Confession, and whether we perform.ed the penance then laid upon us; and
 
-2. We should go through the Commandments of God
-
-and of the Church, and through the obhgations of our state of life, and also through the ditferent kinds of sm, carefully examining in what way and how often we have offended God by thoughts, words, actions, and omissions.
+2. We should go through the Commandments of God and of the Church, and through the obhgations of our state of life, and also through the ditferent kinds of sm, carefully examining in what way and how often we have offended God by thoughts, words, actions, and omissions.
 
 ### 19. Must we also examine ourselves on the number and the circumstances of our sins?
 

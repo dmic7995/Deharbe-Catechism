@@ -84,13 +84,18 @@ def clean_ocr_line(line: str) -> str:
 def is_running_header(s: str) -> bool:
     if not s:
         return False
-    if re.match(r"^(\d+|[ivxlcdm]+)\s*$", s, re.I):
+    # Roman or Arabic page numbers, including OCR noise like 'iii ! ^ ..', '73 "', 'vi'
+    if re.match(r'^([ivxlcdm]+|\d+)\s*[!^."\'`*,\-]*\s*$', s, re.I):
         return True
-    if re.match(r"^(\d+\s+)?CATECHISM OF THE CATHOLIC RELIGION(\s+\d+)?$", s, re.I):
+    if re.match(r'^(\d+\s+)?CATECHISM OF THE CATHOLIC\s*(RELIGION|EELIGION)?(\s+\d+)?$', s, re.I):
         return True
-    if re.match(r"^(PREFACE|TEACHING OF THE CATECHISM|CONTENTS|HISTORY OF REVEALED RELIGION|CHRISTIAN DOCTRINE|THE APOSTLES' CREED|ON THE COMMANDMENTS|THE MEANS OF GRACE)\s*(\d+|[ivxlcdm]+)?$", s, re.I):
+    if re.match(
+        r'^([ivxlcdm]+\s+|\d+\s+)?(PREFACE|TEACHING OF THE CATECHISM|CONTENTS|HISTORY OF REVEALED RELIGION|CHRISTIAN DOCTRINE|THE APOSTLES\' CREED|ON THE COMMANDMENTS|THE MEANS OF GRACE|THE SACRAMENTS|PRAYER|SACRAMENTALS)(\s+([ivxlcdm]+|\d+))?$',
+        s,
+        re.I,
+    ):
         return True
-    if re.match(r"^\d+\s+(HISTORY OF|ON FAITH|THE COMMANDMENTS|THE MEANS OF GRACE|THE SACRAMENTS|PRAYER|SACRAMENTALS)", s, re.I):
+    if re.match(r'^\d+\s+(HISTORY OF|ON FAITH|THE COMMANDMENTS|THE MEANS OF GRACE|THE SACRAMENTS|PRAYER|SACRAMENTALS)', s, re.I):
         return True
     return False
 
@@ -98,7 +103,7 @@ def is_running_header(s: str) -> bool:
 # Canonical section markers (line index 0-based or regex match after line 650)
 SECTIONS_SPEC = [
     # Front Matter
-    ("FM-01", "00-front-matter", "01-preface.md", "Front Matter", "Preface to the Sixth American Edition", "iii–iv", 105, 165, "part-00-history"),
+    ("FM-01", "00-front-matter", "01-preface.md", "Front Matter", "Preface to the Sixth American Edition", "iii–iv", 75, 165, "part-00-history"),
     ("FM-02", "00-front-matter", "02-teaching-of-the-catechism.md", "Front Matter", "The Teaching of the Catechism", "iv–viii", 166, 316, "part-00-history"),
     ("FM-03", "00-front-matter", "03-abbreviations-and-marks.md", "Front Matter", "Explanation of Abbreviations and Marks", "1–2", 650, 667, "part-00-history"),
     # History of Revealed Religion
@@ -191,16 +196,17 @@ SECTIONS_SPEC = [
 ]
 
 
+TERMINAL_PUNCT_RE = re.compile(r'[.!?»"\'\)\]:;”’]\s*$')
+
+
 def parse_block_to_items(raw_lines, is_history=False):
-    """Reflow OCR lines into paragraphs and classify Q&A / Explanation / Application / Exam items."""
+    """Reflow OCR lines into paragraphs, bridging across page headers/numbers, and classify Q&A / Exam items."""
     paragraphs = []
     cur = []
     for raw in raw_lines:
         s = clean_ocr_line(raw)
+        # Skip running headers and page numbers WITHOUT breaking the current paragraph buffer
         if is_running_header(s):
-            if cur:
-                paragraphs.append(" ".join(cur))
-                cur = []
             continue
         if not s:
             if cur:
@@ -215,25 +221,50 @@ def parse_block_to_items(raw_lines, is_history=False):
     if cur:
         paragraphs.append(" ".join(cur))
 
-    items = []
+    # Separate bottom-of-page Examination blocks in History so they don't split narrative paragraphs
+    body_paras = []
+    exam_paras = []
     for p in paragraphs:
         p = re.sub(r"\s+", " ", p).strip()
         if not p:
             continue
+        if is_history and re.match(r"^\d+\.\s+", p) and "?" in p and p.count("?") >= 2:
+            exam_paras.append(p)
+        else:
+            body_paras.append(p)
+
+    # Stitch disconnected paragraphs (e.g. split across page breaks or exam blocks)
+    stitched = []
+    for p in body_paras:
+        if (
+            stitched
+            and not TERMINAL_PUNCT_RE.search(stitched[-1])
+            and p
+            and p[0].islower()
+        ):
+            if stitched[-1].endswith("-"):
+                stitched[-1] = stitched[-1][:-1] + p
+            else:
+                stitched[-1] = stitched[-1] + " " + p
+        else:
+            stitched.append(p)
+
+    items = []
+    for p in stitched:
         if p.startswith("Application.") or p.startswith("Application:"):
             items.append({"k": "app", "text": p})
         elif re.match(r"^\d+\.\s+.*\?(\s*\(.*\))?$", p):
             items.append({"k": "q", "text": p})
-        elif is_history and re.match(r"^\d+\.\s+", p) and "?" in p and p.count("?") >= 2:
-            items.append({"k": "exam", "text": p})
         elif re.match(r"^(§\s*\d+|Chapter\s+[IVX]+|PART\s+[IVX]+|The\s+\w+\s+Article|THE\s+\w+\s+COMMANDMENT)", p):
             items.append({"k": "sh", "text": p})
         else:
-            # If previous item was a question `q`, the immediate next non-question paragraph is `a` (Answer)
             if items and items[-1]["k"] == "q":
                 items.append({"k": "a", "text": p})
             else:
                 items.append({"k": "p", "text": p})
+
+    for ep in exam_paras:
+        items.append({"k": "exam", "text": ep})
     return items
 
 

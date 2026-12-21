@@ -3,7 +3,7 @@
 - **Section ID:** `P1-C2-A4`
 - **Group:** Part I — On Faith
 - **Pages (6th American Ed., 1924):** 118–121
-- **Questions:** 15 | **Words:** 1067
+- **Questions:** 15 | **Words:** 1061
 
 ---
 
@@ -54,8 +54,6 @@ By His voluntary obedience unto the death of the cross Christ has given full, na
 ### 9. Why is the satisfaction of Christ of infinite value?
 
 **Answer:** It is of infinite value because a Divine Person made it; for the greater the dignity of the person who satisfies, the greater also is the value and merit of the satisfaction.
-
-120 CATECHISM OF THE CATHOLIC EELIGION
 
 ### 10. Was it necessary for a perfect satisfaction that Christ should suffer such indescribable torments?
 

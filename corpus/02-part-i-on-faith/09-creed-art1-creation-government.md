@@ -3,7 +3,7 @@
 - **Section ID:** `P1-C2-A1-S3`
 - **Group:** Part I — On Faith
 - **Pages (6th American Ed., 1924):** 94–97
-- **Questions:** 13 | **Words:** 1189
+- **Questions:** 13 | **Words:** 1176
 
 ---
 
@@ -18,8 +18,6 @@
 **Answer:** By His almighty will.
 
 'Thou hast created all things; and for Thy will they were ^nd have been created' (Apoc. iv. 11).
-
-CATECHISM OF THE CATHOLIC EELIGION 95
 
 ### 48. Did God create the world because He needed it?
 
@@ -55,9 +53,7 @@ CATECHISM OF THE CATHOLIC EELIGION 95
 
 ^ ' God made the little and the great, and He hath equally care of all' (Wisd. vi. 8). 'But the very hairs of vour head htq^ all numbered' (Matt. x. 30). ^'She [the wisdom of God] reacbeth therefore from end to end mightily, and ordereth all things
 
-96 CATECHISM OF THE CATHOLIC KELIGION
-
-sweetly' (Wisd. viii. 1). — Example: Deliverance of the Jews through Esther.
+96 CATECHISM OF THE CATHOLIC KELIGION sweetly' (Wisd. viii. 1). — Example: Deliverance of the Jews through Esther.
 
 ### 54. What do we call this supreme care of God in preserving and governing the world?
 
@@ -77,11 +73,7 @@ Examples : The history of Joseph in Egypt : ' You thought evil against me; but G
 
 ### 57. But why does God often permit the wicked to |)rosper, whilst evil befalls the good?
 
-**Answer:** 1. Because He will not only deter the sinner from his «vil ways by punishment, but will also win him by bene-
-
-CATECHISM OF THE CATHOLIC EELIGION 97
-
-fits; 2. Because He reserves to Himself to punish the wicked, and to reward the good, especially in eternity; and 3. Because He will not even leave the little good which the wicked may do entirely unrewarded, and, therefore, as He cannot reward it in the next world on account of their impenitence. He will reward it here below.
+**Answer:** 1. Because He will not only deter the sinner from his «vil ways by punishment, but will also win him by benefits; 2. Because He reserves to Himself to punish the wicked, and to reward the good, especially in eternity; and 3. Because He will not even leave the little good which the wicked may do entirely unrewarded, and, therefore, as He cannot reward it in the next world on account of their impenitence. He will reward it here below.
 
 1. 'What is there that I ought to do more to my vineyard that I have not done to it? Was it that I looked that it should bring forth grapes, and it hath brought forth wild grapes?' (Isai. V. 4). 2. 'The Lord patiently expecteth, that when the day of judgment shall come, He may punish them in the fulness of their sins' (2 Mach, vi. 14). 3. 'Woe to you that are rich; for you have your consolation; that is, your reward here in this world' (Luke vi. 24). — Example: Achab: 'Because Achab hath humbled himself for my sake, I will not bring the evil in his days' (3 Kings xxi. 29).
 

@@ -3,7 +3,7 @@
 - **Section ID:** `P3-C2-03C`
 - **Group:** Part III — The Means of Grace
 - **Pages (6th American Ed., 1924):** 272–279
-- **Questions:** 29 | **Words:** 2343
+- **Questions:** 29 | **Words:** 2325
 
 ---
 
@@ -31,8 +31,6 @@ Therefore, Christ promises eternal life to those also who receive Him under the 
 
 Accordingly, the words of Christ, 'Drink ye all of this' (Matt. xxvi. 27) j are by no means a command to all the people, but only to the Apostles, and their Successors the Bishops and Priests, when they celebrate the Holy Sacrifice of the Mass. Therefore, Priests also, when they do not actually celebrate Mass, communicate under one kind only.
 
-CATECHISM OF THE CATHOLIC EELIGION 273
-
 ### 45. Why does the Catholic Church give Holy Communion to the faithful in one kind only — namely, under the form of bread?
 
 **Answer:** 1. To prevent the Sacred Blood from being profaned, since, under the appearance of wine, it might easily be spilled, and could not well be reserved ;
@@ -51,9 +49,7 @@ In the very first times of the primitive Church, the sick, prisoners, and all th
 
 ### 47. What graces does Holy Communion impart to our souls?
 
-**Answer:** 274 CATECHISM OF THE CATHOLIC EELIGION
-
-By uniting us in the most intimate manner with Jesus Christ;, the Source of all Divine graces, it imparts to us innumerable graces, especially these:
+**Answer:** By uniting us in the most intimate manner with Jesus Christ;, the Source of all Divine graces, it imparts to us innumerable graces, especially these:
 
 1. It preserves and increases sanctifying grace;
 
@@ -137,9 +133,7 @@ Example: Miserable end of Judas, of whom our Saviour said : * It were better for
 
 **Answer:** 1. We must be fasting; that is, from twelve o'clock
 
-CATECHISM OF THE CATHOLIC EELIGIOK 277
-
-the night before we must not have taken even the least thing b}'- way of eating or drinlving ; ^ and
+CATECHISM OF THE CATHOLIC EELIGIOK 277 the night before we must not have taken even the least thing b}'- way of eating or drinlving ; ^ and
 
 2. We must be decently dressed.
 
@@ -166,8 +160,6 @@ Do not keep the Sacred Host in your mouth until it is quite dissolved; but let i
 **Answer:** We must retire with the greatest modesty to our place, and spend some time in devout prayer.
 
 No time is more precious and more favorable for obtaining {fraceo than that which immediately follows Holy Communion;
-
-278 CATECHISM OF THE CATHOLIC EELIGION
 
 therefore we should avail ourselves of it in the best manner we can. It is, indeed, a bad sign if we cannot, in meditation and prayer, entertain ourselves for half an hour, or at least for fifteen minutes, with our dear Redeemer.
 

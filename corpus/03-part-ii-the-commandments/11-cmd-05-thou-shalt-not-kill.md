@@ -3,7 +3,7 @@
 - **Section ID:** `P2-C2-05`
 - **Group:** Part II — The Commandments
 - **Pages (6th American Ed., 1924):** 197–200
-- **Questions:** 16 | **Words:** 1157
+- **Questions:** 16 | **Words:** 1145
 
 ---
 
@@ -31,11 +31,7 @@ The deliberate destruction of infant life before birth, even in its earliest sta
 
 ### 5. Is it also lawful to send a man a challenge, or to accept his, to a duel in defence of our honor?
 
-**Answer:** No ; for such a duel in any case, even if it be not for
-
-198 CATECHISM OF THE CATHOLIC EELIGION
-
-life and death, is a great crime, which is in direct opposition to all order established by Grod and man; therefore all those who are accessory to it, even all voluntary witnesses, incur excommunication.
+**Answer:** No ; for such a duel in any case, even if it be not for life and death, is a great crime, which is in direct opposition to all order established by Grod and man; therefore all those who are accessory to it, even all voluntary witnesses, incur excommunication.
 
 ### 6. Does the Fifth Commandment forbid only the actual crime of taking away the life of our neighbor?
 
@@ -58,8 +54,6 @@ life and death, is a great crime, which is in direct opposition to all order est
 ### 10. Are we never allowed to expose our life or our health to danger?
 
 **Answer:** Never without necessity ; but, when a higher duty Tp« 9uires it we may (Matt. x. 28).
-
-CATECHISM OF THE CATHOLIC EELIGION 199
 
 ### 11. May we desire our own death?
 

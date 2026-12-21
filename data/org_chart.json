@@ -1,0 +1,1742 @@
+{
+  "work": "A Complete Catechism of the Catholic Religion (Deharbe, 6th American Ed., 1924)",
+  "total_sections": 86,
+  "recertification_summary": {
+    "clean": 8,
+    "minor": 35,
+    "restructure": 43,
+    "total_flags": 885
+  },
+  "groups": [
+    {
+      "group": "Front Matter",
+      "sections": [
+        {
+          "id": "FM-01",
+          "title": "Preface to the Sixth American Edition",
+          "pages": "iii–iv",
+          "corpus_path": "corpus/00-front-matter/01-preface.md",
+          "chunk": "data/content/part-00-history.json",
+          "questions_count": 0,
+          "exam_count": 0,
+          "words": 560,
+          "grade": "restructure",
+          "flag_count": 13,
+          "page_layout_regions": [
+            "Running Header",
+            "Front-Matter Prose / Abbreviations Table",
+            "Roman Page Number"
+          ]
+        },
+        {
+          "id": "FM-02",
+          "title": "The Teaching of the Catechism",
+          "pages": "iv–viii",
+          "corpus_path": "corpus/00-front-matter/02-teaching-of-the-catechism.md",
+          "chunk": "data/content/part-00-history.json",
+          "questions_count": 0,
+          "exam_count": 0,
+          "words": 1174,
+          "grade": "minor",
+          "flag_count": 1,
+          "page_layout_regions": [
+            "Running Header",
+            "Front-Matter Prose / Abbreviations Table",
+            "Roman Page Number"
+          ]
+        },
+        {
+          "id": "FM-03",
+          "title": "Explanation of Abbreviations and Marks",
+          "pages": "1–2",
+          "corpus_path": "corpus/00-front-matter/03-abbreviations-and-marks.md",
+          "chunk": "data/content/part-00-history.json",
+          "questions_count": 0,
+          "exam_count": 0,
+          "words": 31,
+          "grade": "restructure",
+          "flag_count": 13,
+          "page_layout_regions": [
+            "Running Header",
+            "Front-Matter Prose / Abbreviations Table",
+            "Roman Page Number"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "History of Revealed Religion",
+      "sections": [
+        {
+          "id": "H-00",
+          "title": "Introduction: Religion & Divine Revelation",
+          "pages": "3–6",
+          "corpus_path": "corpus/01-history-of-revealed-religion/00-introduction.md",
+          "chunk": "data/content/part-00-history.json",
+          "questions_count": 0,
+          "exam_count": 0,
+          "words": 870,
+          "grade": "restructure",
+          "flag_count": 7,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Narrative Paragraphs",
+            "Scripture Citations",
+            "Bottom-of-Page Questions for Examination",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "H-01",
+          "title": "I.1 Before Christ: From Adam to Moses",
+          "pages": "7–11",
+          "corpus_path": "corpus/01-history-of-revealed-religion/01-before-christ-adam-to-moses.md",
+          "chunk": "data/content/part-00-history.json",
+          "questions_count": 1,
+          "exam_count": 8,
+          "words": 1613,
+          "grade": "minor",
+          "flag_count": 3,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Narrative Paragraphs",
+            "Scripture Citations",
+            "Bottom-of-Page Questions for Examination",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "H-02",
+          "title": "I.2 Before Christ: From Moses to Christ",
+          "pages": "11–18",
+          "corpus_path": "corpus/01-history-of-revealed-religion/02-before-christ-moses-to-christ.md",
+          "chunk": "data/content/part-00-history.json",
+          "questions_count": 1,
+          "exam_count": 11,
+          "words": 2388,
+          "grade": "restructure",
+          "flag_count": 5,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Narrative Paragraphs",
+            "Scripture Citations",
+            "Bottom-of-Page Questions for Examination",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "H-03",
+          "title": "II. History of Christ",
+          "pages": "18–25",
+          "corpus_path": "corpus/01-history-of-revealed-religion/03-history-of-christ.md",
+          "chunk": "data/content/part-00-history.json",
+          "questions_count": 0,
+          "exam_count": 5,
+          "words": 2324,
+          "grade": "restructure",
+          "flag_count": 6,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Narrative Paragraphs",
+            "Scripture Citations",
+            "Bottom-of-Page Questions for Examination",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "H-04",
+          "title": "III.1 The Church: Ascension to Constantine",
+          "pages": "25–30",
+          "corpus_path": "corpus/01-history-of-revealed-religion/04-church-ascension-to-constantine.md",
+          "chunk": "data/content/part-00-history.json",
+          "questions_count": 0,
+          "exam_count": 8,
+          "words": 2047,
+          "grade": "restructure",
+          "flag_count": 4,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Narrative Paragraphs",
+            "Scripture Citations",
+            "Bottom-of-Page Questions for Examination",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "H-05",
+          "title": "III.2 The Church: Constantine to Protestantism",
+          "pages": "30–42",
+          "corpus_path": "corpus/01-history-of-revealed-religion/05-church-constantine-to-protestantism.md",
+          "chunk": "data/content/part-00-history.json",
+          "questions_count": 0,
+          "exam_count": 7,
+          "words": 4064,
+          "grade": "restructure",
+          "flag_count": 12,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Narrative Paragraphs",
+            "Scripture Citations",
+            "Bottom-of-Page Questions for Examination",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "H-06",
+          "title": "III.3 The Church: Protestantism to the Present",
+          "pages": "42–57",
+          "corpus_path": "corpus/01-history-of-revealed-religion/06-church-protestantism-to-present.md",
+          "chunk": "data/content/part-00-history.json",
+          "questions_count": 1,
+          "exam_count": 6,
+          "words": 5126,
+          "grade": "restructure",
+          "flag_count": 17,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Narrative Paragraphs",
+            "Scripture Citations",
+            "Bottom-of-Page Questions for Examination",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "H-07",
+          "title": "Concluding Remarks on Revealed Religion",
+          "pages": "57–62",
+          "corpus_path": "corpus/01-history-of-revealed-religion/07-concluding-remarks.md",
+          "chunk": "data/content/part-00-history.json",
+          "questions_count": 1,
+          "exam_count": 7,
+          "words": 1810,
+          "grade": "restructure",
+          "flag_count": 26,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Narrative Paragraphs",
+            "Scripture Citations",
+            "Bottom-of-Page Questions for Examination",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "H-08",
+          "title": "Chronological Succession of the Popes",
+          "pages": "63–69",
+          "corpus_path": "corpus/01-history-of-revealed-religion/08-chronological-succession-of-popes.md",
+          "chunk": "data/content/part-00-history.json",
+          "questions_count": 0,
+          "exam_count": 0,
+          "words": 2084,
+          "grade": "restructure",
+          "flag_count": 471,
+          "page_layout_regions": [
+            "Running Header",
+            "Multi-Column Chronological Table (Popes, Dates, Notes)",
+            "Page Number"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Part I — On Faith",
+      "sections": [
+        {
+          "id": "P1-00",
+          "title": "Introduction to Christian Doctrine",
+          "pages": "70–72",
+          "corpus_path": "corpus/02-part-i-on-faith/00-introduction-christian-doctrine.md",
+          "chunk": "data/content/part-01-faith.json",
+          "questions_count": 13,
+          "exam_count": 0,
+          "words": 830,
+          "grade": "restructure",
+          "flag_count": 7,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P1-C1-S1",
+          "title": "Ch. I §1: Nature and Necessity of Faith",
+          "pages": "73–75",
+          "corpus_path": "corpus/02-part-i-on-faith/01-faith-nature-and-necessity.md",
+          "chunk": "data/content/part-01-faith.json",
+          "questions_count": 8,
+          "exam_count": 0,
+          "words": 644,
+          "grade": "minor",
+          "flag_count": 1,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P1-C1-S2",
+          "title": "Ch. I §2: Object and Rule of Faith",
+          "pages": "75–77",
+          "corpus_path": "corpus/02-part-i-on-faith/02-faith-object-and-rule.md",
+          "chunk": "data/content/part-01-faith.json",
+          "questions_count": 9,
+          "exam_count": 0,
+          "words": 638,
+          "grade": "restructure",
+          "flag_count": 4,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P1-C1-S3",
+          "title": "Ch. I §3: Mysteries",
+          "pages": "77",
+          "corpus_path": "corpus/02-part-i-on-faith/03-faith-mysteries.md",
+          "chunk": "data/content/part-01-faith.json",
+          "questions_count": 3,
+          "exam_count": 0,
+          "words": 190,
+          "grade": "clean",
+          "flag_count": 0,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P1-C1-S4",
+          "title": "Ch. I §4: Holy Scripture",
+          "pages": "77–80",
+          "corpus_path": "corpus/02-part-i-on-faith/04-faith-holy-scripture.md",
+          "chunk": "data/content/part-01-faith.json",
+          "questions_count": 11,
+          "exam_count": 0,
+          "words": 1049,
+          "grade": "clean",
+          "flag_count": 0,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P1-C1-S5",
+          "title": "Ch. I §5: Tradition",
+          "pages": "80–82",
+          "corpus_path": "corpus/02-part-i-on-faith/05-faith-tradition.md",
+          "chunk": "data/content/part-01-faith.json",
+          "questions_count": 7,
+          "exam_count": 0,
+          "words": 532,
+          "grade": "clean",
+          "flag_count": 0,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P1-C1-S6",
+          "title": "Ch. I §6: Qualities of Faith",
+          "pages": "82–84",
+          "corpus_path": "corpus/02-part-i-on-faith/06-faith-qualities.md",
+          "chunk": "data/content/part-01-faith.json",
+          "questions_count": 15,
+          "exam_count": 0,
+          "words": 996,
+          "grade": "minor",
+          "flag_count": 3,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P1-C2-A1-S1",
+          "title": "Creed Art. I §1: God and His Attributes",
+          "pages": "85–91",
+          "corpus_path": "corpus/02-part-i-on-faith/07-creed-art1-god-attributes.md",
+          "chunk": "data/content/part-01-faith.json",
+          "questions_count": 32,
+          "exam_count": 0,
+          "words": 2286,
+          "grade": "restructure",
+          "flag_count": 8,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P1-C2-A1-S2",
+          "title": "Creed Art. I §2: The Three Divine Persons",
+          "pages": "92–94",
+          "corpus_path": "corpus/02-part-i-on-faith/08-creed-art1-three-divine-persons.md",
+          "chunk": "data/content/part-01-faith.json",
+          "questions_count": 12,
+          "exam_count": 0,
+          "words": 785,
+          "grade": "clean",
+          "flag_count": 0,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P1-C2-A1-S3",
+          "title": "Creed Art. I §3: Creation and Government of the World",
+          "pages": "94–97",
+          "corpus_path": "corpus/02-part-i-on-faith/09-creed-art1-creation-government.md",
+          "chunk": "data/content/part-01-faith.json",
+          "questions_count": 13,
+          "exam_count": 0,
+          "words": 1176,
+          "grade": "restructure",
+          "flag_count": 4,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P1-C2-A1-S4",
+          "title": "Creed Art. I §4: The Angels",
+          "pages": "98–100",
+          "corpus_path": "corpus/02-part-i-on-faith/10-creed-art1-angels.md",
+          "chunk": "data/content/part-01-faith.json",
+          "questions_count": 10,
+          "exam_count": 0,
+          "words": 740,
+          "grade": "minor",
+          "flag_count": 3,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P1-C2-A1-S5",
+          "title": "Creed Art. I §5: Man and His Fall",
+          "pages": "100–105",
+          "corpus_path": "corpus/02-part-i-on-faith/11-creed-art1-man-and-fall.md",
+          "chunk": "data/content/part-01-faith.json",
+          "questions_count": 22,
+          "exam_count": 0,
+          "words": 1633,
+          "grade": "minor",
+          "flag_count": 3,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P1-C2-A2-S0",
+          "title": "Creed Art. II: Jesus Christ, His Only Son",
+          "pages": "105–107",
+          "corpus_path": "corpus/02-part-i-on-faith/12-creed-art2-jesus-christ-intro.md",
+          "chunk": "data/content/part-01-faith.json",
+          "questions_count": 8,
+          "exam_count": 0,
+          "words": 797,
+          "grade": "restructure",
+          "flag_count": 5,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P1-C2-A2-S1",
+          "title": "Creed Art. II §1: Jesus Christ the Promised Messias",
+          "pages": "107–111",
+          "corpus_path": "corpus/02-part-i-on-faith/13-creed-art2-promised-messias.md",
+          "chunk": "data/content/part-01-faith.json",
+          "questions_count": 11,
+          "exam_count": 0,
+          "words": 1274,
+          "grade": "minor",
+          "flag_count": 3,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P1-C2-A2-S2",
+          "title": "Creed Art. II §2: Jesus Christ, True God",
+          "pages": "111–115",
+          "corpus_path": "corpus/02-part-i-on-faith/14-creed-art2-true-god.md",
+          "chunk": "data/content/part-01-faith.json",
+          "questions_count": 11,
+          "exam_count": 0,
+          "words": 1583,
+          "grade": "restructure",
+          "flag_count": 4,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P1-C2-A3",
+          "title": "Creed Art. III: Conceived by the Holy Ghost, Born of the Virgin Mary",
+          "pages": "115–118",
+          "corpus_path": "corpus/02-part-i-on-faith/15-creed-art3-incarnation.md",
+          "chunk": "data/content/part-01-faith.json",
+          "questions_count": 15,
+          "exam_count": 0,
+          "words": 1052,
+          "grade": "restructure",
+          "flag_count": 5,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P1-C2-A4",
+          "title": "Creed Art. IV: Suffered under Pontius Pilate",
+          "pages": "118–121",
+          "corpus_path": "corpus/02-part-i-on-faith/16-creed-art4-passion-death.md",
+          "chunk": "data/content/part-01-faith.json",
+          "questions_count": 15,
+          "exam_count": 0,
+          "words": 1061,
+          "grade": "minor",
+          "flag_count": 2,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P1-C2-A5",
+          "title": "Creed Art. V: Descended into Hell; Rose Again",
+          "pages": "121–124",
+          "corpus_path": "corpus/02-part-i-on-faith/17-creed-art5-descent-resurrection.md",
+          "chunk": "data/content/part-01-faith.json",
+          "questions_count": 7,
+          "exam_count": 0,
+          "words": 863,
+          "grade": "minor",
+          "flag_count": 3,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P1-C2-A6",
+          "title": "Creed Art. VI: Ascended into Heaven",
+          "pages": "124–125",
+          "corpus_path": "corpus/02-part-i-on-faith/18-creed-art6-ascension.md",
+          "chunk": "data/content/part-01-faith.json",
+          "questions_count": 5,
+          "exam_count": 0,
+          "words": 372,
+          "grade": "minor",
+          "flag_count": 2,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P1-C2-A7",
+          "title": "Creed Art. VII: From Thence He Shall Come to Judge",
+          "pages": "125–128",
+          "corpus_path": "corpus/02-part-i-on-faith/19-creed-art7-judgment.md",
+          "chunk": "data/content/part-01-faith.json",
+          "questions_count": 11,
+          "exam_count": 0,
+          "words": 1079,
+          "grade": "restructure",
+          "flag_count": 6,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P1-C2-A8",
+          "title": "Creed Art. VIII: I Believe in the Holy Ghost",
+          "pages": "128–131",
+          "corpus_path": "corpus/02-part-i-on-faith/20-creed-art8-holy-ghost.md",
+          "chunk": "data/content/part-01-faith.json",
+          "questions_count": 13,
+          "exam_count": 0,
+          "words": 1070,
+          "grade": "minor",
+          "flag_count": 3,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P1-C2-A9-S1",
+          "title": "Creed Art. IX §1: The Church & Her Government",
+          "pages": "131–138",
+          "corpus_path": "corpus/02-part-i-on-faith/21-creed-art9-church-government.md",
+          "chunk": "data/content/part-01-faith.json",
+          "questions_count": 24,
+          "exam_count": 0,
+          "words": 2586,
+          "grade": "restructure",
+          "flag_count": 4,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P1-C2-A9-S2",
+          "title": "Creed Art. IX §2: The Marks of the Church",
+          "pages": "138–142",
+          "corpus_path": "corpus/02-part-i-on-faith/22-creed-art9-marks-of-church.md",
+          "chunk": "data/content/part-01-faith.json",
+          "questions_count": 12,
+          "exam_count": 0,
+          "words": 1329,
+          "grade": "restructure",
+          "flag_count": 8,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P1-C2-A9-S3",
+          "title": "Creed Art. IX §3: End and Qualities of the Church",
+          "pages": "142–148",
+          "corpus_path": "corpus/02-part-i-on-faith/23-creed-art9-end-and-qualities.md",
+          "chunk": "data/content/part-01-faith.json",
+          "questions_count": 20,
+          "exam_count": 0,
+          "words": 1876,
+          "grade": "minor",
+          "flag_count": 3,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P1-C2-A9-S4",
+          "title": "Creed Art. IX §4: Salvation in the True Church Alone",
+          "pages": "148–150",
+          "corpus_path": "corpus/02-part-i-on-faith/24-creed-art9-salvation-in-church.md",
+          "chunk": "data/content/part-01-faith.json",
+          "questions_count": 10,
+          "exam_count": 0,
+          "words": 942,
+          "grade": "minor",
+          "flag_count": 2,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P1-C2-A9-S5",
+          "title": "Creed Art. IX §5: The Communion of Saints",
+          "pages": "150–152",
+          "corpus_path": "corpus/02-part-i-on-faith/25-creed-art9-communion-of-saints.md",
+          "chunk": "data/content/part-01-faith.json",
+          "questions_count": 10,
+          "exam_count": 0,
+          "words": 605,
+          "grade": "minor",
+          "flag_count": 1,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P1-C2-A10",
+          "title": "Creed Art. X: The Forgiveness of Sins",
+          "pages": "152–153",
+          "corpus_path": "corpus/02-part-i-on-faith/26-creed-art10-forgiveness-of-sins.md",
+          "chunk": "data/content/part-01-faith.json",
+          "questions_count": 4,
+          "exam_count": 0,
+          "words": 261,
+          "grade": "minor",
+          "flag_count": 2,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P1-C2-A11",
+          "title": "Creed Art. XI: The Resurrection of the Body",
+          "pages": "153–156",
+          "corpus_path": "corpus/02-part-i-on-faith/27-creed-art11-resurrection-of-body.md",
+          "chunk": "data/content/part-01-faith.json",
+          "questions_count": 11,
+          "exam_count": 0,
+          "words": 907,
+          "grade": "minor",
+          "flag_count": 3,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P1-C2-A12",
+          "title": "Creed Art. XII: Life Everlasting",
+          "pages": "156–160",
+          "corpus_path": "corpus/02-part-i-on-faith/28-creed-art12-life-everlasting.md",
+          "chunk": "data/content/part-01-faith.json",
+          "questions_count": 14,
+          "exam_count": 0,
+          "words": 1346,
+          "grade": "minor",
+          "flag_count": 1,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Part II — The Commandments",
+      "sections": [
+        {
+          "id": "P2-C1-S0",
+          "title": "Ch. I: The Commandments in General & Charity",
+          "pages": "161–162",
+          "corpus_path": "corpus/03-part-ii-the-commandments/01-commandments-in-general.md",
+          "chunk": "data/content/part-02-commandments.json",
+          "questions_count": 4,
+          "exam_count": 0,
+          "words": 344,
+          "grade": "minor",
+          "flag_count": 1,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P2-C1-S1",
+          "title": "Ch. I §1: The Love of God",
+          "pages": "162–164",
+          "corpus_path": "corpus/03-part-ii-the-commandments/02-love-of-god.md",
+          "chunk": "data/content/part-02-commandments.json",
+          "questions_count": 10,
+          "exam_count": 0,
+          "words": 825,
+          "grade": "clean",
+          "flag_count": 0,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P2-C1-S2",
+          "title": "Ch. I §2: The Love of Our Neighbor",
+          "pages": "164–169",
+          "corpus_path": "corpus/03-part-ii-the-commandments/03-love-of-neighbor.md",
+          "chunk": "data/content/part-02-commandments.json",
+          "questions_count": 22,
+          "exam_count": 0,
+          "words": 1531,
+          "grade": "minor",
+          "flag_count": 3,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P2-C1-S3",
+          "title": "Ch. I §3: Christian Self-Love",
+          "pages": "169–171",
+          "corpus_path": "corpus/03-part-ii-the-commandments/04-christian-self-love.md",
+          "chunk": "data/content/part-02-commandments.json",
+          "questions_count": 10,
+          "exam_count": 0,
+          "words": 702,
+          "grade": "minor",
+          "flag_count": 3,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P2-C2-00",
+          "title": "Ch. II: The Ten Commandments in General",
+          "pages": "171–172",
+          "corpus_path": "corpus/03-part-ii-the-commandments/05-ten-commandments-intro.md",
+          "chunk": "data/content/part-02-commandments.json",
+          "questions_count": 5,
+          "exam_count": 0,
+          "words": 359,
+          "grade": "minor",
+          "flag_count": 2,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P2-C2-01A",
+          "title": "1st Commandment §1: Honor and Worship of God",
+          "pages": "172–177",
+          "corpus_path": "corpus/03-part-ii-the-commandments/06-cmd-01-worship-of-god.md",
+          "chunk": "data/content/part-02-commandments.json",
+          "questions_count": 26,
+          "exam_count": 0,
+          "words": 1633,
+          "grade": "minor",
+          "flag_count": 2,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P2-C2-01B",
+          "title": "1st Commandment §2: Veneration & Invocation of Saints",
+          "pages": "177–182",
+          "corpus_path": "corpus/03-part-ii-the-commandments/07-cmd-01-veneration-of-saints.md",
+          "chunk": "data/content/part-02-commandments.json",
+          "questions_count": 19,
+          "exam_count": 0,
+          "words": 1687,
+          "grade": "restructure",
+          "flag_count": 4,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P2-C2-02",
+          "title": "2nd Commandment: Holy Name of God",
+          "pages": "182–186",
+          "corpus_path": "corpus/03-part-ii-the-commandments/08-cmd-02-name-of-god.md",
+          "chunk": "data/content/part-02-commandments.json",
+          "questions_count": 16,
+          "exam_count": 0,
+          "words": 1375,
+          "grade": "restructure",
+          "flag_count": 4,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P2-C2-03",
+          "title": "3rd Commandment: Keep Holy the Sabbath Day",
+          "pages": "186–189",
+          "corpus_path": "corpus/03-part-ii-the-commandments/09-cmd-03-lords-day.md",
+          "chunk": "data/content/part-02-commandments.json",
+          "questions_count": 8,
+          "exam_count": 0,
+          "words": 774,
+          "grade": "minor",
+          "flag_count": 1,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P2-C2-04",
+          "title": "4th Commandment: Honor Father and Mother",
+          "pages": "189–197",
+          "corpus_path": "corpus/03-part-ii-the-commandments/10-cmd-04-parents-superiors.md",
+          "chunk": "data/content/part-02-commandments.json",
+          "questions_count": 23,
+          "exam_count": 0,
+          "words": 2607,
+          "grade": "restructure",
+          "flag_count": 4,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P2-C2-05",
+          "title": "5th Commandment: Thou Shalt Not Kill",
+          "pages": "197–200",
+          "corpus_path": "corpus/03-part-ii-the-commandments/11-cmd-05-thou-shalt-not-kill.md",
+          "chunk": "data/content/part-02-commandments.json",
+          "questions_count": 16,
+          "exam_count": 0,
+          "words": 1145,
+          "grade": "clean",
+          "flag_count": 0,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P2-C2-06",
+          "title": "6th & 9th Commandments: Chastity and Purity",
+          "pages": "200–204",
+          "corpus_path": "corpus/03-part-ii-the-commandments/12-cmd-06-09-purity.md",
+          "chunk": "data/content/part-02-commandments.json",
+          "questions_count": 13,
+          "exam_count": 0,
+          "words": 1094,
+          "grade": "clean",
+          "flag_count": 0,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P2-C2-07",
+          "title": "7th Commandment: Justice & Property",
+          "pages": "204–207",
+          "corpus_path": "corpus/03-part-ii-the-commandments/13-cmd-07-justice-property.md",
+          "chunk": "data/content/part-02-commandments.json",
+          "questions_count": 14,
+          "exam_count": 0,
+          "words": 1006,
+          "grade": "minor",
+          "flag_count": 2,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P2-C2-08",
+          "title": "8th Commandment: Truthfulness & Reputation",
+          "pages": "207–211",
+          "corpus_path": "corpus/03-part-ii-the-commandments/14-cmd-08-truthfulness.md",
+          "chunk": "data/content/part-02-commandments.json",
+          "questions_count": 16,
+          "exam_count": 0,
+          "words": 1346,
+          "grade": "minor",
+          "flag_count": 2,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P2-C2-10",
+          "title": "10th Commandment: Coveting Neighbor's Goods",
+          "pages": "211–212",
+          "corpus_path": "corpus/03-part-ii-the-commandments/15-cmd-10-covetousness.md",
+          "chunk": "data/content/part-02-commandments.json",
+          "questions_count": 4,
+          "exam_count": 0,
+          "words": 290,
+          "grade": "minor",
+          "flag_count": 2,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P2-C3-00",
+          "title": "Ch. III: The Six Commandments of the Church",
+          "pages": "212–213",
+          "corpus_path": "corpus/03-part-ii-the-commandments/16-church-commandments-intro.md",
+          "chunk": "data/content/part-02-commandments.json",
+          "questions_count": 6,
+          "exam_count": 0,
+          "words": 450,
+          "grade": "minor",
+          "flag_count": 1,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P2-C3-01",
+          "title": "Church 1st Commandment: Sundays & Holydays",
+          "pages": "213–217",
+          "corpus_path": "corpus/03-part-ii-the-commandments/17-church-cmd-01-mass-holydays.md",
+          "chunk": "data/content/part-02-commandments.json",
+          "questions_count": 10,
+          "exam_count": 0,
+          "words": 1214,
+          "grade": "minor",
+          "flag_count": 3,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P2-C3-02",
+          "title": "Church 2nd Commandment: Fasting & Abstinence",
+          "pages": "217–221",
+          "corpus_path": "corpus/03-part-ii-the-commandments/18-church-cmd-02-fast-abstinence.md",
+          "chunk": "data/content/part-02-commandments.json",
+          "questions_count": 14,
+          "exam_count": 0,
+          "words": 1223,
+          "grade": "minor",
+          "flag_count": 2,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P2-C3-03",
+          "title": "Church 3rd–6th Commandments: Confession, Easter Duty, Support & Marriage",
+          "pages": "221–223",
+          "corpus_path": "corpus/03-part-ii-the-commandments/19-church-cmd-03-to-06.md",
+          "chunk": "data/content/part-02-commandments.json",
+          "questions_count": 9,
+          "exam_count": 0,
+          "words": 746,
+          "grade": "minor",
+          "flag_count": 2,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P2-C4-S1",
+          "title": "Ch. IV §1: Sin in General",
+          "pages": "223–226",
+          "corpus_path": "corpus/03-part-ii-the-commandments/20-sin-in-general.md",
+          "chunk": "data/content/part-02-commandments.json",
+          "questions_count": 12,
+          "exam_count": 0,
+          "words": 888,
+          "grade": "minor",
+          "flag_count": 3,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P2-C4-S2",
+          "title": "Ch. IV §2: Different Kinds of Sin (Mortal & Venial)",
+          "pages": "226–229",
+          "corpus_path": "corpus/03-part-ii-the-commandments/21-sin-kinds-mortal-venial.md",
+          "chunk": "data/content/part-02-commandments.json",
+          "questions_count": 13,
+          "exam_count": 0,
+          "words": 1036,
+          "grade": "minor",
+          "flag_count": 2,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P2-C4-S3",
+          "title": "Ch. IV §3: Capital Sins & Sins Against the Holy Ghost",
+          "pages": "229–231",
+          "corpus_path": "corpus/03-part-ii-the-commandments/22-sin-capital-and-crying.md",
+          "chunk": "data/content/part-02-commandments.json",
+          "questions_count": 7,
+          "exam_count": 0,
+          "words": 692,
+          "grade": "clean",
+          "flag_count": 0,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P2-C5-S1",
+          "title": "Ch. V §1: Virtue (Theological & Cardinal)",
+          "pages": "231–236",
+          "corpus_path": "corpus/03-part-ii-the-commandments/23-virtue.md",
+          "chunk": "data/content/part-02-commandments.json",
+          "questions_count": 20,
+          "exam_count": 0,
+          "words": 1368,
+          "grade": "restructure",
+          "flag_count": 8,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P2-C5-S2",
+          "title": "Ch. V §2: Christian Perfection",
+          "pages": "236–241",
+          "corpus_path": "corpus/03-part-ii-the-commandments/24-christian-perfection.md",
+          "chunk": "data/content/part-02-commandments.json",
+          "questions_count": 21,
+          "exam_count": 0,
+          "words": 1584,
+          "grade": "restructure",
+          "flag_count": 10,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Part III — The Means of Grace",
+      "sections": [
+        {
+          "id": "P3-C1-S1",
+          "title": "Ch. I §1: Grace in General & Actual Grace",
+          "pages": "242–244",
+          "corpus_path": "corpus/04-part-iii-the-means-of-grace/01-grace-of-assistance.md",
+          "chunk": "data/content/part-03-grace.json",
+          "questions_count": 9,
+          "exam_count": 0,
+          "words": 1028,
+          "grade": "minor",
+          "flag_count": 2,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P3-C1-S2",
+          "title": "Ch. I §2: Sanctifying Grace & Justification",
+          "pages": "244–249",
+          "corpus_path": "corpus/04-part-iii-the-means-of-grace/02-grace-of-sanctification.md",
+          "chunk": "data/content/part-03-grace.json",
+          "questions_count": 22,
+          "exam_count": 0,
+          "words": 1286,
+          "grade": "restructure",
+          "flag_count": 6,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P3-C2-00",
+          "title": "Ch. II: The Sacraments in General",
+          "pages": "249–252",
+          "corpus_path": "corpus/04-part-iii-the-means-of-grace/03-sacraments-in-general.md",
+          "chunk": "data/content/part-03-grace.json",
+          "questions_count": 14,
+          "exam_count": 0,
+          "words": 904,
+          "grade": "minor",
+          "flag_count": 2,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P3-C2-01",
+          "title": "Sacrament I: Baptism",
+          "pages": "252–257",
+          "corpus_path": "corpus/04-part-iii-the-means-of-grace/04-baptism.md",
+          "chunk": "data/content/part-03-grace.json",
+          "questions_count": 24,
+          "exam_count": 0,
+          "words": 1760,
+          "grade": "restructure",
+          "flag_count": 4,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P3-C2-02",
+          "title": "Sacrament II: Confirmation",
+          "pages": "257–261",
+          "corpus_path": "corpus/04-part-iii-the-means-of-grace/05-confirmation.md",
+          "chunk": "data/content/part-03-grace.json",
+          "questions_count": 20,
+          "exam_count": 0,
+          "words": 1362,
+          "grade": "restructure",
+          "flag_count": 4,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P3-C2-03A",
+          "title": "Sacrament III §1: Real Presence in the Eucharist",
+          "pages": "261–265",
+          "corpus_path": "corpus/04-part-iii-the-means-of-grace/06-eucharist-real-presence.md",
+          "chunk": "data/content/part-03-grace.json",
+          "questions_count": 17,
+          "exam_count": 0,
+          "words": 1493,
+          "grade": "restructure",
+          "flag_count": 7,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P3-C2-03B",
+          "title": "Sacrament III §2: The Holy Sacrifice of the Mass",
+          "pages": "265–272",
+          "corpus_path": "corpus/04-part-iii-the-means-of-grace/07-eucharist-holy-mass.md",
+          "chunk": "data/content/part-03-grace.json",
+          "questions_count": 21,
+          "exam_count": 0,
+          "words": 2247,
+          "grade": "restructure",
+          "flag_count": 8,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P3-C2-03C",
+          "title": "Sacrament III §3: Holy Communion",
+          "pages": "272–279",
+          "corpus_path": "corpus/04-part-iii-the-means-of-grace/08-eucharist-holy-communion.md",
+          "chunk": "data/content/part-03-grace.json",
+          "questions_count": 29,
+          "exam_count": 0,
+          "words": 2325,
+          "grade": "restructure",
+          "flag_count": 15,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P3-C2-04A",
+          "title": "Sacrament IV §1: Penance & Examination of Conscience",
+          "pages": "279–283",
+          "corpus_path": "corpus/04-part-iii-the-means-of-grace/09-penance-intro-examination.md",
+          "chunk": "data/content/part-03-grace.json",
+          "questions_count": 22,
+          "exam_count": 0,
+          "words": 1386,
+          "grade": "restructure",
+          "flag_count": 7,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P3-C2-04B",
+          "title": "Sacrament IV §2–3: Contrition & Resolution of Amendment",
+          "pages": "283–288",
+          "corpus_path": "corpus/04-part-iii-the-means-of-grace/10-penance-contrition-resolution.md",
+          "chunk": "data/content/part-03-grace.json",
+          "questions_count": 25,
+          "exam_count": 0,
+          "words": 1413,
+          "grade": "restructure",
+          "flag_count": 5,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P3-C2-04C",
+          "title": "Sacrament IV §4–5: Confession & Satisfaction",
+          "pages": "288–295",
+          "corpus_path": "corpus/04-part-iii-the-means-of-grace/11-penance-confession-satisfaction.md",
+          "chunk": "data/content/part-03-grace.json",
+          "questions_count": 33,
+          "exam_count": 0,
+          "words": 2078,
+          "grade": "restructure",
+          "flag_count": 8,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P3-C2-04D",
+          "title": "Sacrament IV §6: Indulgences",
+          "pages": "295–298",
+          "corpus_path": "corpus/04-part-iii-the-means-of-grace/12-penance-indulgences.md",
+          "chunk": "data/content/part-03-grace.json",
+          "questions_count": 16,
+          "exam_count": 0,
+          "words": 1102,
+          "grade": "restructure",
+          "flag_count": 8,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P3-C2-05",
+          "title": "Sacrament V: Extreme Unction",
+          "pages": "298–301",
+          "corpus_path": "corpus/04-part-iii-the-means-of-grace/13-extreme-unction.md",
+          "chunk": "data/content/part-03-grace.json",
+          "questions_count": 15,
+          "exam_count": 0,
+          "words": 1025,
+          "grade": "restructure",
+          "flag_count": 16,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P3-C2-06",
+          "title": "Sacrament VI: Holy Orders",
+          "pages": "301–304",
+          "corpus_path": "corpus/04-part-iii-the-means-of-grace/14-holy-orders.md",
+          "chunk": "data/content/part-03-grace.json",
+          "questions_count": 12,
+          "exam_count": 0,
+          "words": 1238,
+          "grade": "minor",
+          "flag_count": 3,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P3-C2-07",
+          "title": "Sacrament VII: Matrimony",
+          "pages": "304–311",
+          "corpus_path": "corpus/04-part-iii-the-means-of-grace/15-matrimony.md",
+          "chunk": "data/content/part-03-grace.json",
+          "questions_count": 18,
+          "exam_count": 0,
+          "words": 1717,
+          "grade": "restructure",
+          "flag_count": 11,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P3-C3-S1",
+          "title": "Ch. III §1–2: Prayer in General & Meditation",
+          "pages": "311–315",
+          "corpus_path": "corpus/04-part-iii-the-means-of-grace/16-prayer-in-general.md",
+          "chunk": "data/content/part-03-grace.json",
+          "questions_count": 25,
+          "exam_count": 0,
+          "words": 1384,
+          "grade": "restructure",
+          "flag_count": 10,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P3-C3-S3",
+          "title": "Ch. III §3: The Lord's Prayer",
+          "pages": "315–319",
+          "corpus_path": "corpus/04-part-iii-the-means-of-grace/17-lords-prayer.md",
+          "chunk": "data/content/part-03-grace.json",
+          "questions_count": 22,
+          "exam_count": 0,
+          "words": 1053,
+          "grade": "restructure",
+          "flag_count": 12,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P3-C3-S4",
+          "title": "Ch. III §4: The Angelical Salutation (Hail Mary)",
+          "pages": "319–323",
+          "corpus_path": "corpus/04-part-iii-the-means-of-grace/18-angelical-salutation.md",
+          "chunk": "data/content/part-03-grace.json",
+          "questions_count": 17,
+          "exam_count": 0,
+          "words": 1186,
+          "grade": "restructure",
+          "flag_count": 6,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P3-C4",
+          "title": "Ch. IV: Sacramentals",
+          "pages": "323–326",
+          "corpus_path": "corpus/04-part-iii-the-means-of-grace/19-sacramentals.md",
+          "chunk": "data/content/part-03-grace.json",
+          "questions_count": 12,
+          "exam_count": 0,
+          "words": 1021,
+          "grade": "restructure",
+          "flag_count": 10,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        },
+        {
+          "id": "P3-C5",
+          "title": "Ch. V: Religious Practices and Ceremonies",
+          "pages": "326–329",
+          "corpus_path": "corpus/04-part-iii-the-means-of-grace/20-religious-practices-ceremonies.md",
+          "chunk": "data/content/part-03-grace.json",
+          "questions_count": 15,
+          "exam_count": 0,
+          "words": 1161,
+          "grade": "restructure",
+          "flag_count": 8,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Recapitulation",
+      "sections": [
+        {
+          "id": "REC-01",
+          "title": "Recapitulation of Christian Doctrine",
+          "pages": "330",
+          "corpus_path": "corpus/05-recapitulation/01-recapitulation.md",
+          "chunk": "data/content/part-03-grace.json",
+          "questions_count": 0,
+          "exam_count": 0,
+          "words": 167,
+          "grade": "restructure",
+          "flag_count": 4,
+          "page_layout_regions": [
+            "Running Header",
+            "Numbered Question (Q.)",
+            "Bold/Indented Answer (A.)",
+            "Explanation & Scripture/Tradition Proofs",
+            "Application Callout",
+            "Page Number"
+          ]
+        }
+      ]
+    }
+  ]
+}

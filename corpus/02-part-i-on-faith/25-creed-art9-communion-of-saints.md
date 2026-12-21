@@ -3,7 +3,7 @@
 - **Section ID:** `P1-C2-A9-S5`
 - **Group:** Part I — On Faith
 - **Pages (6th American Ed., 1924):** 150–152
-- **Questions:** 10 | **Words:** 617
+- **Questions:** 10 | **Words:** 605
 
 ---
 
@@ -14,8 +14,6 @@
 **Answer:** No; with the faithful on earth are also spiritually united the saints in Heaven and the souls in Purgatory.
 
 The faithful on earth who are members of the Catholic Church constitute the Church Militant; the souls in Purgatory, the Church Suffering; and the Saints in Heaven, the Church
-
-CATECHISM OF THE CATHOLIC EELIGION 151
 
 Triumphant; yet these three Churches are, strictly speaking, but one in dift'erent states.
 
@@ -48,8 +46,6 @@ Triumphant; yet these three Churches are, strictly speaking, but one in dift'ere
 ### 81. By what means can we assist the poor souls in Purgatory?
 
 **Answer:** By prayers, alms-deeds, and other good works, especially by "the Holy Sacrifice of the Mass and the application of Indulgences.
-
-152 CATECHISM OF THE CATHOLIC EELIGION
 
 'Judas [Machabeus] sent twelve thousand drachms of silver to Jerusalem for sacrifice to be offered for the sins of the dead. It is, therefore, a holy and wholesome thought to pray for the dead, that they may be loosed from sins' (2 Mach. xii. 43, 46). That the Church has at all times prayed for the dead, and that the Apostles themselves ordained to remember them at the Holy Sacrifice of the Mass, is testified by the most ancient Fathers of the Church. (All Souls' Day.)
 

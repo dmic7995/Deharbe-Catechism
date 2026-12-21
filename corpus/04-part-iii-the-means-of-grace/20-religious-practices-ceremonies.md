@@ -81,9 +81,7 @@ We meet with examples of such Public Supplications and Processions as early as t
 
 **Answer:** When they are made according to the intentions of the Church, they are certainly much to be commended ; nay,
 
-CATECHISM OF THE CATHOLIC EELIGtON 329
-
-they are even confirmed by the example of tiie faints, and by the Indulgences of the Church.
+CATECHISM OF THE CATHOLIC EELIGtON 329 they are even confirmed by the example of tiie faints, and by the Indulgences of the Church.
 
 It is true that God is, and hears us, everywhere ; aevertheless, He may be more disposed to hear us in certain places, as well as at certain times. Moreover, in Places of Pilgrimage there are many things calculated to excite us to pray with greater fervor and confidence, and, therefore, with more chances of being heard. Should abuses intervene, not the Pilgrimages, but the Cbuses, should be condemned.
 
@@ -101,6 +99,4 @@ The Church wishes, 1. That we should not neglect for them the urgent duties of o
 
 Since Confraternities conduce much to holiness of life, when the rules — which, however, as such, do not bind under pain of any sin — are well kept, the Church has granted them ample Indulgences; yet all are free to apply or not for admittance into them.
 
-> *Application. Take part with great devotion in the liaUgious Practices and Ceremonies of the Church, and*
-
-never suffer yourself to be diverted from them either by the mockery or example of impious or thoughtless people.
+> *Application. Take part with great devotion in the liaUgious Practices and Ceremonies of the Church, and never suffer yourself to be diverted from them either by the mockery or example of impious or thoughtless people.*

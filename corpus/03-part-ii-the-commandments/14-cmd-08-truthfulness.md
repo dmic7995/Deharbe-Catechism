@@ -3,7 +3,7 @@
 - **Section ID:** `P2-C2-08`
 - **Group:** Part II — The Commandments
 - **Pages (6th American Ed., 1924):** 207–211
-- **Questions:** 16 | **Words:** 1358
+- **Questions:** 16 | **Words:** 1346
 
 ---
 
@@ -21,9 +21,7 @@
 
 ### 3. What other sins are forbidden by the Eighth Commandment?
 
-**Answer:** 1. Lies and hypocrisy; 2. Detraction and calumny or slander; 3. False suspicion and rash judgment; and, in
-
-general, all sins by which the honor or character of our neighbor is injured.
+**Answer:** 1. Lies and hypocrisy; 2. Detraction and calumny or slander; 3. False suspicion and rash judgment; and, in general, all sins by which the honor or character of our neighbor is injured.
 
 ### 4. What is meant by a lie?
 
@@ -49,9 +47,7 @@ general, all sins by which the honor or character of our neighbor is injured.
 
 When it is for the good of the guilty person ; or 2. When it is necessary for preventing a greater evil.
 
-9. What is to be observed in making such revelation? 1. The revelation must proceed from a pure motive
-
-of charity, and be made to such only as are able to remedy the evil; 2. The fault is not to be exaggerated, nor is what is uncertain to be represented as certain.
+9. What is to be observed in making such revelation? 1. The revelation must proceed from a pure motive of charity, and be made to such only as are able to remedy the evil; 2. The fault is not to be exaggerated, nor is what is uncertain to be represented as certain.
 
 ### 10. How do we sin by calumny or slander?
 
@@ -83,9 +79,7 @@ A most injurious and detestable sin is iale-hearing or whispering— i.e., when 
 
 ### 15. When do we sin by false suspicion and rash judgment?
 
-**Answer:** 210 CATECHISM OF THE CATHOLIC EELIGION
-
-We sin, 1. By false suspicion, when, without sufficient reason, we deliberately surmise evil of our neighbor; and 2. By rash judgment, when, without sufficient reason, we believe the evil to be true and certain.
+**Answer:** We sin, 1. By false suspicion, when, without sufficient reason, we deliberately surmise evil of our neighbor; and 2. By rash judgment, when, without sufficient reason, we believe the evil to be true and certain.
 
 'Judge not, that you may not be judged. . . . Why seest thou the mote that is in thy brother's eye, and seest not the beam that is in thine own eye?' (Matt. vii. 1, 3).
 
@@ -107,9 +101,7 @@ We are commanded, 1. To speak the truth in all things ; 2. To be solicitous for 
 
 ### 19. How may we best guard against the sins of the tongue?
 
-**Answer:** CATECHISM OF THE CATHOLIC EELIGION 211
-
-1. By not talking inconsiderately, and by bearing in mind that we have to give an account of every idle word we speak (Matt, xii. 36) ; and 2. By keeping our heart free from ambition, envy, hatred, vengeance, etc.
+**Answer:** 1. By not talking inconsiderately, and by bearing in mind that we have to give an account of every idle word we speak (Matt, xii. 36) ; and 2. By keeping our heart free from ambition, envy, hatred, vengeance, etc.
 
 1. ' He that keepeth his mouth, keepeth his soul ; but he that hath no guard on his speech, shall meet with evils' (Prov. xiii. 3). 2. 'O generation of vipers, how can you speak good things, whereas you are evil? for out of the abundance of the heart the mouth speaketh' (Matt, xii. 34).
 

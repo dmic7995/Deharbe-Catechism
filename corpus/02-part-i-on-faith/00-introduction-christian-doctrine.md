@@ -59,9 +59,7 @@ CATECHISM OF THE CATHOLIC KELIGION 71
 
 Or, in other words: We must have Religion; for Religion (from religare) is the lively union of man with God. which
 
-72 CATECHISM OF THE CATHOLIC KELIGION
-
-springs from faith, charity, and grace, and is confirmed by the faithful observance of the Divine Commandments.
+72 CATECHISM OF THE CATHOLIC KELIGION springs from faith, charity, and grace, and is confirmed by the faithful observance of the Divine Commandments.
 
 ### 10. Why must we, in order to be saved, believe, keep the Commandments, and make use of the means of grace?
 

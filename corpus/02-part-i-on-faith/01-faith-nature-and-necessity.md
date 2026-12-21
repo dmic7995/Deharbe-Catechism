@@ -3,7 +3,7 @@
 - **Section ID:** `P1-C1-S1`
 - **Group:** Part I — On Faith
 - **Pages (6th American Ed., 1924):** 73–75
-- **Questions:** 8 | **Words:** 646
+- **Questions:** 8 | **Words:** 644
 
 ---
 
@@ -30,8 +30,6 @@ FAITH.
 ### 3. Why must grace not only enlighten our understanding, but also move our will?
 
 **Answer:** Because a good will also belongs to faith ; for no one can believe but he who is willing to believe.
-
-73 "
 
 Therefore faith is also rewarded by God, and unbelief punished. *He that believeth, and is baptized, shall be saved; but he that believeth not shall be condemned' (Mark xvi. 16).
 

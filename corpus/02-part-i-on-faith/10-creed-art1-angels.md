@@ -65,8 +65,6 @@ We must venerate them with great devotion, be thank*' ful to them, and readily f
 
 **Answer:** We must fight against them full of faith and confidence, making use at the same time of the arms of prayer, and availing ourselves of the blessings sanctioned by the Church ; and we must firmly resist all temptationsto evil.
 
-'For our wrestling is not [only] against flesh and blood; but against the spirits of wickedness in the high places, t. e,, in theair' (Eph. vi. 12). 'In all things taking the shield of faith, wherewith you may be able to extinguish all the fiery darts of the most wicked one' (Eph. vi. 16). 'Resist the devil, and h9
-
-will fly from you' (James iv. 7). — Example: Tobias and Sara (Tob. vi. 16-19, and viii. 4-10).
+'For our wrestling is not [only] against flesh and blood; but against the spirits of wickedness in the high places, t. e,, in theair' (Eph. vi. 12). 'In all things taking the shield of faith, wherewith you may be able to extinguish all the fiery darts of the most wicked one' (Eph. vi. 16). 'Resist the devil, and h9 will fly from you' (James iv. 7). — Example: Tobias and Sara (Tob. vi. 16-19, and viii. 4-10).
 
 > *Application. Beware of being like the evil spirits by sinning, or of being even their accomplice in seducing others to sin. Imitate the good Angels; be innocent, docile, pious, devout, and always ready to promote the welfare of your neighbor. Daily venerate your Guardian Angel, and recommend yourself to him in all dangers of soul and body. (Feast of the Holy Guardian Angels.)*

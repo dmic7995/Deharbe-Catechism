@@ -3,7 +3,7 @@
 - **Section ID:** `P3-C2-04C`
 - **Group:** Part III — The Means of Grace
 - **Pages (6th American Ed., 1924):** 288–295
-- **Questions:** 33 | **Words:** 2091
+- **Questions:** 33 | **Words:** 2078
 
 ---
 
@@ -25,13 +25,9 @@
 
 **Answer:** We must declare it as well as we are able, and say, for instance: I have committed this sin about .... times a day, week, or month.
 
-52. What sort of circumstances must we confess? We must, 1. Especially confess such circumstances
+52. What sort of circumstances must we confess? We must, 1. Especially confess such circumstances as change the nature, or aggravate the guilt, of our sins ; and 2. Mention in general everything by which the Confessor may be enabled to judge rightly of the state of our conscience, and to put us on our guard against relapsing into sin.
 
-as change the nature, or aggravate the guilt, of our sins ; and 2. Mention in general everything by which the Confessor may be enabled to judge rightly of the state of our conscience, and to put us on our guard against relapsing into sin.
-
-1. Should a person have stolen Church property, wished his parents dead, coveted his neighbor's ivife, injured some one by telling a lie, etc., it would not be sufficient for him to confess merely that he has stolen, wished some persons dead, had an evil desire, told a lie. 2. Therefore, we must also declare
-
-irhether we have injured our neighbors much or little, knowingly or unknowingly; whether the occasion of sin still continues; whether we have often before confessed the evil habit, and never corrected it.
+1. Should a person have stolen Church property, wished his parents dead, coveted his neighbor's ivife, injured some one by telling a lie, etc., it would not be sufficient for him to confess merely that he has stolen, wished some persons dead, had an evil desire, told a lie. 2. Therefore, we must also declare irhether we have injured our neighbors much or little, knowingly or unknowingly; whether the occasion of sin still continues; whether we have often before confessed the evil habit, and never corrected it.
 
 ### 53. What is to be observed in the declaration of the circumstances?
 
@@ -87,9 +83,7 @@ As the Confessor is bound to suffer even martyrdom rather than reveal anything h
 
 **Answer:** Having made the sign of the Cross, I say : ' I, a poor and miserable sinner, accuse myself to God, the Almighty, and to you, my Father, in His stead, that since
 
-CATECHISM OF THE CATHOLIC KELIGION 291
-
-my last Confession, which was ... I have committed the following sins/ (Here I confess my sins.)
+CATECHISM OF THE CATHOLIC KELIGION 291 my last Confession, which was ... I have committed the following sins/ (Here I confess my sins.)
 
 Or in the following manner :
 
@@ -106,8 +100,6 @@ Or I conclude by saying : ' For these, and all my other sins which I cannot at p
 **Answer:** We should listen with attention to the instruction which the Confessor may think proper to give, and to the Penance he enjoins ; and when he asks us questions, we should answer them with sincerity and humility.
 
 Take care not to leave the Confessional before the Priest has given you notice, by saying, for instance: ''Go in peace'; or, * May God Almighty bless you ! ' or something similar.
-
-292 CATECHISM OF THE CATHOLIC EELIGION
 
 ### 67. What are we to do if we should not receive Absolution?
 
@@ -129,9 +121,7 @@ Take care not to leave the Confessional before the Priest has given you notice, 
 
 **Answer:** With the sin God always remits the eternal punishment, but He does not always remit the temporal punishment due for it; therefore the Prophet Nathan said to David : ^ The Lord hath taken away thy sin ; nevertheless, the child that is born to thee shall surely die ' (2 Kings xii. 13, 14).
 
-71. What is the temporal punishment due to our sins? It is that punishment which we have to suifer either
-
-here on earth, or in Purgatory.
+71. What is the temporal punishment due to our sins? It is that punishment which we have to suifer either here on earth, or in Purgatory.
 
 ### 72. Why does God not always remit the temporal pun* ishment together with the eternal?
 
@@ -163,11 +153,7 @@ here on earth, or in Purgatory.
 
 ### 78. Should we perform that Penance only which the Confessor lays upon us?
 
-**Answer:** We should also endeavor to satisfy the Divine Justice
-
-294 CATECHISM OF THE CATHOLIC EELIGION
-
-by other voluntary penitential works, and by patience in our sufferings.
+**Answer:** We should also endeavor to satisfy the Divine Justice by other voluntary penitential works, and by patience in our sufferings.
 
 ### 79. What shall we have to expect, if we neglect to make due satisfaction to the Divine Justice?
 
@@ -193,6 +179,4 @@ by other voluntary penitential works, and by patience in our sufferings.
 
 **Answer:** We should, 1. Strictly follow the instructions and directions of our Confessor; 2. Carefully avoid the occasions of sin ; 3. Daily examine our conscience ; 4. Be assiduous in praying, in hearing the word of God, and receiving the Sacraments of Penance and of the Holy Eucharist; and 5. We should often meditate on the Four Last Things of man.
 
-> *Application. When you have sinned, go to Confes-*
-
-sion without delay, but never without a diligent Examination of Conscience, a true Contrition, a firm Resolution of Amendment, and a sincere declaration of your sins; that the Sacrament of Penance, so replete with grace, may not become for you a source of eternal perdition.
+> *Application. When you have sinned, go to Confession without delay, but never without a diligent Examination of Conscience, a true Contrition, a firm Resolution of Amendment, and a sincere declaration of your sins; that the Sacrament of Penance, so replete with grace, may not become for you a source of eternal perdition.*

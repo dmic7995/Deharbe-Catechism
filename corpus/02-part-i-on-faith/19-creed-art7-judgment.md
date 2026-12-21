@@ -73,9 +73,7 @@ Either to Heaven, or to Hell, or to Purgatory.
 
 **Answer:** 1. Such souls as have departed this life, not in mortal,
 
-128 CATECHISM OF THE CATHOLIC KELIGION
-
-but in venial sin; and 2. Such also as have died without any sin, but have still to suffer the punishment deserved for their past sins.
+128 CATECHISM OF THE CATHOLIC KELIGION but in venial sin; and 2. Such also as have died without any sin, but have still to suffer the punishment deserved for their past sins.
 
 ### 12. Will there still be a Purgatory after the general judgment?
 

@@ -3,7 +3,7 @@
 - **Section ID:** `P3-C2-06`
 - **Group:** Part III — The Means of Grace
 - **Pages (6th American Ed., 1924):** 301–304
-- **Questions:** 12 | **Words:** 1244
+- **Questions:** 12 | **Words:** 1238
 
 ---
 
@@ -25,9 +25,7 @@ As no one can be made a Priest except by the Sacrament of Holy Orders, which can
 
 **Answer:** No; they cannot confer spiritual powers on others, because they have none themselves.
 
-Hence the Council of Trent decrees (Sess. XXIII, ch. 4) Hhat all those who, being only called and instituted by the people, or by the civil power and magistrate, ascend to the exercise of these ministrations, and those who of their own rashness assume
-
-them to themselves, are not to be looked upon as ministers of the Church, but as thieves mid robbers, ivho have not entered by the door' (John x. 1, 8).
+Hence the Council of Trent decrees (Sess. XXIII, ch. 4) Hhat all those who, being only called and instituted by the people, or by the civil power and magistrate, ascend to the exercise of these ministrations, and those who of their own rashness assume them to themselves, are not to be looked upon as ministers of the Church, but as thieves mid robbers, ivho have not entered by the door' (John x. 1, 8).
 
 ### 11. Can a Priest be deprived of his Ordination?
 
@@ -71,11 +69,7 @@ Matrimony.
 
 ### 3. How did Christ restore Matrimony to its original institution?
 
-**Answer:** He ordained that Marriage should again, as it was from the beginning, subsist between one man and one
-
-CATECHISM OF THE CATHOLIC EELIGION 305
-
-woman only, and that unto the death of either of them ; and He proposed, therefore, His spiritual union with the Church as an example to married people (Ephes. v.).
+**Answer:** He ordained that Marriage should again, as it was from the beginning, subsist between one man and one woman only, and that unto the death of either of them ; and He proposed, therefore, His spiritual union with the Church as an example to married people (Ephes. v.).
 
 'Moses, by reason of the hardness of your heart, permitted you to put away your wives; but from the beginning it was not so. And I say to you, that whosoever shall put away his wife, and shall marry another, committeth adultery ; and he that shall marry her that is put away committeth adultery' (Matt. xix. 8, 9, and Luke xvl 18; Mark x. 11, 12).
 

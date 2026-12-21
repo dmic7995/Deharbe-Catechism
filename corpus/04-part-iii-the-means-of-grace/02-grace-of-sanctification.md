@@ -3,7 +3,7 @@
 - **Section ID:** `P3-C1-S2`
 - **Group:** Part III — The Means of Grace
 - **Pages (6th American Ed., 1924):** 244–249
-- **Questions:** 22 | **Words:** 1292
+- **Questions:** 22 | **Words:** 1286
 
 ---
 
@@ -13,9 +13,7 @@
 
 **Answer:** Sanctifying Grace is a gratuitous supernatural gift.
 
-OATECHISM OF THE CATHOLIC EELIGION 245
-
-which the Holy Ghost communicates to our souls, and by which from sinners we are made just, children of God, and heirs of Heaven.
+OATECHISM OF THE CATHOLIC EELIGION 245 which the Holy Ghost communicates to our souls, and by which from sinners we are made just, children of God, and heirs of Heaven.
 
 Together with sanctifying grace ' the charity of God is poured forth in our hearts by the Holy Ghost, who is given to us' (Eom. V. 5). With it God enters into our hearts, according to the words of Jesus: 'If any one love me, my Father will love him, and we will come to him, and will make our abode with him' (John xiv. 23). Through it we are born again children of God, and our soul receives supernatural life : ' Behold what manner of charity the Father hath bestowed upon us, that we should be called, and should be the sons of God' (1 John iii, 1).
 
@@ -41,9 +39,7 @@ Together with sanctifying grace ' the charity of God is poured forth in our hear
 
 ### 15. What must the sinner do on his part, in order tc attain to justification?
 
-**Answer:** 246 CATECHISM OF THE CATHOLIC EELIGION
-
-He must, with the assistance of grace, voluntarily turn to God, and believe all that God "has revealed, especially that we are justified by Jesus Christ.
+**Answer:** He must, with the assistance of grace, voluntarily turn to God, and believe all that God "has revealed, especially that we are justified by Jesus Christ.
 
 1 6. What effect has this belief on the sinner?
 
@@ -107,9 +103,7 @@ CATECHISM OF THE CATHOLIC KELIGION 247
 
 * Whosoever shall give to drink to one of these little ones a
 
-2^8 CATECHISM OF THE CATHOLIC RELIGION
-
-cup of cold water only in the name of a disciple, amen I say to you, he shall not lose his reward' (Matt. x. 42). — Example of the Poor Widow (Mark xii. 41-44).
+2^8 CATECHISM OF THE CATHOLIC RELIGION cup of cold water only in the name of a disciple, amen I say to you, he shall not lose his reward' (Matt. x. 42). — Example of the Poor Widow (Mark xii. 41-44).
 
 ### 28. What is a good intention?
 

@@ -1,0 +1,704 @@
+[
+  {
+    "id": "FM-01",
+    "group": "Front Matter",
+    "title": "Preface to the Sixth American Edition",
+    "pages": "iii–iv",
+    "grade": "restructure",
+    "flag_count": 13,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "FM-02",
+    "group": "Front Matter",
+    "title": "The Teaching of the Catechism",
+    "pages": "iv–viii",
+    "grade": "minor",
+    "flag_count": 1,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "FM-03",
+    "group": "Front Matter",
+    "title": "Explanation of Abbreviations and Marks",
+    "pages": "1–2",
+    "grade": "restructure",
+    "flag_count": 13,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "H-00",
+    "group": "History of Revealed Religion",
+    "title": "Introduction: Religion & Divine Revelation",
+    "pages": "3–6",
+    "grade": "restructure",
+    "flag_count": 7,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "H-01",
+    "group": "History of Revealed Religion",
+    "title": "I.1 Before Christ: From Adam to Moses",
+    "pages": "7–11",
+    "grade": "minor",
+    "flag_count": 3,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "H-02",
+    "group": "History of Revealed Religion",
+    "title": "I.2 Before Christ: From Moses to Christ",
+    "pages": "11–18",
+    "grade": "restructure",
+    "flag_count": 5,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "H-03",
+    "group": "History of Revealed Religion",
+    "title": "II. History of Christ",
+    "pages": "18–25",
+    "grade": "restructure",
+    "flag_count": 6,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "H-04",
+    "group": "History of Revealed Religion",
+    "title": "III.1 The Church: Ascension to Constantine",
+    "pages": "25–30",
+    "grade": "restructure",
+    "flag_count": 4,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "H-05",
+    "group": "History of Revealed Religion",
+    "title": "III.2 The Church: Constantine to Protestantism",
+    "pages": "30–42",
+    "grade": "restructure",
+    "flag_count": 12,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "H-06",
+    "group": "History of Revealed Religion",
+    "title": "III.3 The Church: Protestantism to the Present",
+    "pages": "42–57",
+    "grade": "restructure",
+    "flag_count": 17,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "H-07",
+    "group": "History of Revealed Religion",
+    "title": "Concluding Remarks on Revealed Religion",
+    "pages": "57–62",
+    "grade": "restructure",
+    "flag_count": 26,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "H-08",
+    "group": "History of Revealed Religion",
+    "title": "Chronological Succession of the Popes",
+    "pages": "63–69",
+    "grade": "restructure",
+    "flag_count": 471,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P1-00",
+    "group": "Part I — On Faith",
+    "title": "Introduction to Christian Doctrine",
+    "pages": "70–72",
+    "grade": "restructure",
+    "flag_count": 7,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P1-C1-S1",
+    "group": "Part I — On Faith",
+    "title": "Ch. I §1: Nature and Necessity of Faith",
+    "pages": "73–75",
+    "grade": "minor",
+    "flag_count": 1,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P1-C1-S2",
+    "group": "Part I — On Faith",
+    "title": "Ch. I §2: Object and Rule of Faith",
+    "pages": "75–77",
+    "grade": "restructure",
+    "flag_count": 4,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P1-C1-S6",
+    "group": "Part I — On Faith",
+    "title": "Ch. I §6: Qualities of Faith",
+    "pages": "82–84",
+    "grade": "minor",
+    "flag_count": 3,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P1-C2-A1-S1",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. I §1: God and His Attributes",
+    "pages": "85–91",
+    "grade": "restructure",
+    "flag_count": 8,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P1-C2-A1-S3",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. I §3: Creation and Government of the World",
+    "pages": "94–97",
+    "grade": "restructure",
+    "flag_count": 4,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P1-C2-A1-S4",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. I §4: The Angels",
+    "pages": "98–100",
+    "grade": "minor",
+    "flag_count": 3,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P1-C2-A1-S5",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. I §5: Man and His Fall",
+    "pages": "100–105",
+    "grade": "minor",
+    "flag_count": 3,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P1-C2-A2-S0",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. II: Jesus Christ, His Only Son",
+    "pages": "105–107",
+    "grade": "restructure",
+    "flag_count": 5,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P1-C2-A2-S1",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. II §1: Jesus Christ the Promised Messias",
+    "pages": "107–111",
+    "grade": "minor",
+    "flag_count": 3,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P1-C2-A2-S2",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. II §2: Jesus Christ, True God",
+    "pages": "111–115",
+    "grade": "restructure",
+    "flag_count": 4,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P1-C2-A3",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. III: Conceived by the Holy Ghost, Born of the Virgin Mary",
+    "pages": "115–118",
+    "grade": "restructure",
+    "flag_count": 5,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P1-C2-A4",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. IV: Suffered under Pontius Pilate",
+    "pages": "118–121",
+    "grade": "minor",
+    "flag_count": 2,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P1-C2-A5",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. V: Descended into Hell; Rose Again",
+    "pages": "121–124",
+    "grade": "minor",
+    "flag_count": 3,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P1-C2-A6",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. VI: Ascended into Heaven",
+    "pages": "124–125",
+    "grade": "minor",
+    "flag_count": 2,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P1-C2-A7",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. VII: From Thence He Shall Come to Judge",
+    "pages": "125–128",
+    "grade": "restructure",
+    "flag_count": 6,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P1-C2-A8",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. VIII: I Believe in the Holy Ghost",
+    "pages": "128–131",
+    "grade": "minor",
+    "flag_count": 3,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P1-C2-A9-S1",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. IX §1: The Church & Her Government",
+    "pages": "131–138",
+    "grade": "restructure",
+    "flag_count": 4,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P1-C2-A9-S2",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. IX §2: The Marks of the Church",
+    "pages": "138–142",
+    "grade": "restructure",
+    "flag_count": 8,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P1-C2-A9-S3",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. IX §3: End and Qualities of the Church",
+    "pages": "142–148",
+    "grade": "minor",
+    "flag_count": 3,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P1-C2-A9-S4",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. IX §4: Salvation in the True Church Alone",
+    "pages": "148–150",
+    "grade": "minor",
+    "flag_count": 2,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P1-C2-A9-S5",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. IX §5: The Communion of Saints",
+    "pages": "150–152",
+    "grade": "minor",
+    "flag_count": 1,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P1-C2-A10",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. X: The Forgiveness of Sins",
+    "pages": "152–153",
+    "grade": "minor",
+    "flag_count": 2,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P1-C2-A11",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. XI: The Resurrection of the Body",
+    "pages": "153–156",
+    "grade": "minor",
+    "flag_count": 3,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P1-C2-A12",
+    "group": "Part I — On Faith",
+    "title": "Creed Art. XII: Life Everlasting",
+    "pages": "156–160",
+    "grade": "minor",
+    "flag_count": 1,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P2-C1-S0",
+    "group": "Part II — The Commandments",
+    "title": "Ch. I: The Commandments in General & Charity",
+    "pages": "161–162",
+    "grade": "minor",
+    "flag_count": 1,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P2-C1-S2",
+    "group": "Part II — The Commandments",
+    "title": "Ch. I §2: The Love of Our Neighbor",
+    "pages": "164–169",
+    "grade": "minor",
+    "flag_count": 3,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P2-C1-S3",
+    "group": "Part II — The Commandments",
+    "title": "Ch. I §3: Christian Self-Love",
+    "pages": "169–171",
+    "grade": "minor",
+    "flag_count": 3,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P2-C2-00",
+    "group": "Part II — The Commandments",
+    "title": "Ch. II: The Ten Commandments in General",
+    "pages": "171–172",
+    "grade": "minor",
+    "flag_count": 2,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P2-C2-01A",
+    "group": "Part II — The Commandments",
+    "title": "1st Commandment §1: Honor and Worship of God",
+    "pages": "172–177",
+    "grade": "minor",
+    "flag_count": 2,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P2-C2-01B",
+    "group": "Part II — The Commandments",
+    "title": "1st Commandment §2: Veneration & Invocation of Saints",
+    "pages": "177–182",
+    "grade": "restructure",
+    "flag_count": 4,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P2-C2-02",
+    "group": "Part II — The Commandments",
+    "title": "2nd Commandment: Holy Name of God",
+    "pages": "182–186",
+    "grade": "restructure",
+    "flag_count": 4,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P2-C2-03",
+    "group": "Part II — The Commandments",
+    "title": "3rd Commandment: Keep Holy the Sabbath Day",
+    "pages": "186–189",
+    "grade": "minor",
+    "flag_count": 1,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P2-C2-04",
+    "group": "Part II — The Commandments",
+    "title": "4th Commandment: Honor Father and Mother",
+    "pages": "189–197",
+    "grade": "restructure",
+    "flag_count": 4,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P2-C2-07",
+    "group": "Part II — The Commandments",
+    "title": "7th Commandment: Justice & Property",
+    "pages": "204–207",
+    "grade": "minor",
+    "flag_count": 2,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P2-C2-08",
+    "group": "Part II — The Commandments",
+    "title": "8th Commandment: Truthfulness & Reputation",
+    "pages": "207–211",
+    "grade": "minor",
+    "flag_count": 2,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P2-C2-10",
+    "group": "Part II — The Commandments",
+    "title": "10th Commandment: Coveting Neighbor's Goods",
+    "pages": "211–212",
+    "grade": "minor",
+    "flag_count": 2,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P2-C3-00",
+    "group": "Part II — The Commandments",
+    "title": "Ch. III: The Six Commandments of the Church",
+    "pages": "212–213",
+    "grade": "minor",
+    "flag_count": 1,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P2-C3-01",
+    "group": "Part II — The Commandments",
+    "title": "Church 1st Commandment: Sundays & Holydays",
+    "pages": "213–217",
+    "grade": "minor",
+    "flag_count": 3,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P2-C3-02",
+    "group": "Part II — The Commandments",
+    "title": "Church 2nd Commandment: Fasting & Abstinence",
+    "pages": "217–221",
+    "grade": "minor",
+    "flag_count": 2,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P2-C3-03",
+    "group": "Part II — The Commandments",
+    "title": "Church 3rd–6th Commandments: Confession, Easter Duty, Support & Marriage",
+    "pages": "221–223",
+    "grade": "minor",
+    "flag_count": 2,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P2-C4-S1",
+    "group": "Part II — The Commandments",
+    "title": "Ch. IV §1: Sin in General",
+    "pages": "223–226",
+    "grade": "minor",
+    "flag_count": 3,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P2-C4-S2",
+    "group": "Part II — The Commandments",
+    "title": "Ch. IV §2: Different Kinds of Sin (Mortal & Venial)",
+    "pages": "226–229",
+    "grade": "minor",
+    "flag_count": 2,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P2-C5-S1",
+    "group": "Part II — The Commandments",
+    "title": "Ch. V §1: Virtue (Theological & Cardinal)",
+    "pages": "231–236",
+    "grade": "restructure",
+    "flag_count": 8,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P2-C5-S2",
+    "group": "Part II — The Commandments",
+    "title": "Ch. V §2: Christian Perfection",
+    "pages": "236–241",
+    "grade": "restructure",
+    "flag_count": 10,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P3-C1-S1",
+    "group": "Part III — The Means of Grace",
+    "title": "Ch. I §1: Grace in General & Actual Grace",
+    "pages": "242–244",
+    "grade": "minor",
+    "flag_count": 2,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P3-C1-S2",
+    "group": "Part III — The Means of Grace",
+    "title": "Ch. I §2: Sanctifying Grace & Justification",
+    "pages": "244–249",
+    "grade": "restructure",
+    "flag_count": 6,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P3-C2-00",
+    "group": "Part III — The Means of Grace",
+    "title": "Ch. II: The Sacraments in General",
+    "pages": "249–252",
+    "grade": "minor",
+    "flag_count": 2,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P3-C2-01",
+    "group": "Part III — The Means of Grace",
+    "title": "Sacrament I: Baptism",
+    "pages": "252–257",
+    "grade": "restructure",
+    "flag_count": 4,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P3-C2-02",
+    "group": "Part III — The Means of Grace",
+    "title": "Sacrament II: Confirmation",
+    "pages": "257–261",
+    "grade": "restructure",
+    "flag_count": 4,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P3-C2-03A",
+    "group": "Part III — The Means of Grace",
+    "title": "Sacrament III §1: Real Presence in the Eucharist",
+    "pages": "261–265",
+    "grade": "restructure",
+    "flag_count": 7,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P3-C2-03B",
+    "group": "Part III — The Means of Grace",
+    "title": "Sacrament III §2: The Holy Sacrifice of the Mass",
+    "pages": "265–272",
+    "grade": "restructure",
+    "flag_count": 8,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P3-C2-03C",
+    "group": "Part III — The Means of Grace",
+    "title": "Sacrament III §3: Holy Communion",
+    "pages": "272–279",
+    "grade": "restructure",
+    "flag_count": 15,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P3-C2-04A",
+    "group": "Part III — The Means of Grace",
+    "title": "Sacrament IV §1: Penance & Examination of Conscience",
+    "pages": "279–283",
+    "grade": "restructure",
+    "flag_count": 7,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P3-C2-04B",
+    "group": "Part III — The Means of Grace",
+    "title": "Sacrament IV §2–3: Contrition & Resolution of Amendment",
+    "pages": "283–288",
+    "grade": "restructure",
+    "flag_count": 5,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P3-C2-04C",
+    "group": "Part III — The Means of Grace",
+    "title": "Sacrament IV §4–5: Confession & Satisfaction",
+    "pages": "288–295",
+    "grade": "restructure",
+    "flag_count": 8,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P3-C2-04D",
+    "group": "Part III — The Means of Grace",
+    "title": "Sacrament IV §6: Indulgences",
+    "pages": "295–298",
+    "grade": "restructure",
+    "flag_count": 8,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P3-C2-05",
+    "group": "Part III — The Means of Grace",
+    "title": "Sacrament V: Extreme Unction",
+    "pages": "298–301",
+    "grade": "restructure",
+    "flag_count": 16,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P3-C2-06",
+    "group": "Part III — The Means of Grace",
+    "title": "Sacrament VI: Holy Orders",
+    "pages": "301–304",
+    "grade": "minor",
+    "flag_count": 3,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P3-C2-07",
+    "group": "Part III — The Means of Grace",
+    "title": "Sacrament VII: Matrimony",
+    "pages": "304–311",
+    "grade": "restructure",
+    "flag_count": 11,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P3-C3-S1",
+    "group": "Part III — The Means of Grace",
+    "title": "Ch. III §1–2: Prayer in General & Meditation",
+    "pages": "311–315",
+    "grade": "restructure",
+    "flag_count": 10,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P3-C3-S3",
+    "group": "Part III — The Means of Grace",
+    "title": "Ch. III §3: The Lord's Prayer",
+    "pages": "315–319",
+    "grade": "restructure",
+    "flag_count": 12,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P3-C3-S4",
+    "group": "Part III — The Means of Grace",
+    "title": "Ch. III §4: The Angelical Salutation (Hail Mary)",
+    "pages": "319–323",
+    "grade": "restructure",
+    "flag_count": 6,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P3-C4",
+    "group": "Part III — The Means of Grace",
+    "title": "Ch. IV: Sacramentals",
+    "pages": "323–326",
+    "grade": "restructure",
+    "flag_count": 10,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "P3-C5",
+    "group": "Part III — The Means of Grace",
+    "title": "Ch. V: Religious Practices and Ceremonies",
+    "pages": "326–329",
+    "grade": "restructure",
+    "flag_count": 8,
+    "status": "queued_after_einstein"
+  },
+  {
+    "id": "REC-01",
+    "group": "Recapitulation",
+    "title": "Recapitulation of Christian Doctrine",
+    "pages": "330",
+    "grade": "restructure",
+    "flag_count": 4,
+    "status": "queued_after_einstein"
+  }
+]

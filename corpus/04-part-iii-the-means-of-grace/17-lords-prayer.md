@@ -131,6 +131,4 @@ For our consolation and instruction, Christ Himself allowed the Devil to tempt H
 
 > *Application. Always say the Lord's Prayer with rev**
 
-CATECHISM OF THE CATHOLIC KELIGION 319
-
-erential attention, remembering that we Kdve received it from our Divine Redeemer Himself.
+CATECHISM OF THE CATHOLIC KELIGION 319 erential attention, remembering that we Kdve received it from our Divine Redeemer Himself.

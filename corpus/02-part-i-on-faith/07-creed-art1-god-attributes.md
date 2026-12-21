@@ -3,7 +3,7 @@
 - **Section ID:** `P1-C2-A1-S1`
 - **Group:** Part I — On Faith
 - **Pages (6th American Ed., 1924):** 85–91
-- **Questions:** 32 | **Words:** 2292
+- **Questions:** 32 | **Words:** 2286
 
 ---
 
@@ -139,11 +139,7 @@ Conscience has not been made by man. Its action is often so painful that man wou
 
 **Answer:** Perfect retribution will not be made until the soul is in the other world ;^ there is, however, even in this life, no true happiness for the wicked,^ and no true unhappiness for the just.^
 
-^Parable of the cockle and the wheat (Matt. xiii. 30) ; of the
-
-90 CATECHISM OF THE CATHOLIC EELIGION
-
-rich man and Lazarus (Luke xvi.). -'We wearied ourselves in the way of iniquity and destruction, and have walked through hard ways' (Wisd. v. 7). — Examples: Cain, Absalom, Achab, Antiochus. ^ ' The souls of the just are in the hand of God^ (Wisd. iii. 1). — Examples: Joseph, Tobias, Susanna, Daniel, St. Paul (2 Cor. vii. 4).
+^Parable of the cockle and the wheat (Matt. xiii. 30) ; of the rich man and Lazarus (Luke xvi.). -'We wearied ourselves in the way of iniquity and destruction, and have walked through hard ways' (Wisd. v. 7). — Examples: Cain, Absalom, Achab, Antiochus. ^ ' The souls of the just are in the hand of God^ (Wisd. iii. 1). — Examples: Joseph, Tobias, Susanna, Daniel, St. Paul (2 Cor. vii. 4).
 
 ### 24. To what should the remembrance of God's holiness and justness animate us?
 

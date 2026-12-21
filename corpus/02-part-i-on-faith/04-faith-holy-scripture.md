@@ -3,7 +3,7 @@
 - **Section ID:** `P1-C1-S4`
 - **Group:** Part I — On Faith
 - **Pages (6th American Ed., 1924):** 77–80
-- **Questions:** 10 | **Words:** 1061
+- **Questions:** 11 | **Words:** 1049
 
 ---
 
@@ -16,8 +16,6 @@ The truths revealed by God are contained in the Holy Scripture and tradition.
 ### 23. What is the Holy Scripture?
 
 **Answer:** The Holy Scripture is a collection of books which were written by the inspiration of the Holy Ghost, and acknowledged by the Church as the Word of God.
-
-78 CATECHISM OF THE CATHOLIC EELIGION
 
 * Prophecy came not by the will of man at any time; but the holy men of God spoke, inspired by the Holy Ghost' (2 Pet. i. 21).
 
@@ -43,8 +41,6 @@ The Prophetical BooJcs: Isaias; Jeremias; Baruch; Ezechiel; Daniel; Osee; Joel; 
 
 **Answer:** The New Testament contains the Revelations which we have recejyed through Jesus Christ and the Apostles.
 
-CATECHISM OF THE CATHOLIC EELIGION 79
-
 ### 28. Of what books does the New Testament consist?
 
 **Answer:** The New Testament consists, 1. Of the four Gospels according to St. Matthew, St. Mark, St. Luke, and St. John, which relate the history of Jesus; 2. Of the Acts of the Apostles, by St. Luke; 3. Of fourteen Epistles of St. Paul, and seven by other Apostles, which contain dogmatical and moral instructions; and 4. Of the Apocalypse, or the Revelation of St. John, which foretells the combats and victories of the Church.
@@ -67,11 +63,9 @@ The other Epistles are: One of St. James; two of St. Peter; thrfe€ of St. John
 
 ' What else gives rise to so many heresies, save that the Scripture, which, good in itself, is ill understood?' (St. Augustine.)
 
-32. Is it not, then, true that the Bible alone is the only Rule of Fai-li? Or, in other words: Is not every private
+### 32. Is it not, then, true that the Bible alone is the only Rule of Fai-li? Or, in other words: Is not every private individual to search the Bible, and nothing but the Bible, until he finds out what he has to believe?
 
-individual to search the Bible, and nothing but the Bible, until he finds out what he has to believe?
-
-No; for not the Bible alone, but the Bible and Tradition, hoth infallibly interpreted by the Church, are the right Kule of Faith.
+**Answer:** No; for not the Bible alone, but the Bible and Tradition, hoth infallibly interpreted by the Church, are the right Kule of Faith.
 
 1. If it were the will of our Saviour that we should arrive at the knowledge of the truths of salvation simply by reading and searching the Scripture, why is it written : * Faith cometh by hearing, and hearing by the [preaching of the] Word of Christ'? (Rom. x. 17.). And why, then, did not Christ Himself write? Why did He not commission His Apostles to write? Why did they write only after the lapse of a long space of time, and only upon special occasions? Why did they not all write? Why did He Himself 'give some Apostles, and some Prophets, and other some Evangelists, and other some Pastors and Doctors'? (1 Cor. xii., Eph, iv.). Why did He not command that every one, or at least every Christian, should learn to read? Why did God allow printing to be invented so late? etc.
 

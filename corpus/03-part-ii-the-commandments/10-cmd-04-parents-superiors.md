@@ -3,7 +3,7 @@
 - **Section ID:** `P2-C2-04`
 - **Group:** Part II — The Commandments
 - **Pages (6th American Ed., 1924):** 189–197
-- **Questions:** 23 | **Words:** 2637
+- **Questions:** 23 | **Words:** 2607
 
 ---
 
@@ -27,11 +27,7 @@ THE FOURTH COMMAXDMEXT OF GOD. 'Honor thy Father and thy Mother.'
 
 **Answer:** They should, 1. Be grateful to them, and wish them w^ell from their heart; 2. They should make them happy by their good conduct; 3. They should assist them in their necessities, and take care of them in tneir old age; and 4. They should bear with their faults and weaknesses.
 
-'With thy whole heart honor thy father, and forget not the
-
-190 CATECHISM OF THE CATHOLIC EELIGION
-
-groanings of thy mother. Renr.ember that thou hadst not beeki born but tnyough them, and make a return to them as they have done for thee' (Ecelus. vii. 28-3d). Example of Jesus, who, when dying on the cross, still provided for His Mother.
+'With thy whole heart honor thy father, and forget not the groanings of thy mother. Renr.ember that thou hadst not beeki born but tnyough them, and make a return to them as they have done for thee' (Ecelus. vii. 28-3d). Example of Jesus, who, when dying on the cross, still provided for His Mother.
 
 ### 5. How should children obey their parents?
 
@@ -53,9 +49,7 @@ groanings of thy mother. Renr.ember that thou hadst not beeki born but tnyough t
 
 ### 8. When do children sin against the love they owe tc their parents?
 
-**Answer:** They sin against the love they owe to their parents, 1. When they wish or do them evil; 2. When, by their
-
-bad behavior, they give them trouble, and bring disgrace upon them, or otherwise grieve them, or put them in a passion; 3. When they do not assist them in their need or old age; 4. When they do not bear with their failings; and 5. W^hen they do not pray for their parents, whether living or dead.
+**Answer:** They sin against the love they owe to their parents, 1. When they wish or do them evil; 2. When, by their bad behavior, they give them trouble, and bring disgrace upon them, or otherwise grieve them, or put them in a passion; 3. When they do not assist them in their need or old age; 4. When they do not bear with their failings; and 5. W^hen they do not pray for their parents, whether living or dead.
 
 * He that striketh his father or mother shall be put to death. He that curseth his father or mother shall die the death' (Exod. xxi. 15, 17). 'Son, support the old age of thy father, and grieve him not in his life; and if his understanding fail, have patience with him, and despise him not when thou art in thy strength; for the relieving of the father shall not be forgotten' (Ecclus. iii. 14, 15).
 
@@ -70,8 +64,6 @@ They sin against the obedience due to their parents, 1. When they obey them badl
 **Answer:** In this life they have to expect the curse of God, disgrace, and ignominy; and in the life to come, eternal damnation.
 
 * Cursed be he that honoreth not his father and mother, and all the people shall say: Amen' (Deut. xxvii. 16). 'Remember thy father and thy mother, lest God forget thee, and thou wish that thou hadst not been born, and curse the day of thy nativity' (Ecclus. xxiii. 18, 19). — Examples: Cham, Absalom, the Sons oi E«li the High-Priest.
-
-192 CATECHISM OF THE CATHOLIC EELIGION
 
 ### 11. What superiors, besides our parents, must we honor, love, and obey?
 
@@ -95,8 +87,6 @@ They sin against the obedience due to their parents, 1. When they obey them badl
 
 **Answer:** We are bound, 1. To honor and love them as the representatives of God, and our Spiritual Fathers; 2. To jgubmit to their ordinances; 3. To pray for them; and 4.
 
-CATECHISM OF THE CATHOLIC EELIGION 193
-
 To provide for their support in the manner established by law and custom.
 
 'With all thy soul fear the Lord, and reverence his priests* (Ecclus. vii. 31). 'Obey your prelates, and be subject to them; for they watch as being to render an account of your souls, that they may do this with joy, and not with grief; for this is not expedient for you' (Hebr, xiii. 17). 'The Lord ordained that they who preach the Gospel should live by the Gospel' (1 Cor. ix. 14; comp. Luke x. 7, and 1 Tim. v. 17, 18). — Example of the Christians, when Peter was in prison (Acts xii. ; comp. Gal. IV. 14, 15).
@@ -111,11 +101,7 @@ To provide for their support in the manner established by law and custom.
 
 **Answer:** We are bound, 1. To show to our Civil Rulers, ordained by God. respect, fidelity, and conscientious obedience, and to suffer anything rather than raise sedition against them; 2. To pay the taxes imposed by them; and 3. To assist them in their necessities and dangers; and even to sacrifice our property and life in defence of our country against its enemies.
 
-'Let every soul be subject to higher powers; for there is no
-
-194 CATECHISM OF THE CATHOLIC EELIGION
-
-power but from God, and those that are, are ordained of God, Therefore, he that resisteth the power, jesisteth the ordinance of God; and they that resist, purchase to themselves damnation. Wherefore be subject of necessity, not only for wrath, but also for conscience ' sake. Eender therefore to all men their dues: tribute to whom tribute is due; custom to whom custom; fear to whom fear; honor to whom honor' (Eom. xiii. 1-7). — Examples: Jesus and the first Christians. David towards Saul (1 Kings xxiv, 7).
+'Let every soul be subject to higher powers; for there is no power but from God, and those that are, are ordained of God, Therefore, he that resisteth the power, jesisteth the ordinance of God; and they that resist, purchase to themselves damnation. Wherefore be subject of necessity, not only for wrath, but also for conscience ' sake. Eender therefore to all men their dues: tribute to whom tribute is due; custom to whom custom; fear to whom fear; honor to whom honor' (Eom. xiii. 1-7). — Examples: Jesus and the first Christians. David towards Saul (1 Kings xxiv, 7).
 
 i8. How do we sin against our Civil Rulers?
 
@@ -159,9 +145,7 @@ Parents must not unreasonably interfere with their children's liberty in the cho
 
 ### 25. What are the duties of masters and mistresses towards their servants?
 
-**Answer:** 196 CATECHISM OF THE CATHOLIC EELIGION
-
-They should, 1. Not treat them, harshly, but kindly; 2. Give them their just wages and sufficient nourishment; 3. Urge them, by word and example, to fulfil their religious duties, and to do all that is right; and 4. Keep them from evil and all occasions of sin.
+**Answer:** They should, 1. Not treat them, harshly, but kindly; 2. Give them their just wages and sufficient nourishment; 3. Urge them, by word and example, to fulfil their religious duties, and to do all that is right; and 4. Keep them from evil and all occasions of sin.
 
 ^If thou have a faithful servant, let him be to thee as thy own soul: treat him as a brother' (Ecclus. xxxiii. 31). 'Masters, do to your servants that which is just and equal, knowing that you also have a Master in Heaven' (Coloss. iv. 1). 'But if any man have not care of his own, and especially of those of his house, he hath denied the faith, and is worse than an infidel' (1 Tim. V. 8).
 

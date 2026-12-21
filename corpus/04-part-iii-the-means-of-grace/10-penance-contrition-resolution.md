@@ -3,7 +3,7 @@
 - **Section ID:** `P3-C2-04B`
 - **Group:** Part III — The Means of Grace
 - **Pages (6th American Ed., 1924):** 283–288
-- **Questions:** 25 | **Words:** 1432
+- **Questions:** 25 | **Words:** 1413
 
 ---
 
@@ -19,11 +19,7 @@
 
 ### 25. How must Contrition be 'interior'?
 
-**Answer:** We must not grieve merely in words for our sins, but
-
-284 CATECHISM OF THE CATHOLIC EELIGION
-
-we must also detest them in our hearts as the greatest evil, and sincerely wish we had not committed them.
+**Answer:** We must not grieve merely in words for our sins, but we must also detest them in our hearts as the greatest evil, and sincerely wish we had not committed them.
 
 'Eend your hearts, and not your garnients' (Joel ii. 13). ' A sacrifice to God is an afflicted spirit ; a contrite and humbled heart, O God, Thou wilt not despise' (Ps. 1. 19).
 
@@ -71,11 +67,7 @@ Since Perfect Contrition proceeds from Perfect Love, in order to excite ourselve
 
 Perfect Contrition is, therefore, a sorrow for sin arising from the Perfect Love of God; Imperfect Contrition is, on the contrary, a sorrow for sin arising from any other motive which, though good and supernatural, is not perfect. In order to excite ourselves to Perfect Contrition, let us consider how much God deserves to be loved by us, on account of His infinite good-
 
-* See pn. 225 and 228, quest. 11-15, and page 131, quest. 14-
-
-286 CATECHISM OF THE CATHOLIC EELIGION
-
-ness — i.e., on account of that perfection which He, as the Sovereign Good, possesses; and how, nevertheless, we have despised and insulted Him, our most loveable Father; how we have expelled Him from our heart, and renounced His love and friendship for ever. In order to excite ourselves to Imperfect Contrition, let us consider how terrible are the pains of Hell or of Purgatory, which we have deserved; how beautiful Heaven, which we have lost ; how detestable sin, which nailed the Son of God to the Cross, has deprived our soul of grace, disfigured it, rendered it foul and execrable before God and His Angels, etc. ; and let us, therefore, repent of the offence given to God, and detest it more than any other evil in the world.
+* See pn. 225 and 228, quest. 11-15, and page 131, quest. 14ness — i.e., on account of that perfection which He, as the Sovereign Good, possesses; and how, nevertheless, we have despised and insulted Him, our most loveable Father; how we have expelled Him from our heart, and renounced His love and friendship for ever. In order to excite ourselves to Imperfect Contrition, let us consider how terrible are the pains of Hell or of Purgatory, which we have deserved; how beautiful Heaven, which we have lost ; how detestable sin, which nailed the Son of God to the Cross, has deprived our soul of grace, disfigured it, rendered it foul and execrable before God and His Angels, etc. ; and let us, therefore, repent of the offence given to God, and detest it more than any other evil in the world.
 
 ### 35. Must Contrition necessarily be perfect?
 
@@ -139,8 +131,6 @@ ness — i.e., on account of that perfection which He, as the Sovereign Good, po
 
 ### 47. How can we make an act of Imperfect and Perfect Contrition* '•■ogether with a Resolution of Amendment?
 
-**Answer:** 288 CATECHISM OF THE CATHOLIC EELIGION
-
-In this manner:
+**Answer:** In this manner:
 
 0 my God! I am heartily sorry for having offended Thee, and I detest all my sins, because I dread the loss of heaven and the pains of hell, but most of all because they offend Thee, my God, who art all-good and deserving of all my love. I firmly resolve, with the help of Thy grace, to confess my sins, to do penance, and to amend my life. Amen.

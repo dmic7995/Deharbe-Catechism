@@ -3,15 +3,13 @@
 - **Section ID:** `P2-C3-01`
 - **Group:** Part II — The Commandments
 - **Pages (6th American Ed., 1924):** 213–217
-- **Questions:** 10 | **Words:** 1220
+- **Questions:** 10 | **Words:** 1214
 
 ---
 
 ## THE FIRST COMMANDMENT OF THE CHURCH.
 
 I. What are we commanded by the First Commandment of the Church?
-
-214 CATECHISM OF THE CATHOLIC EELIGION
 
 By the First Commandment, we are commanded, in the first place, to keep holy the Sundays and the Holydays which the Church has instituted in honor of our Lord and of His Saints, by resting from servile work.
 
@@ -49,9 +47,7 @@ Besides the Sundays, the following festivals are Holydays of obligation in the U
 
 **Answer:** All who are seven years of age and have attained the use of reason (Avhich is generally the case at that age)
 
-216 CATECHISM OF THE CATHOLIC KELIGION
-
-are strictly bound to hear Mass, unless weighty reasons, as illness, nursing the sick, etc., excuse them from it.
+216 CATECHISM OF THE CATHOLIC KELIGION are strictly bound to hear Mass, unless weighty reasons, as illness, nursing the sick, etc., excuse them from it.
 
 ### 8. When do we sin against this command of the Church?
 
@@ -75,9 +71,7 @@ In the primitive Church the sermon was generally preached at Mass after the Gosp
 
 **Answer:** 1. Because the word of God is for all a most powerful means of sanctification, ordained by God Himself; 2. Because it is indispensable to all to be repeatedly reminded of the truths of Edition, and to be admonished
 
-CATECHISM OF THE CATHOLIC KELIGION 217
-
-to live up to them ; and 3. Because all are obliged to mutual edification, by setting one another an example of Christian piety.
+CATECHISM OF THE CATHOLIC KELIGION 217 to live up to them ; and 3. Because all are obliged to mutual edification, by setting one another an example of Christian piety.
 
 'He that is of God, heareth the words of God; therefore you hear them not, because you are not of God' (John viii. 47). It is therefore a bad sign when people neglect to hear the word of God.
 

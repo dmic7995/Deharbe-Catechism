@@ -3,7 +3,7 @@
 - **Section ID:** `P2-C2-06`
 - **Group:** Part II — The Commandments
 - **Pages (6th American Ed., 1924):** 200–204
-- **Questions:** 13 | **Words:** 1100
+- **Questions:** 13 | **Words:** 1094
 
 ---
 
@@ -17,9 +17,7 @@ I. What does the Sixth Commandment forbid?
 
 The Sixth Commandment forbids, 1. Adultery and all sins of impurity; as unchaste looks, words, jests, touches, and whatsoever else violates modesty.; and 2. Everything that leads to impurity.
 
-' But fornication and all unclean ne.<*s- let it not so much as be
-
-named among you, as becometh saints, or obscenity, or foolish talking, or scurrility' (Eph. v. 3, 4).
+' But fornication and all unclean ne.<*s- let it not so much as be named among you, as becometh saints, or obscenity, or foolish talking, or scurrility' (Eph. v. 3, 4).
 
 ### 2. What is it that generally leads to impurity?
 
@@ -48,8 +46,6 @@ As it is a sin against purity designedly to look at immodest things, so it is al
 ### 7. What should we do when we are tempted by impure thoughts and desires?
 
 **Answer:** 1. We should, in the very beginning, earnestly re^^ist them, and implore the assistance of God; and 2. Wlien the temptation continues, we should not be discouraged, but persevere in our resistance, and endeavor to occupy our minds with some good subject.
-
-202 CATECHISM OF THE CATHOLIC EELIGION
 
 1. 'As I knew that I could not otherwise be continent, excepi God gave it, I went to the Lord, and besought Him with my whole heart' (Wisd. viii. 21). 2. 'Blessed is the man that endureth temptation; for when he hath been proved, he shall receive the crown of life' (James i. 12).
 
@@ -89,6 +85,4 @@ Examples: Impurity led David,' Solomon, the two Elders (Dan, xiii.), Herod, and 
 
 **Answer:** We should, 1. Shun all bad company and all occasions of sin (Ecclus. iii. 27) ; 2. Carefully guard our senses, especially our eyes (Psalm cxviii. 37) ; 3. Often receive the Holy Sacraments ; 4. In temptation recommend ourselves to God and to the Blessed Virgin; 5. Eemember that God sees everything, and that we may die at any moment (Ecclus. vii. 40) ; and 6. W^e should earnestly exercise ourselves in humility, in the mortification of the flesh, and in self-denial (Gal. v. 24).
 
-> *Application. Love the innocence of your soul; often meditate on these words of the Holy Scripture : ^ Oh ! how beautiful is the chaste generation with glory; for the memory thereof is immortal, because it is known both with God and with men. It triumpheth crowned for ever, winning the reward of undefiled conflicts' (Wisd. iv. 1, 2). Therefore, whether you are by yourself or with others, never say or do anything that may not be said or done before people of propriety; and*
-
-should any one attempt to lead you to what is wrong, repulse him or seek for the protection of others. * My son, if sinners shall entice thee, consent not to them. If they shall say : Come with us ; my son, walk not thou with them' (Prov. i. 10-15). Avoid all immoral books, magazines and newspapers. ( See note to quest. 9, First Commandment. )
+> *Application. Love the innocence of your soul; often meditate on these words of the Holy Scripture : ^ Oh ! how beautiful is the chaste generation with glory; for the memory thereof is immortal, because it is known both with God and with men. It triumpheth crowned for ever, winning the reward of undefiled conflicts' (Wisd. iv. 1, 2). Therefore, whether you are by yourself or with others, never say or do anything that may not be said or done before people of propriety; and should any one attempt to lead you to what is wrong, repulse him or seek for the protection of others. * My son, if sinners shall entice thee, consent not to them. If they shall say : Come with us ; my son, walk not thou with them' (Prov. i. 10-15). Avoid all immoral books, magazines and newspapers. ( See note to quest. 9, First Commandment. )*

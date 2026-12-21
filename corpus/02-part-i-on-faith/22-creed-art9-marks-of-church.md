@@ -3,7 +3,7 @@
 - **Section ID:** `P1-C2-A9-S2`
 - **Group:** Part I — On Faith
 - **Pages (6th American Ed., 1924):** 138–142
-- **Questions:** 12 | **Words:** 1335
+- **Questions:** 12 | **Words:** 1329
 
 ---
 
@@ -37,11 +37,7 @@ As early as a.d. 325 it was pronounced in the Nicene Creed: 'I believe in One, H
 
 ### 31. Why must the true Church of Christ be One, Holy, CathoUc, and Apostolic?
 
-**Answer:** She must be, 1. One, because no kingdom can stand ' that is divided against itself ' (Luke xi. 17) ; 3. Holy,
-
-140 CATECHISM OF THE CATHOLIC EELIGION
-
-because her Founder is holy, and her object is to lead all men to holiness; 3. Catholic, or Universal, because she has been established for all nations and for all times (Matt, xxviii. 19), and is, according to the promise of Christ and of the Prophets, to be spread over the whole universe ; * and 4. Apostolic, because her origin and her doctrine are Apostolic (Eph. ii, 20), and her rulers must be lawful Successors of the Apostles (p. 136, quest. 1821).
+**Answer:** She must be, 1. One, because no kingdom can stand ' that is divided against itself ' (Luke xi. 17) ; 3. Holy, because her Founder is holy, and her object is to lead all men to holiness; 3. Catholic, or Universal, because she has been established for all nations and for all times (Matt, xxviii. 19), and is, according to the promise of Christ and of the Prophets, to be spread over the whole universe ; * and 4. Apostolic, because her origin and her doctrine are Apostolic (Eph. ii, 20), and her rulers must be lawful Successors of the Apostles (p. 136, quest. 1821).
 
 ### 32. Which Church has all these four marks?
 
@@ -85,13 +81,9 @@ Therefore 'they are children tossed to and fro, and carried about with every win
 
 ### 38. And why can none of them be called holy?
 
-**Answer:** 1. Because their founders were not holy; 2. Because they have rejected many articles of faith and means of sanctification, as; for example^ the Sacrifice gf the Mass
+**Answer:** 1. Because their founders were not holy; 2. Because they have rejected many articles of faith and means of sanctification, as; for example^ the Sacrifice gf the Mass and most of the Sacraments, and have, on the contrary, established principles which are directly opposed to sanctity (Short Hist, of Revealed Religion, 43) ; and 3, Because they cannot produce from among themselves one Saint, confirmed as such by his miraculous power.
 
-and most of the Sacraments, and have, on the contrary, established principles which are directly opposed to sanctity (Short Hist, of Revealed Religion, 43) ; and 3, Because they cannot produce from among themselves one Saint, confirmed as such by his miraculous power.
-
-39. Why can none of them be called Catholic? Because they arose only in later years, and have not
-
-ceased to split again into numerous sects, none of which is universally spread or continually spreading in the manner ordained by Christ {Short Hist, of Revealed Rel, 43 and 47).
+39. Why can none of them be called Catholic? Because they arose only in later years, and have not ceased to split again into numerous sects, none of which is universally spread or continually spreading in the manner ordained by Christ {Short Hist, of Revealed Rel, 43 and 47).
 
 ### 40. And why can none of them be called Apostolic?
 

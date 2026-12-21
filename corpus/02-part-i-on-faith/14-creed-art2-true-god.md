@@ -3,7 +3,7 @@
 - **Section ID:** `P1-C2-A2-S2`
 - **Group:** Part I — On Faith
 - **Pages (6th American Ed., 1924):** 111–115
-- **Questions:** 11 | **Words:** 1595
+- **Questions:** 11 | **Words:** 1583
 
 ---
 
@@ -27,8 +27,6 @@ Transfiguration on Mount Thabor, a voice from Heaven was heard, saying: ^ This i
 
 ' I and the Father are one. Believe that the Father is in me, and I in the Father' (John x. 30, 38). 'He that seeth me, seeth the Father also' (John xiv. 9). * All things whatsoever the Father hath, are mine' (John x^'i. 15). 'What things he [the Father] doth, these the Son also doth in like manner. For as the Father raiseth up the dead, and giveth life, so the Son also giveth life to whom He will ; that all men may honor the Son, as they honor the Father' (John v. 19, 21, 23). 'Amen, amen I say to you, before Abraham was made, I am*
 
-112 CATECHISM OF THE CATHOLIC EELIGION
-
 (John viii. 58, etc.). When Peter said to Jesus: 'Thou art Christ, the Son of the living God' (Matt..xvi. 16) ; and Thomas said to Him: 'My Lord and my God '(John xx, 28), our Saviour confirmed the faith and the declaration of both the Apostles.
 
 ### 27. What are miracles?
@@ -51,9 +49,7 @@ The miracles of Jesus were such that all Judea must have known whether they had 
 
 **Answer:** By this: that He foretold many things which God alone could know; for instance, His betrayal by Judas,
 
-CATECHISM OF THE CATHOLIC RELIGION 11'^
-
-and His denial by Peter ; the manner of His death ; His resurrection; His ascension, etc.
+CATECHISM OF THE CATHOLIC RELIGION 11'^ and His denial by Peter ; the manner of His death ; His resurrection; His ascension, etc.
 
 ### 31. Which prophecies of Christ do we still see being accompUshed?
 
@@ -70,8 +66,6 @@ As it would be the most grievous sin falsely to pretend to be God, so it is the 
 ### 33. What do the Apostles teach of Jesus Christ?
 
 **Answer:** The Apostles explicitly teach, 1. That Jesus Clirist is true God; 2. That He possesses all the fulness of the Godhead, and the infinite perfections of God; and 3» That all creatures should adore Him.
-
-114 CATECHISM OF THE CATHOLIC EELIGION
 
 1. 'We know that the Son of God is come. This is the true God and life eternal' (1 John v. 20). 'Christ who is over all things, God blessed for ever. Amen' (E'om. ix. 5).
 

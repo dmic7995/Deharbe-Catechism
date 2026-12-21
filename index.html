@@ -48,6 +48,7 @@
         <nav class="nav-tabs" role="tablist" aria-label="Catechism Workspace">
           <button type="button" class="nav-tab" role="tab" data-view="planner" aria-selected="true">Lesson-Plan Toolkit</button>
           <button type="button" class="nav-tab" role="tab" data-view="reader" aria-selected="false">Catechism Reader</button>
+          <button type="button" class="nav-tab" role="tab" data-view="orgchart" aria-selected="false">Org Chart &amp; Page Audit</button>
           <button type="button" class="nav-tab" role="tab" data-view="apparatus" aria-selected="false">Catechetical Method Apparatus</button>
         </nav>
 
@@ -101,7 +102,13 @@
           </div>
         </section>
 
-        <!-- VIEW 3: EXPERIENCE (Anatomy Isometric Instrument Plate) -->
+        <!-- VIEW 3: ORG CHART & PAGE AUDIT -->
+        <section id="view-orgchart" aria-label="Organizational Chart and Page Audit" hidden>
+          <div class="overall-bar" id="org-summary">Loading organizational chart…</div>
+          <div id="org-tree" style="display:grid;gap:14px;margin-top:14px;"></div>
+        </section>
+
+        <!-- VIEW 4: EXPERIENCE (Anatomy Isometric Instrument Plate) -->
         <section id="view-apparatus" aria-label="Catechetical Method Apparatus" hidden>
           <div style="display:grid;gap:14px;">
             <p class="lede" style="max-width:70ch;">

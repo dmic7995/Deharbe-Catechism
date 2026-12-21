@@ -3,7 +3,7 @@
 - **Section ID:** `P2-C3-02`
 - **Group:** Part II — The Commandments
 - **Pages (6th American Ed., 1924):** 217–221
-- **Questions:** 14 | **Words:** 1241
+- **Questions:** 14 | **Words:** 1223
 
 ---
 
@@ -14,8 +14,6 @@
 ### 2. What does the law of abstinence forbid?
 
 **Answer:** The law of abstinence forbids the eating of flesh meat and of broth or soup made of meat; but it permits the use of eggs, milk, cheese, and butter; also seasonings of food which are made from the fat of animals.
-
-218 CATECHISM OF THE CATHOLIC EELIGION
 
 ### 3. What does the law of fasting prescribe?
 
@@ -34,8 +32,6 @@
 **Answer:** The laws both of abstinence and of fasting are to be observed on 1. Ash Wednesday, The Fridays and Saturdays of Lent; 2. The Wednesdays, Fridays and Saturdays of the Ember days, 3. The Vigils of Pentecost, of the Assumption of the Blessed Virgin Mary, of the Feast of All Saints and of Christmas Day.
 
 The Forty Days of Lent are ordained in imitation of the forty days' fast of Jesus Christ, in remembrance of His bitter Passion and Death, and that we may worthily prepare ourselves for the celebration of Easter. The Ember Days are ordained that the faithful may thank God for the blessings they have received in each quarter of the year; that in each season they may be reminded to do penance; and also that they may obtain of God worthy priests, these being generally the days of their ordination. By the Vigils the faithful prepare themselves for the worthy celebration of great festivals. The four weeks preceding the feast of Christmas are called the holy season of Advent. It is time of special prayer and devotion.
-
-CATECHISM OF THE CATHOLIC EELIGION 219
 
 ### 7. On what days is the law of fasting, apart from the law of abstinence, to be observed?
 
@@ -59,8 +55,6 @@ CATECHISM OF THE CATHOLIC EELIGION 219
 
 A bishop may, for special grave local reason, in his Diocese sometimes dispense from the general laws of abstinence and fasting on particular occasions; or order a fast or abstinence to be observed which is not imposed by the general laws.
 
-220 CATECHISM OF THE CATHOLIC EELIGION
-
 While the faith of the Church remains the same in all ages, from time to time she introduces changes in her discipline. By her discipline is meant the laws and regulations which she prescribes for her own government and for the direction of Christian life. Her disciplinary laws and precepts comprise, among other matters, Divine worship, the administering and receiving of the Sacraments, the duties of fasting and abstinence. The collection of these disciplinary regulations is called the Canon Law. Owing to the changes which time brings about in the Avays of life, habits, customs and conditions of the faithful, the Church, for the welfare of her children, introduces changes in her discipline to adapt it the better to the changed conditions. The Holy See has recently issued a complete Code of Canon Law in which is laid down some modifications of former discipline especially with regard to the laws of fasting and abstinence.
 
 ### 12. Is it not superstitious to abstain from certain kinds of food?
@@ -75,9 +69,7 @@ While the faith of the Church remains the same in all ages, from time to time sh
 
 Let, however, no one believe that the breaking of the fast is only then a grievous sin when it proceeds from a contempt of
 
-CATECHISM OF THE CATHOLIC KELIGION 221
-
-the Commandment or from a deliberate resistance to the Church. This opinion is erroneous, and has been expressly condemned by the Church (Alexand. VII. Propos. 23). Nay, there is a culpable disobedience when one knowingly and deliberately does what the Church has forbidden, even though it be neither attended with obstinacy nor contempt of the Commandment, but is done either through gluttony or through a weak complaisance to others.
+CATECHISM OF THE CATHOLIC KELIGION 221 the Commandment or from a deliberate resistance to the Church. This opinion is erroneous, and has been expressly condemned by the Church (Alexand. VII. Propos. 23). Nay, there is a culpable disobedience when one knowingly and deliberately does what the Church has forbidden, even though it be neither attended with obstinacy nor contempt of the Commandment, but is done either through gluttony or through a weak complaisance to others.
 
 ### 14. Should we, on fasting-days, content ourselves with abstaining from food?
 

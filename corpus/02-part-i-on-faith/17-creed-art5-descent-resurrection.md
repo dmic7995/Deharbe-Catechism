@@ -3,7 +3,7 @@
 - **Section ID:** `P1-C2-A5`
 - **Group:** Part I — On Faith
 - **Pages (6th American Ed., 1924):** 121–124
-- **Questions:** 7 | **Words:** 875
+- **Questions:** 7 | **Words:** 863
 
 ---
 
@@ -20,8 +20,6 @@
 * He was pat to death indeed in the flesh, but enlivened in the spirit; in which also coming He preached to those spirits that were in prison' — that is, announced to them their redemption (Vl Pet. iii. 18, 19).
 
 2. Why were the souls of the just detained in Limbo I
-
-122 CATECHISM OF THE CATHOLIC EELIGION
 
 Because Heaven was closed through sin, and was first to be opened by Christ (Hebr. ix. 6-8).
 
@@ -49,9 +47,7 @@ Because Heaven was closed through sin, and was first to be opened by Christ (Heb
 
 ### 8. Whence do we know that Christ rose from the dead?
 
-**Answer:** From the testimony of His Apostles and His Disciples, who often saw Him after His resurrection, touched Him, ate, spoke, and conversed with Him ; and who everywhere
-
-loudly proclaimed His resurrection, even before the chief council who had condemned Him to death, although by this conduct they drew upon themselves nothing but mortal hatred and persecution.
+**Answer:** From the testimony of His Apostles and His Disciples, who often saw Him after His resurrection, touched Him, ate, spoke, and conversed with Him ; and who everywhere loudly proclaimed His resurrection, even before the chief council who had condemned Him to death, although by this conduct they drew upon themselves nothing but mortal hatred and persecution.
 
 It is true that the soldiers who guarded the grave, being bribed with a large sum of money, spread the report that, while they were asleep, the Disciples of Jesus came and stole His body. But 1. If they were asleep, how could they see, then, that His Disciples stole the body? 2. Whence did the timid Disciples, who expected now nothing more from their deceased Master, get on a sudden such undaunted courage? 3. How did it happen that not even one of the sleeping guards awoke at the rolling away of the heavy stone? 4. Why were the guards not punished for the neglect of their duty? (Comp. Acts xii. 19.)
 
@@ -65,8 +61,4 @@ It ought 1. To strengthen our belief in His Divinity, and our hope of our own fu
 
 2. 'We are buried together with him by baptism into death; that as Christ is risen from the dead by the glory of the Father, so we also may walk in newness of life' (Bom. vi. 4).
 
-> *Application. He who is still deeply buried in the grave of sin — i.e., in evil habits or sinful desires — is not risen yet to a new life. All our thoughts, all our exertions, should tend towards Heaven. ^ If you be risen with Christ, seek the things that are above, where Christ is sitting at the right hand of God. Mind the things that*
-
-124 CATECHISM OF THE CATHOLIC EELIGION
-
-are above, not the things that are upon the earth ^ (Col. iii. 1, 2).
+> *Application. He who is still deeply buried in the grave of sin — i.e., in evil habits or sinful desires — is not risen yet to a new life. All our thoughts, all our exertions, should tend towards Heaven. ^ If you be risen with Christ, seek the things that are above, where Christ is sitting at the right hand of God. Mind the things that are above, not the things that are upon the earth ^ (Col. iii. 1, 2).*

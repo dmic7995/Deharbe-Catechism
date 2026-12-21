@@ -19,9 +19,7 @@
 
 ### 43. Is, then, no one at liberty to admit and believe only some points of the Christian faith?
 
-**Answer:** ^"0; for, 1. Christ says without exception: ^Preach the Gospel to every creature; he that believeth not shall be condemned ' (Mark xvi. 15, 16). And again: ^ Teach them to observe all things whatsoever I have commanded you' (Matt, xxviii. 20). And St. John says: ^Whosoever revolteth, and continueth not in the doctrine of Christ, hath not God' (2 John i. 9). And 2. He who believes of the doctrine of Christ only what he pleases
-
-has no faith at all ; for such a one does not believe God, but his own judgment.
+**Answer:** ^"0; for, 1. Christ says without exception: ^Preach the Gospel to every creature; he that believeth not shall be condemned ' (Mark xvi. 15, 16). And again: ^ Teach them to observe all things whatsoever I have commanded you' (Matt, xxviii. 20). And St. John says: ^Whosoever revolteth, and continueth not in the doctrine of Christ, hath not God' (2 John i. 9). And 2. He who believes of the doctrine of Christ only what he pleases has no faith at all ; for such a one does not believe God, but his own judgment.
 
 ### 44. When is our faith * firm ' ?
 
